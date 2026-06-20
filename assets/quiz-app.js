@@ -1,254 +1,171 @@
-/* Quiz engine: one-at-a-time focus, instant feedback, streak, review queue.
-   Data: data/questions-{topic}.json. State persisted in localStorage. */
+/* Quiz logic + state + persistence. Pairs with quiz-render.js (R namespace),
+   which calls Q.init() once both scripts are loaded. */
 "use strict";
+const Q = (window.Q = {});
 
 const TOPICS = [
-  { key: "5s", label: "5S", file: "data/questions-5s.json" },
-  { key: "esd", label: "ESD", file: "data/questions-esd.json" },
-  { key: "phan-i", label: "PHẦN I", file: "data/questions-phan-i.json" },
+  { key: "5s", label: "5S", file: "data/questions-5s.json", icon: "🧹", count: 20,
+    desc: "Sàng lọc · Sắp xếp · Sạch sẽ · Săn sóc · Sẵn sàng" },
+  { key: "esd", label: "ESD", file: "data/questions-esd.json", icon: "⚡", count: 55,
+    desc: "Phòng chống tĩnh điện & kiểm soát chất lượng" },
+  { key: "phan-i", label: "Quy tắc ứng xử", file: "data/questions-phan-i.json", icon: "📘", count: 45,
+    desc: "Sổ tay nhân viên / Quy tắc ứng xử" },
 ];
-const LS = "quiz.v1";
-const $ = (s) => document.querySelector(s);
-const el = (t, c) => Object.assign(document.createElement(t), c ? { className: c } : {});
-const esc = (s) => (s || "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+Q.TOPICS = TOPICS;
 
-const store = {
-  load: () => { try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch { return {}; } },
-  save: (d) => localStorage.setItem(LS, JSON.stringify(d)),
-};
-let persist = Object.assign({ theme: "light", mode: "test", topic: "5s", wrong: {} }, store.load());
+// "All" is a virtual topic that interleaves every question (no file of its own).
+const ALL = { key: "all", label: "Tất cả", icon: "🎯", count: 120, aggregate: true,
+  desc: "Ôn tổng hợp cả 3 chủ đề — xen kẽ giúp nhớ lâu" };
+Q.ALL = ALL;
+const topicOf = (id) => (id.startsWith("esd-") ? "esd" : id.startsWith("phan-i-") ? "phan-i" : "5s");
+Q.topicOf = topicOf;
+Q.topicMeta = (key) => (key === "all" ? ALL : TOPICS.find((t) => t.key === key));
+const unionWrong = () => new Set(TOPICS.flatMap((t) => P.wrong[t.key] || []));
 
-const state = { topic: null, all: [], questions: [], i: 0, answered: {}, streak: 0, best: 0, review: false };
+const LS = "quiz.v2";
+const loadP = () => { try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch { return {}; } };
+let P = Object.assign({ theme: "light", progress: {}, wrong: {} }, loadP());
+const save = () => localStorage.setItem(LS, JSON.stringify(P));
+Q.P = () => P;
 
-/* ---------- data ---------- */
-async function loadTopic(key, review = false) {
-  const t = TOPICS.find((x) => x.key === key);
-  state.topic = key; state.review = review;
-  state.all = (await (await fetch(t.file)).json()).questions;
-  const wrongIds = new Set(persist.wrong[key] || []);
-  state.questions = review ? state.all.filter((q) => wrongIds.has(q.id)) : state.all;
-  state.i = 0; state.answered = {}; state.streak = 0; state.best = 0;
-  persist.topic = key; store.save(persist);
-  document.documentElement.dataset.topic = key;
-  $("#src").textContent = t.label + (review ? " · Ôn câu sai" : "");
-  renderTabs(); render();
+const S = (Q.state = { screen: "home", topic: null, qs: [], i: 0, answered: {},
+  streak: 0, best: 0, mode: "test", pending: [], openShown: false, reviewing: false });
+Q.cur = () => S.qs[S.i];
+
+const cache = {};
+async function fetchTopic(key) {
+  if (key === "all") return (await Promise.all(TOPICS.map((t) => fetchTopic(t.key)))).flat();
+  if (!cache[key]) cache[key] = (await (await fetch(TOPICS.find((t) => t.key === key).file)).json()).questions;
+  return cache[key];
+}
+function shuffle(a) {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
 }
 
-/* ---------- helpers ---------- */
-const cur = () => state.questions[state.i];
-const correctKeys = (q) => (q.type === "multiple-answer" ? q.correctKeys || [] : q.correctKey ? [q.correctKey] : []);
-function memoryText(q) {
+Q.cKeys = (q) => (q.type === "multiple-answer" ? q.correctKeys || [] : q.correctKey ? [q.correctKey] : []);
+Q.memory = (q) => {
   if (q.explanation) return q.explanation;
-  if (q.type === "open") return q.answer || "(chưa có đáp án)";
-  const map = Object.fromEntries((q.options || []).map((o) => [o.key, o.text]));
-  return correctKeys(q).map((k) => `${k}. ${map[k] || ""}`).join("  ·  ");
-}
+  if (q.type === "open") return q.answer || "";
+  const m = Object.fromEntries((q.options || []).map((o) => [o.key, o.text]));
+  return Q.cKeys(q).map((k) => `${k}. ${m[k] || ""}`).join("  ·  ");
+};
+
+/* ---------- navigation between screens ---------- */
+Q.home = () => { S.screen = "home"; document.documentElement.removeAttribute("data-topic"); R.home(); };
+Q.openSetup = (key) => {
+  const t = Q.topicMeta(key);
+  document.documentElement.dataset.topic = key;
+  const wrong = key === "all" ? unionWrong().size : (P.wrong[key] || []).length;
+  R.setup(t, t.count, wrong);
+};
+Q.start = async (key, opts) => {
+  R.closeSheet();
+  const all = await fetchTopic(key);
+  let qs = all;
+  if (opts.reviewOnly) { const w = key === "all" ? unionWrong() : new Set(P.wrong[key] || []); qs = all.filter((q) => w.has(q.id)); }
+  if (opts.shuffle) qs = shuffle(qs);
+  if (opts.count && opts.count < qs.length) qs = qs.slice(0, opts.count);
+  Object.assign(S, { screen: "quiz", topic: key, qs, i: 0, answered: {}, streak: 0,
+    best: 0, mode: opts.mode || "test", pending: [], openShown: false, reviewing: false });
+  document.documentElement.dataset.topic = key;
+  R.quiz();
+};
+
+/* ---------- answering ---------- */
 function markWrong(id, add) {
-  const list = new Set(persist.wrong[state.topic] || []);
-  add ? list.add(id) : list.delete(id);
-  persist.wrong[state.topic] = [...list]; store.save(persist);
+  const t = topicOf(id); // route to the question's own topic, even in aggregate mode
+  const set = new Set(P.wrong[t] || []);
+  add ? set.add(id) : set.delete(id);
+  P.wrong[t] = [...set]; save();
 }
-
-/* ---------- render ---------- */
-function renderTabs() {
-  const box = $("#tabs"); box.innerHTML = "";
-  TOPICS.forEach((t) => {
-    const n = (persist.wrong[t.key] || []).length;
-    const b = el("button", "tab" + (t.key === state.topic ? " on" : ""));
-    b.innerHTML = `<span class="dot"></span>${t.label}` + (n ? ` <small>(${n} sai)</small>` : "");
-    b.onclick = () => loadTopic(t.key);
-    box.appendChild(b);
-  });
-}
-
-function render() {
-  const q = cur();
-  if (!q) return renderEmpty();
-  const a = state.answered[q.id];
-  const stage = $("#stage"); stage.innerHTML = "";
-  const card = el("article", "card");
-
-  const head = el("div", "card-head");
-  head.innerHTML = `<span class="qnum">Câu ${state.i + 1}/${state.questions.length}</span>`;
-  const chips = el("div", "chips");
-  if (q.type === "multiple-answer") chips.appendChild(Object.assign(el("span", "chip ma"), { textContent: "Chọn nhiều" }));
-  if (q.needsReview) chips.appendChild(Object.assign(el("span", "chip rev"), { textContent: "cần rà soát" }));
-  head.appendChild(chips); card.appendChild(head);
-
-  card.appendChild(Object.assign(el("h2", "stem"), { textContent: q.question }));
-  (q.images || []).forEach((src) => card.appendChild(Object.assign(el("img", "figure"), { src: "data/" + src, alt: "hình minh hoạ" })));
-
-  if (q.type === "open") card.appendChild(renderOpen(q, a));
-  else card.appendChild(renderOpts(q, a));
-
-  card.appendChild(renderActions(q, a));
-  if (a || (a === undefined && q.type === "open" && state.openShown)) { /* feedback added in actions */ }
-  stage.appendChild(card);
-  updateStatus(); renderDots();
-}
-
-function renderOpts(q, a) {
-  const box = el("div", "opts");
-  const keys = correctKeys(q);
-  (q.options || []).forEach((o) => {
-    const b = el("button", "opt");
-    b.dataset.key = o.key;
-    b.innerHTML = `<span class="k">${o.key}</span><span class="t">${esc(o.text)}</span><span class="m"></span>`;
-    if (a) {
-      b.disabled = true;
-      if (keys.includes(o.key)) { b.classList.add("correct"); b.querySelector(".m").textContent = "✓"; }
-      else if (a.picked.includes(o.key)) { b.classList.add("wrong"); b.querySelector(".m").textContent = "✗"; }
-    } else {
-      b.onclick = () => toggle(q, o.key);
-      if ((state.pending || []).includes(o.key)) b.classList.add("sel");
-    }
-    box.appendChild(b);
-  });
-  return box;
-}
-function renderOpen(q, a) {
-  const box = el("div", "opts");
-  if (a || state.openShown) box.appendChild(buildFeedback(q, null, true));
-  return box;
-}
-
-function renderActions(q, a) {
-  const wrap = el("div");
-  const acts = el("div", "actions");
-  const studied = state.mode === "study";
-  if (!a && q.type !== "open") {
-    if (q.type === "multiple-answer" || studied) {
-      const check = el("button", "btn primary");
-      check.textContent = studied ? "Lật đáp án" : "Kiểm tra";
-      check.disabled = !studied && !(state.pending || []).length;
-      check.onclick = () => submit(q);
-      acts.appendChild(check);
-    }
+Q.pick = (key) => {
+  const q = Q.cur();
+  if (S.reviewing) return;
+  if (S.mode === "exam") { // record/toggle selection, no grading, freely changeable
+    const cur = new Set((S.answered[q.id] && S.answered[q.id].picked) || []);
+    if (q.type === "multiple-answer") { cur.has(key) ? cur.delete(key) : cur.add(key); }
+    else { cur.clear(); cur.add(key); }
+    S.answered[q.id] = { picked: [...cur], graded: false };
+    return R.quiz();
   }
-  if (!a && q.type === "open" && !state.openShown) {
-    const s = el("button", "btn primary"); s.textContent = "Hiện đáp án mẫu";
-    s.onclick = () => { state.openShown = true; render(); }; acts.appendChild(s);
-  }
-  const prev = el("button", "btn ghost"); prev.textContent = "←"; prev.disabled = state.i === 0;
-  prev.onclick = () => go(-1);
-  const next = el("button", "btn ghost"); next.textContent = state.i === state.questions.length - 1 ? "Kết thúc ✓" : "Câu tiếp →";
-  next.onclick = () => go(1);
-  acts.appendChild(prev); acts.appendChild(next);
-  wrap.appendChild(acts);
-  if (a) wrap.appendChild(buildFeedback(q, a, false));
-  return wrap;
-}
-
-function buildFeedback(q, a, openLike) {
-  const ok = a ? a.correct : true;
-  const fb = el("div", "feedback " + (openLike ? "" : ok ? "ok" : "no"));
-  if (!openLike) fb.innerHTML = `<div class="fb-title">${ok ? "✓ Chính xác!" : "✗ Chưa đúng"}</div>`;
-  const keyStr = q.type === "open" ? "" : `<div>Đáp án đúng: <b>${correctKeys(q).join(", ")}</b></div>`;
-  fb.insertAdjacentHTML("beforeend", keyStr);
-  fb.insertAdjacentHTML("beforeend", `<div class="memory"><b>💡 Ghi nhớ:</b> ${esc(memoryText(q))}</div>`);
-  return fb;
-}
-
-function renderEmpty() {
-  $("#stage").innerHTML = `<div class="card"><h2 class="stem">🎉 Không còn câu sai nào để ôn!</h2>
-    <p style="color:var(--muted)">Bạn đã trả lời đúng tất cả. Chọn chủ đề khác hoặc làm lại.</p></div>`;
-  updateStatus(); renderDots();
-}
-
-function updateStatus() {
-  const done = Object.keys(state.answered).length, total = state.questions.length;
-  const correct = Object.values(state.answered).filter((a) => a.correct).length;
-  $("#bar").style.width = (total ? (done / total) * 100 : 0) + "%";
-  $("#pos").innerHTML = `<b>${Math.min(state.i + 1, total)}</b>/${total}`;
-  $("#score").innerHTML = `✓ <b>${correct}</b> · ✗ <b>${done - correct}</b>`;
-  const st = $("#streak"); st.innerHTML = `🔥 <b>${state.streak}</b>`;
-  st.classList.toggle("live", state.streak >= 3);
-}
-function renderDots() {
-  const box = $("#dots"); box.innerHTML = "";
-  state.questions.forEach((q, idx) => {
-    const d = el("i"); const a = state.answered[q.id];
-    if (idx === state.i) d.classList.add("cur");
-    if (a) d.classList.add(a.correct ? "ok" : "no");
-    d.title = "Câu " + (idx + 1); d.onclick = () => { state.i = idx; state.pending = []; state.openShown = false; render(); };
-    box.appendChild(d);
-  });
-}
-
-/* ---------- actions ---------- */
-function toggle(q, key) {
-  if (state.mode === "study") return;
+  if (S.answered[q.id]) return;
   if (q.type === "multiple-answer") {
-    const set = new Set(state.pending || []);
-    set.has(key) ? set.delete(key) : set.add(key);
-    state.pending = [...set]; render();
-  } else { state.pending = [key]; submit(q); }
-}
-function submit(q) {
-  if (state.mode === "study") { state.answered[q.id] = { picked: [], correct: true, study: true }; state.pending = []; return render(); }
-  const picked = state.pending || []; if (!picked.length) return;
-  const keys = correctKeys(q);
-  const correct = keys.length === picked.length && keys.every((k) => picked.includes(k));
-  state.answered[q.id] = { picked, correct };
-  state.streak = correct ? state.streak + 1 : 0;
-  state.best = Math.max(state.best, state.streak);
+    const s = new Set(S.pending); s.has(key) ? s.delete(key) : s.add(key); S.pending = [...s]; R.quiz();
+  } else { S.pending = [key]; Q.submit(); }
+};
+Q.submit = () => { // test mode only (instant grading)
+  const q = Q.cur();
+  if (q.type === "open") { S.openShown = true; return R.quiz(); }
+  if (!S.pending.length) return;
+  const keys = Q.cKeys(q);
+  const correct = keys.length === S.pending.length && keys.every((k) => S.pending.includes(k));
+  S.answered[q.id] = { picked: S.pending, correct };
+  S.streak = correct ? S.streak + 1 : 0; S.best = Math.max(S.best, S.streak);
   markWrong(q.id, !correct);
-  state.pending = []; render();
-  if (!correct) { const s = $("#stage .opt.wrong"); if (s) s.classList.add("shake"); }
-}
-function go(dir) {
-  const ni = state.i + dir;
-  if (ni >= state.questions.length) return finish();
-  if (ni < 0) return;
-  state.i = ni; state.pending = []; state.openShown = false; render();
-}
-function finish() {
-  const total = state.questions.length, done = Object.keys(state.answered).length;
-  const correct = Object.values(state.answered).filter((a) => a.correct).length;
-  const pct = total ? Math.round((correct / total) * 100) : 0;
-  $("#ring").style.setProperty("--p", pct + "%");
-  $("#ring span").textContent = pct + "%";
-  $("#res-sub").innerHTML = `Đúng <b>${correct}</b>/${total} · chuỗi dài nhất 🔥 <b>${state.best}</b>` +
-    (done < total ? ` · <span style="color:var(--wrong)">${total - done} câu chưa làm</span>` : "");
-  const miss = state.questions.filter((q) => state.answered[q.id] && !state.answered[q.id].correct);
-  const ml = $("#miss"); ml.innerHTML = miss.length ? "" : `<div>Tuyệt vời, không có câu sai! 🎉</div>`;
-  miss.forEach((q) => { const d = el("div"); d.textContent = `Câu (${q.id}): ${q.question.slice(0, 60)}…`; ml.appendChild(d); });
-  $("#btn-review").style.display = miss.length ? "" : "none";
-  $("#results").hidden = false;
-}
+  S.pending = []; R.quiz();
+};
+Q.next = () => {
+  if (S.i >= S.qs.length - 1) {
+    if (S.reviewing) return Q.toResults();
+    if (S.mode === "exam") return Q.submitExam();
+    return Q.finish();
+  }
+  S.i++; S.pending = []; S.openShown = false; R.quiz();
+};
+Q.prev = () => { if (S.i <= 0) return; S.i--; S.pending = []; S.openShown = false; R.quiz(); };
+Q.jump = (i) => { R.closeSheet(); S.i = i; S.pending = []; S.openShown = false; R.quiz(); };
+Q.navOpen = () => R.navigator();
+
+/* ---------- mock-exam flow (grade at the end) ---------- */
+Q.submitExam = () => {
+  const left = S.qs.filter((q) => !(S.answered[q.id] && S.answered[q.id].picked.length)).length;
+  if (left && !window.confirm(`Còn ${left} câu chưa làm. Nộp bài luôn? (các câu chưa làm sẽ tính là sai)`)) return;
+  R.closeSheet();
+  for (const q of S.qs) {
+    const keys = Q.cKeys(q);
+    const picked = (S.answered[q.id] && S.answered[q.id].picked) || [];
+    const correct = picked.length > 0 && keys.length === picked.length && keys.every((k) => picked.includes(k));
+    S.answered[q.id] = { picked, correct, graded: true };
+    markWrong(q.id, !correct);
+  }
+  Q.finish();
+};
+Q.review = () => { R.closeSheet(); S.reviewing = true; S.i = 0; R.quiz(); };
+Q.toResults = () => {
+  const correct = S.qs.filter((q) => S.answered[q.id] && S.answered[q.id].correct).length;
+  R.results({ done: S.qs.length, correct, total: S.qs.length, best: S.best });
+};
+
+Q.finish = () => {
+  const done = Object.keys(S.answered).length;
+  const correct = Object.values(S.answered).filter((a) => a.correct).length;
+  const prevBest = (P.progress[S.topic] || {}).best || 0;
+  const pct = S.qs.length ? Math.round((correct / S.qs.length) * 100) : 0;
+  P.progress[S.topic] = { done, correct, total: S.qs.length, best: Math.max(prevBest, pct) };
+  save();
+  R.results({ done, correct, total: S.qs.length, best: S.best });
+};
 
 /* ---------- chrome ---------- */
-function setMode(m) {
-  state.mode = persist.mode = m; store.save(persist);
-  document.querySelectorAll("#mode button").forEach((b) => b.classList.toggle("on", b.dataset.m === m));
-  state.pending = []; state.openShown = false; if (state.topic) render();
-}
-function setTheme(t) {
-  persist.theme = t; store.save(persist);
-  document.documentElement.dataset.theme = t;
-  $("#theme").textContent = t === "dark" ? "☀️" : "🌙";
-}
-document.addEventListener("keydown", (e) => {
-  if (!cur() || $("#results").hidden === false) return;
-  const q = cur(); const k = e.key.toLowerCase();
-  if (k === "arrowright" || k === "enter") { e.preventDefault(); go(1); }
-  else if (k === "arrowleft") go(-1);
-  else if (k === " ") { e.preventDefault(); if (!state.answered[q.id]) submit(q); }
-  else if (q.options && !state.answered[q.id]) {
-    let idx = /[1-9]/.test(k) ? +k - 1 : "abcdefgh".indexOf(k);
-    if (idx >= 0 && idx < q.options.length) toggle(q, q.options[idx].key);
-  }
-});
+Q.toggleTheme = () => { P.theme = P.theme === "dark" ? "light" : "dark"; save(); applyTheme(); R.refreshTheme(); };
+function applyTheme() { document.documentElement.dataset.theme = P.theme; }
 
-/* ---------- init ---------- */
-function init() {
-  setTheme(persist.theme);
-  $("#theme").onclick = () => setTheme(persist.theme === "dark" ? "light" : "dark");
-  document.querySelectorAll("#mode button").forEach((b) => (b.onclick = () => setMode(b.dataset.m)));
-  $("#res-close").onclick = () => ($("#results").hidden = true);
-  $("#btn-restart").onclick = () => { $("#results").hidden = true; loadTopic(state.topic); };
-  $("#btn-review").onclick = () => { $("#results").hidden = true; loadTopic(state.topic, true); };
-  setMode(persist.mode);
-  loadTopic(persist.topic || "5s");
-}
-init();
+Q.init = () => {
+  applyTheme();
+  document.addEventListener("keydown", (e) => {
+    if (S.screen !== "quiz") return;
+    const q = Q.cur(); if (!q) return;
+    const k = e.key.toLowerCase();
+    if (k === "arrowright" || k === "enter") { e.preventDefault(); Q.next(); }
+    else if (k === "arrowleft") Q.prev();
+    else if (S.reviewing) return;
+    else if (k === " " && S.mode === "test") { e.preventDefault(); if (!S.answered[q.id]) Q.submit(); }
+    else if (q.options) {
+      const idx = /[1-9]/.test(k) ? +k - 1 : "abcdefgh".indexOf(k);
+      if (idx >= 0 && idx < q.options.length) Q.pick(q.options[idx].key);
+    }
+  });
+  Q.home();
+};
