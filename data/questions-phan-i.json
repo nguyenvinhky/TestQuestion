@@ -1,0 +1,1268 @@
+{
+  "topic": "phan-i",
+  "source": "PHẦN I.pdf",
+  "language": "vi",
+  "count": 45,
+  "questions": [
+    {
+      "id": "phan-i-001",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngày nghỉ phép dư được cộng dồn liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Mỗi 5 năm làm việc liên tục, người lao động được tăng thêm 2 ngày phép."
+        },
+        {
+          "key": "C",
+          "text": "Phép năm chỉ được áp dụng khi người lao động được ký Hợp đồng lao động chính thức với công ty"
+        },
+        {
+          "key": "D",
+          "text": "Công ty sẽ thanh toán tiền mặt cho các ngày phép chưa nghỉ sau 31/03 của năm kế tiếp."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-002",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng: Việc làm thêm giờ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp dụng đối với tất cả nhân viên của công ty với sự đồng ý của Tổng Giám đốc"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ áp dụng đối với nhân viên thuộc bộ phận sản xuất trực tiếp với sự đồng ý của Tổng Giám đốc"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ áp dụng đối với nhân viên thuộc bộ phận sản xuất trực tiếp với sự đồng ý của Giám đốc Sản xuất"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ áp dụng đối với nhân viên thuộc bộ phận sản xuất trực tiếp với sự đồng ý của Giám đốc Nhân sự"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-003",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng: Việc làm thêm giờ, làm việc vào ngày nghỉ, ngày lễ mà không có sự phê hoặc chấp thuận từ công ty và không được người lao động xác nhận đồng ý sẽ làm thêm trên eWork thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vẫn được hưởng lương làm thêm giờ"
+        },
+        {
+          "key": "B",
+          "text": "Không được hưởng lương làm thêm giờ nhưng vẫn hưởng lương giờ làm bình thường"
+        },
+        {
+          "key": "C",
+          "text": "Không được hưởng lương làm thêm giờ nhưng được tính ngày nghỉ bù"
+        },
+        {
+          "key": "D",
+          "text": "Không được hưởng lương làm thêm giờ"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-004",
+      "type": "multiple-choice",
+      "question": "Lương khuyến khích được trả thêm 100% lương trong trường hợp nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng số giờ làm việc trong tuần từ trên 40 giờ đến 48 giờ, từ thứ Hai đến Thứ Bảy"
+        },
+        {
+          "key": "B",
+          "text": "Tổng số giờ làm việc trong tuần từ trên 40 giờ đến 48 giờ, từ thứ Hai đến Chủ Nhật"
+        },
+        {
+          "key": "C",
+          "text": "Tổng số giờ làm việc trong tuần từ trên 40 giờ đến 48 giờ, từ thứ Hai đến Thứ Sáu"
+        },
+        {
+          "key": "D",
+          "text": "Không xảy ra trường hợp này"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-005",
+      "type": "multiple-choice",
+      "question": "Việc đăng ký nghỉ phép trên eWork cần tuân thủ các qui định gì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân viên cần đăng ký nghỉ phép trên eWork ít nhất 2 ngày trước ngày nghỉ phép theo qui định, cụ thể chậm nhất vào lúc 23 giờ 59 phút của ngày D cho ngày nghỉ D+1."
+        },
+        {
+          "key": "B",
+          "text": "Nhân viên cần đăng ký nghỉ phép trên eWork ít nhất 1 ngày trước ngày nghỉ phép theo qui định, cụ thể chậm nhất vào lúc 23 giờ 59 phút của ngày D cho ngày nghỉ D+2."
+        },
+        {
+          "key": "C",
+          "text": "Nhân viên cần đăng ký nghỉ phép trên eWork ít nhất 2 ngày trước khi nghỉ phép theo qui định, cụ thể chậm nhất 48h trước ngày nghỉ phép."
+        },
+        {
+          "key": "D",
+          "text": "Nhân viên cần đăng ký nghỉ phép trên eWork ít nhất 2 ngày trước ngày nghỉ phép theo qui định, cụ thể chậm nhất vào lúc 23 giờ 59 phút của ngày D cho ngày nghỉ D+2."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-006",
+      "type": "multiple-choice",
+      "question": "Nghỉ không hưởng lương áp dụng trong trường hợp nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong trường hợp người lao động có lý do cá nhân"
+        },
+        {
+          "key": "B",
+          "text": "Trường hợp lao động không còn đủ ngày phép năm"
+        },
+        {
+          "key": "C",
+          "text": "Trường hợp lao động có lý do chính đáng và cấp thiết"
+        },
+        {
+          "key": "D",
+          "text": "Trường hợp người lao động bệnh"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-007",
+      "type": "multiple-choice",
+      "question": "Việc đăng ký nghỉ phép trễ trên eWork (do leader đăng ký giúp cho nhân viên) chỉ được xem là \"nghỉ phép có xin phép trước\" khi thỏa các điều kiện nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xin phép nghỉ trước khi bắt đầu giờ làm việc chính thức."
+        },
+        {
+          "key": "B",
+          "text": "Có lý do chính đáng và cấp thiết, không thể trì hoãn hay thay đổi được"
+        },
+        {
+          "key": "C",
+          "text": "Có bổ sung chứng từ hợp lệ nếu có (ví dụ: giấy khám bệnh trong trường hợp nghỉ bệnh)"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các ý trên."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-008",
+      "type": "multiple-choice",
+      "question": "Trường hợp nghỉ ốm hợp lệ (có giấy chứng nhận Nghỉ ốm hưởng bảo hiểm do cơ sở y tế cấp), người lao động sẽ được hưởng mức trợ cấp ốm đau do Bảo hiểm Xã hội chi trả bằng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "55% mức tiền lương làm căn cứ đóng BHXH"
+        },
+        {
+          "key": "B",
+          "text": "65% mức tiền lương làm căn cứ đóng BHXH"
+        },
+        {
+          "key": "C",
+          "text": "75% mức tiền lương làm căn cứ đóng BHXH"
+        },
+        {
+          "key": "D",
+          "text": "85% mức tiền lương làm căn cứ đóng BHXH"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-009",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách thưởng thâm niên làm việc được áp dụng cho tất cả các nhân viên làm việc tại công ty có thời gian làm việc liên tục từ 5 năm trở lên."
+        },
+        {
+          "key": "B",
+          "text": "Chính sách thưởng thâm niên làm việc được áp dụng cho các nhân viên có hợp đồng làm việc chính thức với công ty và có thời gian làm việc liên tục từ 5 năm trở lên kể từ khi gia nhập công ty."
+        },
+        {
+          "key": "C",
+          "text": "Chính sách thưởng thâm niên làm việc được áp dụng cho các nhân viên chính thức có thời gian làm việc liên tục từ 5 năm trở lên kể từ khi ký hợp đồng chính thức với công ty."
+        },
+        {
+          "key": "D",
+          "text": "Chính sách thưởng thâm niên làm việc được áp dụng cho các nhân viên có hợp đồng làm việc chính thức với công ty và có thời gian làm việc liên tục từ 5 năm trở lên kể từ khi gia nhập công ty, tuân thủ đúng Luật Lao động và yêu cầu công việc của công ty khi nghỉ việc."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-010",
+      "type": "multiple-choice",
+      "question": "Để tham gia chương trình hỗ trợ chi phí nhà trẻ mẫu giáo của công ty, nhân viên cần đáp ứng các điều kiện sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Con nhỏ từ 5 đến 72 tháng tuổi đang đi học đi học tại các nhà trẻ mẫu giáo được cấp phép xung quanh địa bàn nhà máy."
+        },
+        {
+          "key": "B",
+          "text": "Nhân viên nữ sản xuất trực tiếp thuộc W1, W2 có con nhỏ từ 5 đến 72 tháng tuổi"
+        },
+        {
+          "key": "C",
+          "text": "Nhân viên sản xuất trực tiếp thuộc W1, W2 có con nhỏ từ 5 đến 72 tháng tuổi đang đi học tại các nhà trẻ mẫu giáo được cấp phép xung quanh địa bàn nhà máy."
+        },
+        {
+          "key": "D",
+          "text": "Nhân viên sản xuất trực tiếp thuộc W1, W2 có con nhỏ từ 6 đến 72 tháng tuổi đang đi học tại các nhà trẻ mẫu giáo được cấp phép xung quanh địa bàn nhà máy."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-011",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đối xử tôn trong với người khác trên mạng trực tuyến, chủ ý đến lời lẽ trên mạng trực tuyến, thể hiện sự đúng mực và tôn trong, tránh các chủ đề có tính chất kích động như chính tri, tôn giáo hoặc các chủ đề nhay cảm khác."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ có những nhân viên được phép của công ty / tập đoàn Sonova mới được đăng tải các phát biểu, các thông báo, tạo trang mạng trực tuyến,... thay mặt công ty."
+        },
+        {
+          "key": "C",
+          "text": "Có thể sử dụng logo, thương hiệu, hình ảnh của Sonova trong trang cá nhân để quảng cáo cho công ty."
+        },
+        {
+          "key": "D",
+          "text": "Cả câu a và câu b."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 4,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-012",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phòng y tế của công ty được thành lập để khám bệnh cho nhân viên, cung cấp kiến thức y khoa thường thức cho nhân viên nhằm giúp nhân viên tự chăm sóc sức khỏe cho bản thân và gia đình"
+        },
+        {
+          "key": "B",
+          "text": "Phòng y tế của công ty được thành lập để khám bệnh và cấp thuốc cho nhân viên khi nhân viên bị ốm, cấp cứu các trường hợp bị tai nạn"
+        },
+        {
+          "key": "C",
+          "text": "Phòng y tế của công ty được thành lập để xử lý các trường hợp cấp cứu nhân viên cấp cứu ngoài khoa và nội khoa theo yêu cầu của nhân viên"
+        },
+        {
+          "key": "D",
+          "text": "Phòng y tế của công ty được thành lập để tư vấn bệnh cho nhân viên, cung cấp kiến thức y khoa thường thức cho nhân viên nhằm giúp nhân viên tự chăm sóc sức khỏe cho bản thân và gia đình, sơ cứu tai nạn lao động, xử lý cấp cứu các trường hợp bệnh đột xuất"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 4,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-013",
+      "type": "multiple-choice",
+      "question": "Để đảm bảo an ninh và duy trì tiêu chuẩn hoạt động an toàn, công ty có thể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yêu cầu nhân viên nghỉ tại nhà trong các trường hợp bị các bệnh có khả năng lây nhiễm cho cộng đồng"
+        },
+        {
+          "key": "B",
+          "text": "Kiểm tra tài sản cá nhân của người lao động kể cả việc kiểm tra người tại lối ra và lối vào nhân viên trong khuôn viên công ty."
+        },
+        {
+          "key": "C",
+          "text": "Yêu cầu nhân viên kiểm tra sức khỏe định kỳ"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu trên đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 4,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-014",
+      "type": "multiple-choice",
+      "question": "Người lao động vi phạm sẽ bị khiển trách bằng văn bản với thời gian hiệu lực là 3 tháng nếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đưa ra các bình luận, phát biểu liên quan đến công việc nội bộ với các tổ chức bên ngoài công ty hoặc đưa lên mạng xã hội mà chưa được phép của ban lãnh đạo"
+        },
+        {
+          "key": "B",
+          "text": "Vẽ viết bậy trên tường, trên bàn làm việc"
+        },
+        {
+          "key": "C",
+          "text": "sử dụng dụng cụ, máy móc của công ty vào mục đích riêng tư"
+        },
+        {
+          "key": "D",
+          "text": "rời khỏi khu vực làm việc khi chưa được phép của người giám sát"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-015",
+      "type": "multiple-choice",
+      "question": "Nhân viên sẽ bị sa thải nếu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đã bị khiển trách bằng văn bản mà tái phạm trong thời hạn 3 tháng kể từ ngày bị khiển trách"
+        },
+        {
+          "key": "B",
+          "text": "Có hành vi quấy rối tình dục tại nơi làm việc"
+        },
+        {
+          "key": "C",
+          "text": "Có hành vi đe dọa, ngược đãi, ép buộc hoặc dùng lời lẽ lăng mạ với đồng nghiệp"
+        },
+        {
+          "key": "D",
+          "text": "sở hữu riêng cá vật dụng, tài sản của công ty mà không được phép"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-016",
+      "type": "multiple-choice",
+      "question": "Nhân viên vi phạm sẽ bị khiển trách bằng văn bản, thời gian hiệu lực của khiển trách là 3 tháng nếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghỉ không phép 5 đến 6 ngày trong một tháng"
+        },
+        {
+          "key": "B",
+          "text": "Trộm cắp tài sản của công ty hoặc đồng nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Uống rượu và sử dụng chất kích thích trong khi làm việc. Đến làm việc trong trạng thái say rượu hoặc bị kích thích bởi thuốc."
+        },
+        {
+          "key": "D",
+          "text": "gây ồn ào, mất trật tự và có những hành động khiếm nhã, hung hãng"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-017",
+      "type": "multiple-choice",
+      "question": "Việc đánh nhau trong công ty vi phạm hình thức kỷ luật nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người gây sự đánh nhau chịu hình thức kỷ luật sa thải. Người bị đánh chịu hình thức kỷ luật trong thời hạn 3 đến 6 tháng"
+        },
+        {
+          "key": "B",
+          "text": "Việc quyết định hình thức kỷ luật sẽ dựa trên chi tiết cụ thể của từng sự việc"
+        },
+        {
+          "key": "C",
+          "text": "Cả người gây sự đánh nhau và người bị đánh đều chịu hình thức kỷ luật sa thải"
+        },
+        {
+          "key": "D",
+          "text": "Nếu có thương tích xảy ra, cả người gây sự đánh nhau và người bị đánh đều chịu hình thức kỷ luật sa thải"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-018",
+      "type": "multiple-choice",
+      "question": "Vi phạm cấp độ 2 (khiển trách bằng văn bản với hiệu lực của khiển trách là 3 tháng) nếu người lao động vi phạm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có những tuyên bố sai lệch hoặc ác ý về công ty, các cấp quản lý và các sản phẩm của công ty hoặc có sai hành vi không trung thực với công ty"
+        },
+        {
+          "key": "B",
+          "text": "Lăng mạ, đe dọa hành hung đồng nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Không thực hiện việc bảo cáo các mất mát, các sự cố. và hư hỏng của trang thiết bị trong công ty và đưa ra các thông tin sai lệch trong quá trình điều tra hư hỏng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-019",
+      "type": "multiple-choice",
+      "question": "Người lao động có hành vi trộm cấp tài sản của công ty hoặc của đồng nghiệp sẽ bị xử lý như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khiển trách bằng văn bản, thời gian hiệu lực của khiển trách là 3 tháng"
+        },
+        {
+          "key": "B",
+          "text": "Khiển trách bằng văn bản, thời gian hiệu lực của khiển trách là 6 tháng"
+        },
+        {
+          "key": "C",
+          "text": "Chuyển qua công việc có mức lương thấp hơn trong thời hạn 6 tháng"
+        },
+        {
+          "key": "D",
+          "text": "Kỷ luật sa thải"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-020",
+      "type": "multiple-choice",
+      "question": "Câu nào sau đây là đúng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Việc sử dụng các công cụ điện tử như email, internet, mạng nội bộ và phương tiện truyền thông xã hội có thể có ý nghĩa pháp lý đối với công ty và cá nhân nhân viên."
+        },
+        {
+          "key": "B",
+          "text": "Không được sử dụng email, internet và phương tiện truyền thông xã hội (ví dụ facebook, zalo,...) để truy cập và công kích, gây rối."
+        },
+        {
+          "key": "C",
+          "text": "Khi bạn đăng bất cứ điều gì trực tuyến, các bạn phải giả định rằng điều đó sẽ được công khai và không nên đăng bất cứ điều gì gây khó khăn cho các bạn, Sonova hoặc các người khác."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu trên"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-021",
+      "type": "multiple-choice",
+      "question": "Nhân viên A được giao nhiệm vụ lắp ráp một mẫu sản phẩm hoàn toàn mới. Tuy nhiên, anh ta nhận thấy hình dáng bên ngoài của sản phẩm mới này khá giống với sản phẩm X mà trước đây anh ta đã lắp ráp. Anh ta liền thực thực hiện lắp ráp sản phẩm mới này theo kinh nghiệm và hiểu biết của anh ta về sản phẩm X mà không cần xem bản hướng dẫn công việc mà bộ phận kỹ thuật đã ban hành cho việc lắp ráp sản phẩm mới này. Kết quả công việc là sau khi lắp ráp xong, sản phẩm mới bị lỗi không hoạt động được và anh ta cũng không biết được sản phẩm đã bị lỗi do nguyên nhân gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trước khi thực hiện bất cứ công việc gì được giao, cần phải trao đổi và tìm hiểu kỹ cách thực hiện cho đúng với cấp trên và đồng nghiệp. Không được dựa vào ý kiến hoặc nhận xét chủ quan của mình."
+        },
+        {
+          "key": "B",
+          "text": "Nếu công việc được làm đúng ngay từ đầu, sẽ ngăn ngừa giảm các thiết hại về chi phí, thời gian, công sức để điều tra nguyên nhân, tìm biện pháp khắc phục và sửa chữa lại sản phẩm."
+        },
+        {
+          "key": "C",
+          "text": "Việc làm đúng ngay từ đầu của tất cả nhân viên sẽ giúp cho công ty nâng cao uy tín về chất lượng sản phẩm, thời han giao hàng, giảm chi phí sửa chữa."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 7,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-022",
+      "type": "multiple-choice",
+      "question": "Câu chuyện xảy ra tại một bộ phận lắp ráp linh kiện điện tử bằng máy tự động. Có chỉ thị quy định rằng: \"Các mảnh vụn và bụi bẩn phát sinh trong quá trình máy hoạt động có thể làm cản trở sự di chuyển của bộ phận tải vi mạch trên máy, do đó cần phải làm vệ sinh máy.\" Anh B chấp hành nghiêm chỉnh chỉ thị trên, nhưng vì quá tập trung tâm trí vào việc vệ sinh các mảnh vụn nhưng anh quên rằng máy vẫn đang chạy, vì lý do đó anh B đã bị kẹt tay.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nên chờ có chỉ thị của cấp trên mới được làm vệ sinh máy."
+        },
+        {
+          "key": "B",
+          "text": "Nên chủ ý đề chuẩn bị tốt hơn cho lần sau"
+        },
+        {
+          "key": "C",
+          "text": "Cần phải tìm ra nguyên nhân thực sự gây cản trở cho sự vận hành của máy."
+        },
+        {
+          "key": "D",
+          "text": "Nên chờ đến cuối buổi làm việc mới làm vệ sinh máy"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 7,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-023",
+      "type": "multiple-choice",
+      "question": "Chị H làm việc giỏi nhưng thỉnh thoảng lại thất bại. Chị thường tự kiểm điểm và thấy mình hay vội và đưa ra kết luận với các kiến thức và cách lý giải nửa chừng của mình hoặc vì đã thực hiện một cách độc đoán. Kết quả là công việc của chị có nhiều điểm không hiểu quả và phải hủy bỏ. Nguyên nhân là do chị H thiếu nghiên cứu kỹ và không xin sự chỉ đạo của cấp trên cũng như sự tư vấn của những người có kinh nghiệm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi được giao việc, hãy suy nghĩ ngay cách thực hiện và có thể không cần xác nhận lại với người giao việc về hướng thực hiện đó."
+        },
+        {
+          "key": "B",
+          "text": "Cần phải hỏi kỹ xem công việc giao phó cho mình sẽ được sử dụng bao giờ và sử dụng như thế nào. Tùy theo sử dụng cho tài liệu điều hành chính thức (SOP, WI, TI,…) hay dùng làm tư liệu hỗ trợ … mà cách thực hiện sẽ khác đi."
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình làm việc, khi còn có khả năng sửa đổi thì nên suy nghĩ kỹ và nên có các báo cáo trung gian."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 8,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-024",
+      "type": "multiple-choice",
+      "question": "Anh E được giao một công việc mới vượt khả năng. Anh rất vui được cấp trên tin cậy nên cố gắng tự tìm cách giải quyết hết mọi việc. Rất tiếc vì thiếu kinh nghiệm, công việc anh làm đã không đáp ứng các yêu cầu về Chất lượng (Quality), Chi phí (Cost), Thời hạn giao hàng (Delivery time). Anh đã gây khó khăn cho cấp trên và cho các công đoạn kế tiếp.\nChúng ta cần phải tìm cách giải quyết tốt 3 yếu tố QCD trên, chính là góp phần vào mục tiêu chung của Công ty là luôn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng doanh thu"
+        },
+        {
+          "key": "B",
+          "text": "Đạt tối đa lợi nhuận"
+        },
+        {
+          "key": "C",
+          "text": "Thỏa mãn khách hàng"
+        },
+        {
+          "key": "D",
+          "text": "Giảm các thiệt hại do các khiếu nại của khách hàng về Chất lượng – Chi phí và Thời hạn Giao hàng"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 8,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-025",
+      "type": "multiple-choice",
+      "question": "Chị G luôn chăm chỉ làm việc và cố gắng hoàn thành mọi việc được giao. Tuy nhiên, chị có tật hay quên nên cấp trên thường không giao các việc quan trọng cho chị. Tuy nhiên, vì biết mình hay bị quên nên chị thường cẩn thận ghi chép các điều quan trọng cần làm vào một cuốn sổ tay nhỏ luôn mang theo trong người. Nhờ đó, chị dần cải thiện được các lo ngại của cấp trên và bắt đầu được giao các việc quan trọng hơn.\nNgược lại, anh K luôn tự hào mình có một trí nhớ tốt cho mọi việc, không cần ghi chép các điều quan trọng trong các cuộc họp với cấp trên. Một hôm, vì quá nhiều công việc dồn dập nên anh quên mất một cuộc hẹn quan trọng với khách hàng. Kết quả là khách hàng đã ký hợp đồng với một công ty đối thủ khác và anh K đã bị công ty khiển trách nặng nề.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không nên tin tưởng vào trí nhớ của mình nếu bạn có trí nhớ tốt"
+        },
+        {
+          "key": "B",
+          "text": "Luôn nên có những phương tiện hỗ trợ trong công việc hàng ngày, nhắc nhở và theo dõi tiến độ thực hiện"
+        },
+        {
+          "key": "C",
+          "text": "Chúng ta cần dùng trí óc của mình vào việc tập trung hơn là vào việc lưu giữ và ghi nhớ các thông tin hàng ngày"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 8,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-026",
+      "type": "multiple-choice",
+      "question": "Hàng ngày vì những chuyện đột xuất hay vì các công đoạn trước bị chậm, rất khó thực hiện các kế hoạch dự định. Chị T phải thực hiện cùng lúc nhiều công việc, chị rất vất vả để hoàn thành công việc đúng kỳ hạn. Chị phải ở lại làm thêm giờ và rất mệt. Nhưng nếu để ý kỹ, chúng ta thấy hình như chị không biết sắp xếp công việc theo thứ tự ưu tiên, mà cứ làm công việc tuần tự từ cái đề trước.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần viết hết ra các công việc phải làm trong ngày, trong tuần, trong tháng. Định thứ tự ưu tiên cho công việc. Sắp xếp công việc theo thứ tự ưu tiên rồi hãy thực hiện"
+        },
+        {
+          "key": "B",
+          "text": "Cần đánh giá vị trí của công việc, vai trò của mình và các diễn tiến các khâu trước và sau để định thứ tự ưu tiên công việc nào"
+        },
+        {
+          "key": "C",
+          "text": "Cần định thứ tự ưu tiên có cân nhắc đến mức độ quan trọng, độ khẩn cấp của công việc"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 9,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-027",
+      "type": "multiple-choice",
+      "question": "Hôm qua, anh H được cấp trên giao việc: \"Nói trong sáng nay, hãy giao các giấy tờ này đến công ty P\". Quá trưa H bị cấp trên hỏi: \"Này, anh đã giao các giấy tờ đó chưa?\". Và H trả lời: \"Dạ, đã đưa rồi\". Và sáng nay cũng vậy, H lại bị hỏi: \"Chuyện hôm trước tôi đầu rồi?\", H báo cáo: \"Chuyện đó tôi đã làm thế này ..., thế này...\". Anh H nghĩ rằng chỉ cần làm tốt công việc được giao phó là xong, nhưng không biết rằng mình còn bổn phận phải báo cáo về các thành quả làm được.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hãy đừng vào vì trí người nhận việc, lo ngại về kết quả công tác được giao nên cố gắng làm cho xong rồi mới báo cáo"
+        },
+        {
+          "key": "B",
+          "text": "Hãy đừng vào vì trí người giao việc, lo ngại về tình hình và kết quả công tác đã giao. Nếu mình không báo cáo thì làm sao cấp trên biết được"
+        },
+        {
+          "key": "C",
+          "text": "Nên cho cấp trên hỏi tới kết quả, lỗi sẽ hoàn toàn thuộc về cấp dưới nếu do chưa làm xong mà đã báo cáo"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ nên báo cáo kết quả cuối cùng khi công việc đã hoàn tất để tránh làm phiền cấp trên nên không cần phải báo cáo trong quá trình thực hiện"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 9,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-028",
+      "type": "multiple-choice",
+      "question": "Anh K đã gây ra một lỗi lớn trong công việc phụ trách liên quan đến thời hạn giao hàng. Thầy cấp trên chưa biết, anh có gắng giải quyết lấy một mình, và anh cũng sợ bị la nếu báo cáo. Nhưng cuối cùng anh K không giải quyết nổi và phải báo cáo, nhưng đã chậm mất 2 ngày thời hạn giao hàng. Kết quả với 2 ngày chậm trễ này đã gây thiệt hại thêm trong và gây phiền phức cho cấp trên cũng như cho khách hàng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dấu lỗi không gây thiệt hại nào nhưng cũng không nên phải báo cáo với cấp trên"
+        },
+        {
+          "key": "B",
+          "text": "Trước tiên cần tự xử lý. Khi mình không thể tự xử lý lỗi gây thiệt hại được, lúc ấy mới cần báo cáo với cấp trên"
+        },
+        {
+          "key": "C",
+          "text": "Chuyện càng xấu càng cần phải báo cáo gấp. Càng biết sớm các lỗi do mình, càng có nhiều cách giải quyết và hậu quả càng ít"
+        },
+        {
+          "key": "D",
+          "text": "Chưa xử lý mà đã báo cáo chứng tỏ không có năng lực giải quyết vấn đề"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 10,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-029",
+      "type": "multiple-choice",
+      "question": "Anh W được cấp trên giao cho công việc thiết kế một bộ cử do kiểm tra cho sản phẩm mới. Đây là công việc hơi khó với W và tốn nhiều công sức, anh đã cố gắng ở lại làm thêm giờ. Nhưng tới hẹn vẫn chưa xong, và lo cấp trên khiển trách: \"Không làm kịp tại sao không nói ngay từ đầu!\". Mặc dù vậy, sau đó 2 ngày, W đã hoàn thành được công tác, nhưng anh đã làm lệch kế hoạch của cấp trên và gây khó khăn liên cho những người khác.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần phải quyết định ngay xem có làm kịp công việc hay không"
+        },
+        {
+          "key": "B",
+          "text": "Phải luôn nắm vững các công việc mình đang phụ trách và cần nắm bắt khả năng xử lý công việc của mình"
+        },
+        {
+          "key": "C",
+          "text": "Giữa chừng thấy có vẻ không kịp hẹn, phải báo ngay cho cấp trên"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 10,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-030",
+      "type": "multiple-choice",
+      "question": "Khi mới vào công ty, chị K chẳng biết phải học gì, chỉ biết làm theo chỉ thị của cấp trên. Một hôm, chị gặp và nói chuyện với một người bạn học cũ. Mặc dù cùng một ngành, nhưng chị thấy bạn có nhiều kiến thức hơn hẳn mình.\nChị K cũng gặp một người bạn khác làm việc cho một nhà máy bên. Tuy mới có vài năm kinh nghiệm, nhưng chị bạn hơn hẳn mình về nhiều mặt. Chị K tự hỏi tại sao mình lại thua kém vậy. Chị buồn rầu suy nghĩ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ khi nào được làm việc trong môi trường làm việc tốt, mọi người mới có cơ hội vươn lên"
+        },
+        {
+          "key": "B",
+          "text": "Muốn nâng cao khả năng nghiệp vụ hiện tại, cần luôn luôn để ý sưu tầm các kiến thức và thông tin liên quan đến ngành nghiệp"
+        },
+        {
+          "key": "C",
+          "text": "Không nên mất thời gian cho các câu lạc bộ chuyên ngành mà phải tự học hỏi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 11,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-031",
+      "type": "multiple-choice",
+      "question": "Đây là câu chuyện của vị Trưởng phòng hồi còn là nhân viên phòng thiết kế lúc trẻ. Một hôm có sự khác biệt ý kiến giữa ông với cấp trên. Hai bên tranh luận, lời lẽ qua lại ngày một lớn và ông có thái độ chống đối. Bảy giờ nghĩ lại, ông thấy chính mình đã sai, thế mà lúc đó cứ cãi bừa.\nMột khi đã có thái độ chống đối, rất khó kiềm nén được, và ngày càng mất bình tĩnh.\nSau sự việc trên, quan hệ giữa hai bên xấu đi, gây phiền muộn cho ông suốt một thời gian dài.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không nên phục tùng cấp trên hay người đi trước, mặc dù họ là người có nhiều kinh nghiệm hơn."
+        },
+        {
+          "key": "B",
+          "text": "Luôn phục tùng cấp trên hay người đi trước, mặc dù ý kiến của họ có thể chưa đúng nhưng vì họ là người có nhiều kinh nghiệm hơn."
+        },
+        {
+          "key": "C",
+          "text": "Nếu cấp trên hay người đi trước có ý kiến sai lầm, hãy thẳng thừng phê bình ngay để thực hiện đúng câu \"Mất lòng trước, được lòng sau\""
+        },
+        {
+          "key": "D",
+          "text": "Nếu cấp trên hay người đi trước có sai lầm, hãy nghe thật kỹ, sau đó nếu muốn có ý kiến phải thật bình tĩnh trình bày cho khéo"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 11,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-032",
+      "type": "multiple-choice",
+      "question": "Anh G vào làm công ty được hai năm, là nhân viên bảo trì. Anh thường đi kiểm tra và bảo trì thiết bị trong nhà máy. Trong quá trình làm việc, có đôi lần có công việc cần phải sự giúp sức của nhiều người, anh G có nhờ sự giúp đỡ của một số anh em của bộ phận khác. Mặc dù thế, khi xong việc, anh G thường không nói gì mà chỉ khẽ cúi đầu cảm ơn không thôi rồi đi thẳng. Khi về đến bộ phận bảo trì, anh được biết đã có điện thoại gọi đến than phiền thái độ không được lịch sự và lễ độ của anh và cấp trên đã chỉ thị anh phải trở lại hiện trường để xin lỗi và cảm ơn mọi người.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nhiều cách để giữ lễ phép và đạo đức."
+        },
+        {
+          "key": "B",
+          "text": "Hãy luôn coi mọi người xung quanh là khách hàng."
+        },
+        {
+          "key": "C",
+          "text": "Mọi nhân viên đều có thể không phải chịu trách nhiệm về uy tín của công ty thể hiện qua lời nói và hành động của mình"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 12,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-033",
+      "type": "multiple-choice",
+      "question": "Ba yếu tố tạo nên hiệu quả của công việc",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhận thức rõ vì sao ta làm việc. Biết được các yêu cầu của công việc. Liên tục học tập để nâng cao khả năng"
+        },
+        {
+          "key": "B",
+          "text": "Nhận thức rõ rằng về công việc, hiểu rõ vì sao ta làm việc. Luôn tích cực tự mình nâng cao hứng thú làm việc. Nâng cao khả năng gồm kiến thức, kỹ năng và thái độ làm việc."
+        },
+        {
+          "key": "C",
+          "text": "Chọn đúng công việc phù hợp với năng lực của bản thân. Biết được các yêu cầu của công việc. Luôn cố gắng làm việc."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 12,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-034",
+      "type": "multiple-choice",
+      "question": "Anh B chịu trách nhiệm vận hành một hệ thống xử lý đồ ăn của nhà xưởng. Hàng ngày anh chỉ làm đúng theo yêu cầu và hướng dẫn của cấp trên. Sau 3 năm làm việc, anh không biết khả năng mình tới đâu. Một ngày nọ, anh được giao thêm một công việc khác phức tạp hơn. Anh cảm thấy rất lo lắng và không biết có nên nhận lời làm hay không.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải chọn lựa công việc đúng theo khả năng của mình thì mới đảm bảo có kết quả tốt"
+        },
+        {
+          "key": "B",
+          "text": "Công việc mới là thử thách và cũng là cơ hội để phát triển bản thân. Tuy gặp vất vả nhưng ta có thể học hỏi nhiều kinh nghiệm và kiến thức mới."
+        },
+        {
+          "key": "C",
+          "text": "Mọi nhân viên đều phải tuân thủ công việc được phân công và phải cố gắng hoàn thành tốt."
+        },
+        {
+          "key": "D",
+          "text": "Cần yêu cầu sự hỗ trợ từ cấp trên khi nhận lời làm công việc mới."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 12,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-035",
+      "type": "multiple-choice",
+      "question": "Cấp trên giao cho chị M thu thập các dữ liệu liên quan đến công việc chị M đang phụ trách. Thời hạn là 2 ngày. Chị chăm chỉ làm việc theo yêu cầu nhưng vẫn thắc mắc về cách thực hiện, và cũng không biết các dữ liệu này sẽ dùng để làm gì, mức độ quan trọng ra sao.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các dữ liệu có thể được dùng cho nhiều mục đích, nên việc cần làm là thực hiện đúng các yêu cầu để ra trong thời gian cho phép. Phải hỏi kỹ về thời hạn này để tránh chậm trễ."
+        },
+        {
+          "key": "B",
+          "text": "Để tránh sai sót, nên làm các báo cáo trung gian"
+        },
+        {
+          "key": "C",
+          "text": "Cần hỏi kỹ xem công việc giao phó cho mình sẽ được sử dụng bao giờ và như thế nào. Tùy theo sử dụng cho tài liệu chính thức (báo cáo, trình bày hội nghị...) hay chỉ làm tài liệu hỗ trợ thì các thực hiện sẽ khác đi."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 13,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-036",
+      "type": "multiple-choice",
+      "question": "Chị A được giao tìm cách nâng cao hiệu quả làm việc của một công đoạn lắp ráp của sản phẩm mới. Chị bỏ ra rất nhiều thời gian thử nghiệm theo nhiều cách khác nhau, nhưng đều không thành công. Cuối cùng, cấp trên gợi ý: \"thử suy nghĩ khác cách thông thường, ví dụ thử nghĩ theo kiểu của trẻ con xem sao\". Chị nghe theo và cuối cùng đã giải quyết được vấn đề. Vấn đề nói trên có thể giải quyết bằng nhiều cách nhưng chị đã quá dồn sức vào một định kiến mà không để ý đến các giải pháp khác.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nhiều cách cải tiến công việc. Vấn đề là phải suy nghĩ theo nhiều hướng khác nhau, không nên theo lối mòn"
+        },
+        {
+          "key": "B",
+          "text": "Cần chia ra các bộ phận chuyên biệt, bao gồm bộ phận chuyên môn chuyên nghiên cứu cải tiến, thử nghiệm các phương pháp mới để nâng cao hiệu quả công việc, tránh làm mất nhiều thời gian."
+        },
+        {
+          "key": "C",
+          "text": "Cần hỏi ý kiến của cấp trên ngay khi vướng mắc trong công việc. Cấp trên có nhiều kinh nghiệm xử lý công việc hơn nên sẽ có lời khuyên đúng đắn."
+        },
+        {
+          "key": "D",
+          "text": "Việc thử nghiệm nhiều cách thức khác nhau là quan trọng."
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 13,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-037",
+      "type": "multiple-choice",
+      "question": "Anh A được giao tìm hiểu và báo cáo về một vấn đề xảy ra trong công đoạn làm việc của mình. Anh làm rất nhanh chóng. Nhưng rồi anh bị hỏi về một phần chưa tìm hiểu, anh cứ trả lời đại theo ý suy đoán của chính mình. Khi cấp trên vẫn hỏi: \"có đúng vậy không?\", anh trả lời và lập tức bị là:\"phải nghiên cứu kỹ càng chứ\". Và khi tìm hiểu lại, anh thấy mình đã nhầm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Việc suy đoán có thể dẫn đến các quyết định sai lầm."
+        },
+        {
+          "key": "B",
+          "text": "Sử dụng các câu \"tôi nghĩ rằng...\", \"tôi cho rằng...\", \"tôi nghe nói là...\" có thể gây hậu quả nghiêm trọng"
+        },
+        {
+          "key": "C",
+          "text": "Phải đưa theo nguyên tắc \"3 hiện\" (hiện trường, hiện vật, hiện thực) để xác định thực tế."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 14,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-038",
+      "type": "multiple-choice",
+      "question": "Anh F đã hỏi cặp trên về câu chuyện anh đã gặp sau đây: \"Sau khi vào công ty làm việc được hai năm thì mình tiến tới được chỉ thị mua vật tư, tôi đã đặt hàng và tiếp nhận hàng theo đúng các thủ tục quy định, nhưng đã vất đi tờ giấy nghiệm thu nhỏ. Sau đó tôi bị bộ phận cung tiêu (mua hàng) la tơi bời. Họ bảo rằng: 'Giấy nghiệm thu giá trị như vàng đấy'. Tôi chẳng hiểu gì cả nhưng rất xấu hổ\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giấy tờ to nhỏ bất kể, phải xử lý cẩn thận từng thứ một. Hãy cố gắng tìm hiểu nội dung của giấy tờ, dầu chỉ là một mảnh giấy nhỏ."
+        },
+        {
+          "key": "B",
+          "text": "Nên dựa vào những kiến thức thông thường hiện có để phán đoán."
+        },
+        {
+          "key": "C",
+          "text": "Việc cất giữ tài liệu tốn thời gian và công sức, nhưng không đem lại một hiệu quả nào về mặt công việc. Cần loại bỏ sự lãng phí vô lích này."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 14,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-039",
+      "type": "multiple-choice",
+      "question": "Chị B đang đảm trách một công việc trong một dự án quan trọng của Công ty. Trưởng phòng của chị là người điều phối kế hoạch, hằng ngày cần biết rõ tiến độ thực hiện phần việc của chị và của nhóm.\nNhưng hôm đó sau khi hoàn tất một phần công việc, tới giờ tan sở, chị về nhà mà không báo cáo tiến độ thực hiện. Chị đã bị công ty điện thoại yêu cầu đến công ty ngay và bị trưởng phòng khiển trách. Tuy nhiên chị B vẫn âm ức thấy mình không có lỗi trong việc về nhà mà không báo cáo tiến độ thực hiện công việc.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kết quả công việc của mình sẽ không ảnh hưởng đến tập thể"
+        },
+        {
+          "key": "B",
+          "text": "Nên biết một công việc thường của mình thì có thể, nhưng báo cáo tiến độ thực hiện công việc của mình cho cấp trên sẽ gây phiền hà cho cả nhóm"
+        },
+        {
+          "key": "C",
+          "text": "Việc báo cáo có thể làm vào ngày tiếp theo nếu không có vấn đề gì nghiêm trọng xảy ra"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều sai"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 14,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-040",
+      "type": "multiple-choice",
+      "question": "Anh G được giao trách nhiệm trình bày biểu diễn cho khách hàng xem hệ thống kiểm tra sản phẩm tại nhà máy. Anh đã cho chuyển các máy móc thiết bị cần thiết tới trước.\nNgày trình diễn, trong khi chờ đợi quan khách tập trung đầy đủ, anh bắt đầu chuẩn bị. Các máy kiểm tra đều hoạt động tốt, nhưng khi định xem kết quả kiểm tra trên màn hình thì màn hình không hoạt động.\nKhách đã tập trung đầy đủ khá đông. Anh tìm đủ mọi cách chỉnh màn hình, nhưng màn hình vẫn không lên. Cuối cùng anh đành phải xin lỗi khách ra về. Sau đó anh hỏi ra mới biết màn hình đó đã hư sẵn từ lần trình diễn trước.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần dự đoán các tình huống bất trắc, chuẩn bị để phòng các phương án thay thế khác"
+        },
+        {
+          "key": "B",
+          "text": "Trong không khí bận rộn, cần phải chuẩn bị kỹ lưỡng trước nhiều phương án dự phòng vì khi trình diễn có thể sẽ xảy ra việc không có đủ các điều kiện cần thiết cho thực hiện tốt công việc (như 6 cấm phần, kế hoạch...), các thiết bị hỗ trợ...)"
+        },
+        {
+          "key": "C",
+          "text": "Cần kiểm tra tất cả các thiết bị, không bỏ sót thiết bị nào trước buổi trình diễn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 15,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-041",
+      "type": "multiple-choice",
+      "question": "Anh C vẫn nhớ mãi câu chuyện đội trưởng D đã kể trong buổi họp tuần.\n\"Khoảng 20 năm trước, có một tuyển thủ rất giỏi tên T trong đội bóng đá của Công ty. Anh T luôn phán đoán rất tài tình, biết ngay quả bóng được chuyền về đâu, vào phía cầu môn đối phương hay ra ngoài sân. Anh không bao giờ bỏ công chạy theo các quả bóng đang bay về phía ngoài sân hoặc về phía sân nhà, mà anh chỉ lao theo các quả bóng đang được chuyền về phía cầu môn của đối phương mặc dù vị trí của anh là tiền vệ. Thoạt nhìn, thấy anh hành động có vẻ hợp lý, nhưng mặc dù là một tuyển thủ giỏi, anh vẫn không được mọi người mến chuộng\".\nQua chuyện này, C đã xem xét lại hành động của mình.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tại nơi làm việc, những nỗ lực và thiện chí hỗ trợ tập thể luôn được đánh giá cao và các phán đoán, hành động vị kỷ cá nhân thường bị phê phán"
+        },
+        {
+          "key": "B",
+          "text": "Anh T đã làm hết sức mình dù có thể ghi bàn đem lại thành công cho đội bóng"
+        },
+        {
+          "key": "C",
+          "text": "Đội trưởng cần sắp xếp lại vị trí của cầu thủ T để tận dụng tất cả các khả năng của cầu thủ T"
+        },
+        {
+          "key": "D",
+          "text": "Mỗi cá nhân có những điểm mạnh và điểm yếu và không có cá nhân nào hoàn hảo. Tuy nhiên cần chấp nhận và cải tiến."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 15,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-042",
+      "type": "multiple-choice",
+      "question": "Anh E mới vào làm trong nhà máy tại công đoạn lắp ráp chi tiết. Người quản lý của E nói: \"Nhờ E lấy giúp một vật tư A và một dụng cụ B để cần thực hiện một số công việc gấp\". E không hiểu vật tư A là gì và ngại không hỏi kỹ thêm, nên chỉ lấy giúp dụng cụ B mà thôi.\nChỉ có dụng cụ B không thôi thì không thể làm được công việc. Nên người quản lý phải tự tay đi lấy, thành thử tốn đến 2 lần công.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần hiểu biết rõ công việc đang làm và nơi làm việc"
+        },
+        {
+          "key": "B",
+          "text": "Khi không biết, không hiểu bất kỳ chuyện gì, phải hỏi và xác định rõ nội dung"
+        },
+        {
+          "key": "C",
+          "text": "Cần trao đổi với người quản lý: Khi không làm công việc liên quan thì không nên đi lấy các vật tư và dụng cụ vì dễ dẫn đến sai sót."
+        },
+        {
+          "key": "D",
+          "text": "Phải luôn luôn nghĩ về mục tiêu công việc cần làm"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 16,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-043",
+      "type": "multiple-choice",
+      "question": "Anh C đang tìm cách xử lý một vấn đề nọ. Ban đầu anh đưa ra một số giải pháp, nhưng suy nghĩ kỹ lại, anh thấy không ổn, loại bỏ dần từng cái một, nhưng mãi vẫn chưa tìm được một giải pháp tốt nào.\nNgày hẹn tới gần, anh đành cho bừa một cái trong số các giải pháp đó.\nTuy nhiên, phương án mà C đề xuất đã bị cấp trên ra lệnh sửa chữa lại gần như toàn bộ. Phương án được điều chỉnh sửa lại và miễn cưỡng được chấp nhận. Nhưng khi đưa vào thực hiện gặp rất nhiều trục trặc, và hầu như không có một chút kết quả gì cả.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nhiều phương cách giải quyết. Mà phương cách điều có ưu và khuyết điểm riêng của nó thay đổi theo hoàn cảnh và thời gian."
+        },
+        {
+          "key": "B",
+          "text": "Không nên tốn thời gian suy nghĩ một mình, hãy sớm bàn bạc với người khác về nhiều phương hướng khác nhau cho vấn đề sẽ gặp phải"
+        },
+        {
+          "key": "C",
+          "text": "Cần thông hiểu 7 bước giải quyết vấn đề: mục tiêu, giá thành / chi phí, báo cáo, thời hạn giao hàng, năng suất, trình tự công việc, chất lượng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 16,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-044",
+      "type": "multiple-choice",
+      "question": "Cấp trên của B có đầu óc sắc bén và làm việc giỏi. Mỗi lần đi trình bày, báo cáo công việc, anh thường bị sếp bắt làm lại.\nAnh hiểu thái độ của sếp và luôn cố gắng làm sếp vừa lòng, nên nhiều hôm phải ở lại làm đến khuya. Nhưng mỗi lần trình bày công việc, anh vẫn cảm thấy ngại và bị chỉ trích này nọ.\nAnh giữ kín chuyện này một mình không bàn với ai cả, dần dần mất tự tin, chỉ biết tiếp tục cắm cụi làm việc.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Con người ai cũng có lần thất bại. Không phải chỉ một mình mình thất bại."
+        },
+        {
+          "key": "B",
+          "text": "Ai cũng có lúc buồn trước các trở ngại. Phải cố gắng vượt qua, có vậy mình mới giỏi ra được. Gặp trở ngại là cơ hội để mình trưởng thành hơn. Hãy tìm hiểu nguyên nhân gây thất bại, để làm tốt hơn công việc sau."
+        },
+        {
+          "key": "C",
+          "text": "Cắm cụi làm việc cũng là cách tốt để chứng tỏ khả năng làm việc của mình"
+        },
+        {
+          "key": "D",
+          "text": "Cấp trên nên tìm cách khuyến khích, động viên anh B là việc"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 17,
+      "needsReview": false
+    },
+    {
+      "id": "phan-i-045",
+      "type": "multiple-choice",
+      "question": "Anh A, trưởng bộ phận kho, đến đăng ký mới sinh cháu bé. Cô R thuộc bộ phận Hành chính tiếp anh: \"Mừng anh, hai cháu sinh đôi sao!\" và làm hồ sơ thủ tục.\nVì là chuyện đáng mừng, cô R kể lại chuyện sinh đôi cháu của anh A cho các bạn khác trong công ty. Thấy vậy, anh A đã chỉnh cô R: \"Đó là chuyện riêng tư của tôi mà\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nên nhận thức rằng các thông tin biết được trong công việc không phải là những thông tin cá nhân. Khi nói chuyện với người khác như một người thứ ba, phải phân biệt rạch ròi mình đang đứng trên lập trường công hay tư."
+        },
+        {
+          "key": "B",
+          "text": "Trong khi làm việc cũng như tại nơi làm việc, không nên nói chuyện."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ là chuyện đáng mừng, và không tổn hại đến ai. Mọi người có thể chia sẻ chuyện đáng mừng này."
+        },
+        {
+          "key": "D",
+          "text": "Phải hỏi anh A trước khi chia sẻ câu chuyện. Và có thể nói chuyện này khi hết giờ làm việc."
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 17,
+      "needsReview": false
+    }
+  ]
+}

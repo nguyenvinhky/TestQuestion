@@ -1,0 +1,568 @@
+{
+  "topic": "5s",
+  "source": "CÂU HỎI 5S THI TAY NGHỀ 2025.pdf",
+  "language": "vi",
+  "count": 20,
+  "questions": [
+    {
+      "id": "5s-001",
+      "type": "multiple-choice",
+      "question": "Hãy cho biết định nghĩa của 5S là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5S là Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc, Sẵn sàng"
+        },
+        {
+          "key": "B",
+          "text": "5S là một phương pháp quản lý chất lượng"
+        },
+        {
+          "key": "C",
+          "text": "5S là một phương pháp quản lý và tổ chức nơi làm việc"
+        },
+        {
+          "key": "D",
+          "text": "5S là một phương pháp kiểm tra an toàn"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-002",
+      "type": "multiple-choice",
+      "question": "Quan điểm cơ bản của 5S là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nếu được trang bị phương tiện làm việc đầy đủ, năng suất lao động sẽ được nâng cao"
+        },
+        {
+          "key": "B",
+          "text": "Nếu được trang bị thiết bị sản xuất hiện đại, chất lượng sản phẩm sẽ được nâng cao"
+        },
+        {
+          "key": "C",
+          "text": "Nếu được trang bị bảo hộ đầy đủ, tính an toàn khi làm việc sẽ được nâng cao"
+        },
+        {
+          "key": "D",
+          "text": "Nếu có môi trường làm việc ngăn nắp, gọn gàng, sạch sẽ làm cho tinh thần của người làm việc sẽ được thoải mái"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-003",
+      "type": "multiple-choice",
+      "question": "Nơi xuất phát và áp dụng đầu tiên của chương trình 5S từ nước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mỹ"
+        },
+        {
+          "key": "B",
+          "text": "Anh"
+        },
+        {
+          "key": "C",
+          "text": "Nhật Bản"
+        },
+        {
+          "key": "D",
+          "text": "Hàn Quốc"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-004",
+      "type": "multiple-choice",
+      "question": "Hãy cho biết thứ tự đúng các bước thực hiện của 5S là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sạch sẽ, Sàng lọc, Sắp xếp, Sẵn sàng, Săn sóc"
+        },
+        {
+          "key": "B",
+          "text": "Sàng lọc, Sắp xếp, Săn sóc, Sạch sẽ, Sẵn sàng"
+        },
+        {
+          "key": "C",
+          "text": "Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc, Sẵn sàng"
+        },
+        {
+          "key": "D",
+          "text": "Sắp xếp, Sàng lọc, Sạch sẽ, Săn sóc, Sẵn sàng"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-005",
+      "type": "multiple-choice",
+      "question": "Mục đích yêu cầu cụ thể của bước Sàng lọc là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân loại vật thường dùng, vật ít dùng và vật không dùng"
+        },
+        {
+          "key": "B",
+          "text": "Phân loại vật cần thiết và không cần thiết, loại bỏ vật không cần thiết, xác định đúng số lượng vật cần thiết"
+        },
+        {
+          "key": "C",
+          "text": "Loại bỏ tất cả các vật không cần thiết"
+        },
+        {
+          "key": "D",
+          "text": "Ghi thẻ đỏ các vật không cần thiết để các bộ phận khác có thể cần dùng đến"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-006",
+      "type": "multiple-choice",
+      "question": "Vật dụng nào sau đây là cần thiết cho công việc của bạn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bông hoa, đồ dùng trang trí để có cảm hứng làm việc"
+        },
+        {
+          "key": "B",
+          "text": "Tài liệu, hướng dẫn công việc lỗi thời"
+        },
+        {
+          "key": "C",
+          "text": "Dụng cụ, tool gá ba tháng rồi chưa sử dụng"
+        },
+        {
+          "key": "D",
+          "text": "Mũi hàn, nhíp, dây chì… sử dụng hàng ngày."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-007",
+      "type": "multiple-choice",
+      "question": "Nguyên tắc của yêu cầu bước Sắp xếp là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sắp xếp các vật cần dùng và cả vật không cần dùng"
+        },
+        {
+          "key": "B",
+          "text": "Sắp xếp tất cả các vật không cần dùng theo phương pháp khoa học, ngăn nắp và thuận tiện"
+        },
+        {
+          "key": "C",
+          "text": "Sắp xếp mọi vật theo quy trình sản xuất nước chảy"
+        },
+        {
+          "key": "D",
+          "text": "Sắp xếp vật cần dùng sao cho dễ thấy, dễ lấy, dễ tìm và dễ cắt vào đúng chỗ"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "5s-008",
+      "type": "multiple-choice",
+      "question": "Vật dụng chỉ được sử dụng mỗi tháng một lần hoặc ít hơn thì nên sắp xếp thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngay trước mắt, tại vị trí dễ lấy nhất"
+        },
+        {
+          "key": "B",
+          "text": "Trong tầm với tay"
+        },
+        {
+          "key": "C",
+          "text": "Lưu trữ tại khu vực chỉ định bên ngoài bàn làm việc"
+        },
+        {
+          "key": "D",
+          "text": "Cất trong ngăn tủ bàn làm việc"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-009",
+      "type": "multiple-choice",
+      "question": "Khi vật dụng không được sắp xếp đúng vị trí, trực quan và khoa học thì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không biết vị trí chính xác đồ dùng, dụng cụ ở đâu để lấy sử dụng"
+        },
+        {
+          "key": "B",
+          "text": "Mất thời gian tìm kiếm sản phẩm"
+        },
+        {
+          "key": "C",
+          "text": "Phải hỏi leader, người phụ trách hoặc những người xung quanh để tìm vật dụng, dụng cụ đó"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-010",
+      "type": "multiple-choice",
+      "question": "Mục đích của việc vệ sinh là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp giữ nơi làm việc luôn được ngăn nắp"
+        },
+        {
+          "key": "B",
+          "text": "Giúp dễ kiểm tra, phát hiện bất thường và có hành động khắc phục kịp thời để máy móc, thiết bị hoạt động được bền và tốt hơn"
+        },
+        {
+          "key": "C",
+          "text": "Giúp con người ý thức được luôn giữ sạch sẽ chỗ bàn thân"
+        },
+        {
+          "key": "D",
+          "text": "Để tạo thuận lợi trong sắp xếp các vật cần thiết"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-011",
+      "type": "multiple-choice",
+      "question": "Mục đích của việc sàn sóc là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhằm duy trì kết quả của việc vệ sinh"
+        },
+        {
+          "key": "B",
+          "text": "Nhằm duy trì kết quả của việc sắp xếp"
+        },
+        {
+          "key": "C",
+          "text": "Nhằm duy trì kết quả của việc sàng lọc"
+        },
+        {
+          "key": "D",
+          "text": "Nhằm duy trì kết quả của 3 bước đầu tiên"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-012",
+      "type": "multiple-choice",
+      "question": "Điều nào sau đây là đúng khi thực hiện 5S?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mọi khu vực trong nhà máy đều sử dụng một bộ tiêu chuẩn 5S chung về dán nhãn, định danh, kẻ vạch..."
+        },
+        {
+          "key": "B",
+          "text": "Mỗi khu vực sẽ áp dụng bộ tiêu chuẩn 5S riêng tùy theo đặc thù của từng khu vực"
+        },
+        {
+          "key": "C",
+          "text": "Tần dụng những thứ hiện có ở từng khu vực để làm 5S đề nất kiệm chi phí"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án trên đều đúng"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-013",
+      "type": "multiple-choice",
+      "question": "Làm sao để nhận diện trực quan vật tư đang làm và đã làm xong trên dây làm việc bằng 5S?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để vật tư đang làm và đã làm xong vào hai khay chứa khác nhau"
+        },
+        {
+          "key": "B",
+          "text": "Để vật tư đang làm và đã làm xong vào một khay chứa nhưng xoay ngược chiều nhau"
+        },
+        {
+          "key": "C",
+          "text": "Để vật tư đang làm và đã làm xong vào một khay chứa nhưng phân nhận diện bằng cách phân biệt theo màu sắc tương ứng"
+        },
+        {
+          "key": "D",
+          "text": "Không có tiêu chuẩn bắt buộc, tùy mỗi người có cách phân biệt riêng"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "5s-014",
+      "type": "multiple-choice",
+      "question": "Ý nghĩa của việc sàn sàng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thực hiện 4S một cách tự giác không cần giám sát hay nhắc nhở"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện 4S trở thành thói quen, như là một cách sống"
+        },
+        {
+          "key": "C",
+          "text": "Thực hiện 4S trở thành văn hóa của công ty"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-015",
+      "type": "multiple-choice",
+      "question": "Phát biểu nào sau đây là đúng khi duy trì hoạt động 5S tại nơi làm việc?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần giữ mọi thứ ngăn nắp, đúng vị trí cả trước, trong và sau khi làm việc"
+        },
+        {
+          "key": "B",
+          "text": "Khi rời khỏi nơi làm việc (nghỉ giải lao, ăn trưa…) hay khi kết thúc ca làm việc, cần đảm bảo mọi thứ đúng theo tiêu chuẩn 5S quy định."
+        },
+        {
+          "key": "C",
+          "text": "Cần giữ mọi thứ ngăn nắp, đúng vị trí trước khi nghỉ cuối tuần"
+        },
+        {
+          "key": "D",
+          "text": "Cần đảm bảo mọi thứ gọn gàng, ngăn nắp khi có yêu cầu từ leader hoặc quản lý"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-016",
+      "type": "multiple-choice",
+      "question": "Để duy trì sạch sẽ và ngăn nắp, cần phải làm gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiết lập tiêu chuẩn vệ sinh, sạch sẽ làm cơ sở cho việc thực hiện 5S"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện việc chuẩn sắp xếp khu vực làm việc, máy móc thiết bị, dụng cụ"
+        },
+        {
+          "key": "C",
+          "text": "Kiểm tra thường xuyên và cập nhật tiêu chuẩn mới"
+        },
+        {
+          "key": "D",
+          "text": "Cả 3 đáp án đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-017",
+      "type": "multiple-choice",
+      "question": "Phương pháp thực hiện 5S hàng ngày tại nơi làm việc thường được áp dụng là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Duy trì 5S tại nơi làm việc suốt thời gian làm việc"
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện 5S theo kế hoạch định kỳ"
+        },
+        {
+          "key": "C",
+          "text": "Thực hiện 5S khi có sự kiểm tra, đánh giá"
+        },
+        {
+          "key": "D",
+          "text": "Thực hiện 5S khoảng 5 - 10 phút đầu giờ và cuối giờ làm việc hằng ngày"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-018",
+      "type": "multiple-choice",
+      "question": "Yếu tố cơ bản để 5S thành công là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ban lãnh đạo cam kết và hỗ trợ thực hiện"
+        },
+        {
+          "key": "B",
+          "text": "Có chương trình đào tạo và hướng dẫn thực hiện hiệu quả"
+        },
+        {
+          "key": "C",
+          "text": "Mọi người được đào tạo về 5S, tự giác thực hiện và xem 5S như là trách nhiệm của mình"
+        },
+        {
+          "key": "D",
+          "text": "Các câu trên đều đúng"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-019",
+      "type": "multiple-choice",
+      "question": "Công cụ quản lý bằng trực quan áp dụng trong 5S là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là hệ thống camera giám sát để phát hiện các khu vực bị bẩn"
+        },
+        {
+          "key": "B",
+          "text": "Là hệ thống đánh giá kết quả thực hiện 5S"
+        },
+        {
+          "key": "C",
+          "text": "Là hệ thống hình ảnh, vạch giới hạn, tên định danh, mũi tên định hướng"
+        },
+        {
+          "key": "D",
+          "text": "Là tiêu chuẩn kiểm tra"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "5s-020",
+      "type": "multiple-choice",
+      "question": "Thực hiện 5S giúp cải thiện được điều gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp nâng cao năng suất, chất lượng, tinh thần làm việc, giảm chi phí, ngăn ngừa tai nạn, giao hàng đúng hạn"
+        },
+        {
+          "key": "B",
+          "text": "Giúp xây dựng tinh thần đoàn kết của tất cả mọi người trong công ty"
+        },
+        {
+          "key": "C",
+          "text": "Giúp mọi người biết cách vệ sinh nhà xưởng và thiết bị"
+        },
+        {
+          "key": "D",
+          "text": "Giúp nâng cao kiến thức trong công việc hàng ngày"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    }
+  ]
+}

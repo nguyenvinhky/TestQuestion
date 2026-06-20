@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-topic="5s">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ôn tập trắc nghiệm</title>
+<link rel="stylesheet" href="assets/quiz-styles.css" />
+</head>
+<body>
+<div class="wrap">
+  <header class="app-bar">
+    <div class="brand">📚 Ôn tập trắc nghiệm<small id="src">5S</small></div>
+    <div class="controls">
+      <div class="seg" id="mode">
+        <button data-m="test">Kiểm tra</button>
+        <button data-m="study">Học</button>
+      </div>
+      <button class="icon-btn" id="theme" title="Sáng / Tối">🌙</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+
+  <section class="status">
+    <div class="bar"><i id="bar"></i></div>
+    <div class="stats">
+      <span id="pos">0/0</span>
+      <span class="streak" id="streak">🔥 0</span>
+      <span id="score">✓ 0 · ✗ 0</span>
+    </div>
+  </section>
+
+  <main id="stage"></main>
+</div>
+
+<footer class="nav">
+  <div class="nav-in"><div class="dots" id="dots"></div></div>
+</footer>
+
+<div class="modal" id="results" hidden>
+  <div class="sheet">
+    <h2 style="margin:.2rem 0 .2rem">Kết quả</h2>
+    <div class="score-ring" id="ring"><span>0%</span></div>
+    <p id="res-sub" style="color:var(--muted)"></p>
+    <div class="miss-list" id="miss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn primary" id="btn-review">Ôn lại câu sai</button>
+      <button class="btn ghost" id="btn-restart">Làm lại</button>
+      <button class="btn ghost" id="res-close">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/quiz-app.js"></script>
+</body>
+</html>

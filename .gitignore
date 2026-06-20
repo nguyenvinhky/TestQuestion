@@ -1,0 +1,4 @@
+﻿# Large source scans + build-time intermediates (NOT part of the deployed site)
+*.pdf
+work/
+*.output
