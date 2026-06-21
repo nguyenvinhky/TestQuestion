@@ -1180,7 +1180,9 @@
       ],
       "correctKey": "D",
       "explanation": "",
-      "images": [],
+      "images": [
+        "images/esd-042-fig1.png"
+      ],
       "page": 9,
       "needsReview": false
     },
