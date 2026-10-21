@@ -6,7 +6,7 @@ const Q = (window.Q = {});
 const TOPICS = [
   { key: "5s", label: "5S", file: "data/questions-5s.json", icon: "🧹", count: 20,
     desc: "Sàng lọc · Sắp xếp · Sạch sẽ · Săn sóc · Sẵn sàng" },
-  { key: "esd", label: "ESD", file: "data/questions-esd.json", icon: "⚡", count: 55,
+  { key: "esd", label: "ESD", file: "data/questions-esd.json", icon: "⚡", count: 45,
     desc: "Phòng chống tĩnh điện & kiểm soát chất lượng" },
   { key: "phan-i", label: "Quy tắc ứng xử", file: "data/questions-phan-i.json", icon: "📘", count: 45,
     desc: "Sổ tay nhân viên / Quy tắc ứng xử" },
