@@ -1,32 +1,32 @@
 {
   "topic": "esd",
-  "source": "CÂU HỎI ÔN TẬP ESD & Quy Trình Kiểm Soát Chất Lượng.pdf",
+  "source": "CÂU HỎI ÔN TẬP ESD VÀ QUY TRÌNH KIỂM SOÁT CHẤT LƯỢNG",
   "language": "vi",
-  "count": 55,
+  "count": 45,
   "questions": [
     {
       "id": "esd-001",
       "type": "multiple-choice",
-      "question": "ESD là gì? (1đ)",
+      "question": "ESD (Electrostatic Discharge) là gì? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Hiện tượng phóng điện."
+          "text": "Sự phóng điện tĩnh điện đột ngột giữa hai vật có điện thế khác nhau."
         },
         {
           "key": "B",
-          "text": "Hiện tượng trung hòa dòng điện."
+          "text": "Dòng điện chạy liên tục trong dây dẫn."
         },
         {
           "key": "C",
-          "text": "Hiện tượng kích điện."
+          "text": "Hiện tượng đo điện trở của linh kiện."
         },
         {
           "key": "D",
-          "text": "Tất cả đều sai."
+          "text": "Quá trình cấp nguồn điện cho thiết bị."
         }
       ],
-      "correctKey": "D",
+      "correctKey": "A",
       "explanation": "",
       "images": [],
       "page": 1,
@@ -35,7 +35,119 @@
     {
       "id": "esd-002",
       "type": "multiple-choice",
-      "question": "Các ảnh hưởng của ESD như thế nào? (1đ)",
+      "question": "EPA (ESD Protected Area) là: (1 điêm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khu vực nhạy cảm với tĩnh điện"
+        },
+        {
+          "key": "B",
+          "text": "Khu vực có yêu cầu bảo vệ tĩnh điện"
+        },
+        {
+          "key": "C",
+          "text": "Khu vực được bảo vệ chồng tĩnh điện"
+        },
+        {
+          "key": "D",
+          "text": "Khu vực có yêu câu xử lý tĩnh điện"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "esd-003",
+      "type": "multiple-choice",
+      "question": "ESDS (Electrostatic Discharge Sensitive Device) là gì? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiết bị dùng để kiểm tra ESD."
+        },
+        {
+          "key": "B",
+          "text": "Linh kiện hoặc sản phẩm nhạy cảm với phóng tĩnh điện."
+        },
+        {
+          "key": "C",
+          "text": "Khu vực kiểm soát ESD"
+        },
+        {
+          "key": "D",
+          "text": "Thiết bị nối đất."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "esd-004",
+      "type": "multiple-choice",
+      "question": "Vì sao ESDS cần được đóng gói bằng bao bì ESD trong quá trình vận chuyển? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để chống ẩm mốc."
+        },
+        {
+          "key": "B",
+          "text": "Để giảm khôi lượng hàng hoa."
+        },
+        {
+          "key": "C",
+          "text": "Để bảo vệ ESDS khỏi các rủi ro tĩnh điện trong quá trình vận chuyễn và lưu trữ."
+        },
+        {
+          "key": "D",
+          "text": "Để chống bụi hoàn toàn."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "esd-005",
+      "type": "multiple-choice",
+      "question": "Mục đích chính của chương trình kiểm soát ESD là gì? (1 điềm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tốc độ sản xuất"
+        },
+        {
+          "key": "B",
+          "text": "Tránh hư hỏng thiết bị điện tử trong giao nhận, sản xuất, kiểm tra, vận chuyển, dịch vụ và sửa chữa"
+        },
+        {
+          "key": "C",
+          "text": "Giảm số lượng tài liệu đào tạo"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ bảo vệ thiết bị đo"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 1,
+      "needsReview": false
+    },
+    {
+      "id": "esd-006",
+      "type": "multiple-choice",
+      "question": "Anh hưởng của ESD như thể nào? (1 điểm)",
       "options": [
         {
           "key": "A",
@@ -61,165 +173,53 @@
       "needsReview": false
     },
     {
-      "id": "esd-003",
-      "type": "multiple-choice",
-      "question": "Làm cách nào để ngăn ngừa ESD tại nơi làm việc? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Chỉ cần sử dụng áo tĩnh điện để ngăn ngừa tĩnh điện."
-        },
-        {
-          "key": "B",
-          "text": "Chỉ cần sử dụng các sản phẩm có các dấu hiệu phòng chống tĩnh điện."
-        },
-        {
-          "key": "C",
-          "text": "Chỉ sử dụng sản đặc biệt để khử tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Kiểm soát và hạn chế sự nạp & phóng tĩnh điện."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 1,
-      "needsReview": false
-    },
-    {
-      "id": "esd-004",
-      "type": "multiple-choice",
-      "question": "Các cách phòng ngừa tĩnh điện tại nơi làm việc? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tắt hết mọi thiết bị trong giờ giải lao."
-        },
-        {
-          "key": "B",
-          "text": "Định kỳ kiểm tra nối đất sàn chống tĩnh điện."
-        },
-        {
-          "key": "C",
-          "text": "Định kỳ kiểm tra điện áp nguồn cung cấp cho các thiết bị nhạy tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều sai."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 1,
-      "needsReview": false
-    },
-    {
-      "id": "esd-005",
-      "type": "multiple-choice",
-      "question": "Trong việc phòng ngừa tĩnh điện nhiệm vụ hàng ngày của công nhân là gì ? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Kiểm tra vòng đeo tay và dây dẫn khử tĩnh điện hàng ngày."
-        },
-        {
-          "key": "B",
-          "text": "Cẩn thận khi làm việc với các vật tư có dấu hiệu (nhãn) phòng chống tĩnh điện."
-        },
-        {
-          "key": "C",
-          "text": "Lau sạch giày trước khi vào khu vực phòng chống tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Kiểm tra giấy khử tĩnh điện hàng ngày & kiểm tra vòng đeo tay và dây dẫn khử tĩnh điện hằng ngày."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 1,
-      "needsReview": false
-    },
-    {
-      "id": "esd-006",
-      "type": "multiple-choice",
-      "question": "Cách đeo vòng đeo tay và dây dẫn khử tĩnh điện ESD đúng? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Đeo vào phần trên cao của cẳng tay, phần kim loại tiếp xúc nằm ở mặt ngoài cẳng tay."
-        },
-        {
-          "key": "B",
-          "text": "Đeo vào phần trên cao của cẳng tay, phần kim loại tiếp xúc nằm ở mặt trong cẳng tay."
-        },
-        {
-          "key": "C",
-          "text": "Đeo vào phần bên dưới của cổ tay, phần kim loại tiếp xúc nằm ở mặt trong cổ tay."
-        },
-        {
-          "key": "D",
-          "text": "Đeo vào tay bên trái, vì sẽ không làm vướng thao tác của tay phải."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 2,
-      "needsReview": false
-    },
-    {
       "id": "esd-007",
       "type": "multiple-choice",
-      "question": "Vì sao phải kiểm tra dây nối đất (ESD) tại bàn làm việc: (1đ)",
+      "question": "Các biện pháp phòng ngừa ESD tại nơi làm việc gồm những gì? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Để chống điện giật cho người làm việc."
+          "text": "Kiếm tra dây đeo tay ESD theo quy định."
         },
         {
           "key": "B",
-          "text": "Để khi có hiện tượng quá tải của dây điện chính sẽ có mạch rẽ để phân dòng."
+          "text": "Kiểm tra hệ thống nối đất và sàn ESD theo kế hoạch hiện hành."
         },
         {
           "key": "C",
-          "text": "Để ngăn ngừa hư hỏng các linh kiện điện tử."
+          "text": "Sử dụng bao bì ESD phù hợp cho linh kiện nhạy cảm ESD."
         },
         {
           "key": "D",
-          "text": "Để bảo đảm dòng điện cung cấp cho kính hiển vi & mỏ hàn được ổn định."
+          "text": "Tất cả các đáp án trên."
         }
       ],
-      "correctKey": "C",
+      "correctKey": "D",
       "explanation": "",
       "images": [],
-      "page": 2,
+      "page": 1,
       "needsReview": false
     },
     {
       "id": "esd-008",
       "type": "multiple-choice",
-      "question": "Tại sao phải kiểm tra ESD từng chiếc giày mà không kiểm tra cùng lúc cả 2 chiếc? (1đ)",
+      "question": "Nhiệm vụ hằng ngày của người vận hành trước khi thao tác với ESDS là gì? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Để kiểm tra xem hệ thống đó thử giày của máy thử có hoạt động bình thường không."
+          "text": "Chỉ kiểm tra khi thiết bị có dầu hiệu hư hỏng"
         },
         {
           "key": "B",
-          "text": "Để kiểm tra độ sạch của từng chiếc giày."
+          "text": "Cần thận khi làm việc với các vật tư có dấu hiệu (nhãn) bảo vệ chống tĩnh điện."
         },
         {
           "key": "C",
-          "text": "Để giảm sức nặng mà máy test phải chịu đựng, máy sẽ dùng thời gian lâu hơn."
+          "text": "Bỏ qua kiểm tra nếu đã kiểm tra vào ngày hôm trước."
         },
         {
           "key": "D",
-          "text": "Để thử hiện chính xác chiếc giày nào bị hư và không còn chức năng khử tĩnh điện trong trường hợp có 1 chiếc bị hư hỏng."
+          "text": "Kiểm tra hệ thống nỗi đất cá nhân áp dụng cho vị trí làm việc theo hướng dẫn, như giày ESD và/hoặc dây đeo tay ESD"
         }
       ],
       "correctKey": "D",
@@ -231,26 +231,26 @@
     {
       "id": "esd-009",
       "type": "multiple-choice",
-      "question": "Mục đích của việc phải kiểm tra dây nối đất (ESD) tại bàn làm việc là để làm gì? (1đ)",
+      "question": "Cách đeo dây đeo tay ESD nào dưới đây là đúng? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Để đảm bảo an toàn, chống điện giật cho người làm việc."
+          "text": "Đeo lỏng bên ngoài tay áo để tạo cảm giác thoải mái."
         },
         {
           "key": "B",
-          "text": "Để bảo đảm dòng điện & điện áp cung cấp cho kính hiển vi & mỏ hàn được ổn định."
+          "text": "Đeo vừa khít, phần dẫn điện tiếp xúc trực tiếp với da và kết nối đúng điểm tiếp đất hoặc thiết bị giám sát"
         },
         {
           "key": "C",
-          "text": "Để dẫn các điện tích dương sinh ra trong quá trình làm việc về dây dẫn để trung hòa."
+          "text": "Đeo bên ngoài găng tay"
         },
         {
           "key": "D",
-          "text": "Tất cả đều sai."
+          "text": "Chỉ cần đeo dây, không cần kết nối với điểm tiếp đất."
         }
       ],
-      "correctKey": "D",
+      "correctKey": "B",
       "explanation": "",
       "images": [],
       "page": 2,
@@ -259,23 +259,51 @@
     {
       "id": "esd-010",
       "type": "multiple-choice",
-      "question": "Để kiểm soát hiệu quả ESD ở nơi làm việc, chúng ta cần phải như thế nào? (1đ)",
+      "question": "Vì sao phải kiểm tra dây nối đất (ESD) tại bàn làm việc: (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Không lê chân, bàn chân & giày khi di chuyển."
+          "text": "Để chống điện giật cho người làm việc."
         },
         {
           "key": "B",
-          "text": "Không chải đầu tại nơi làm việc."
+          "text": "Để khi có hiện tượng quá tải của dây điện chính sẽ có mạch rẽ để phân dòng"
         },
         {
           "key": "C",
-          "text": "Không được chạm vào vật liệu có độ nhạy tĩnh điện."
+          "text": "Để bảo đảm đường dẫn điện tích từ bàn và thiết bị ESD xuống đất hoạt động đúng quy định."
         },
         {
           "key": "D",
-          "text": "Tất cả các trả lời trên đều đúng."
+          "text": "Để bảo đảm dòng điện cung cấp cho kính hiển vi và mỏ hàn được ổn định."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "esd-011",
+      "type": "multiple-choice",
+      "question": "Tại sao phải kiếm tra ESD từng chiếc giày mà không kiểm tra cùng lúc cả hai chiếc? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để kiểm tra xem bệ đứng để thử giày của thiết bị kiểm tra ESD có hoạt động bình thường khong"
+        },
+        {
+          "key": "B",
+          "text": "Để kiểm tra độ sạch của từng chiếc giày."
+        },
+        {
+          "key": "C",
+          "text": "Để giảm sức nặng mà thiết bị kiếm tra ESD phải chịu đựng, máy sẽ dùng thời gian lâu hơn"
+        },
+        {
+          "key": "D",
+          "text": "Đế phát hiện chính xác chiếc giày nào bị hư và không còn chức năng ESD trong trường hợp có một chiếc bị hư hỏng"
         }
       ],
       "correctKey": "D",
@@ -285,17 +313,17 @@
       "needsReview": false
     },
     {
-      "id": "esd-011",
+      "id": "esd-012",
       "type": "multiple-choice",
-      "question": "Nếu bạn không chắc về vật dụng có nhạy cảm với ESD hay không, bạn phải: (1đ)",
+      "question": "Nếu bạn không chắc về vật dụng có nhạy cảm với ESD hay không, bạn phải: (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Xử lí vật đó như là vật nhạy cảm với ESD."
+          "text": "Xử lý vật đó như là vật nhạy cảm với ESD"
         },
         {
           "key": "B",
-          "text": "Xử lí vật đó như những vật khác."
+          "text": "Xử lý vật đó như những vật khác."
         },
         {
           "key": "C",
@@ -303,7 +331,175 @@
         },
         {
           "key": "D",
-          "text": "Không có câu trả lời nào đúng cả."
+          "text": "Không có câu trả lời nào đúng ca."
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "esd-013",
+      "type": "multiple-choice",
+      "question": "Phát biểu nào đúng về giày ESD? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giày ESD tạo đường dẫn điện tích từ cơ thể xuống sàn ESD khi người vận hành đứng hoặc di chuyển trong EPA."
+        },
+        {
+          "key": "B",
+          "text": "Giày ESD thay thế hoàn toàn dây đeo tay trong mọi trường hợp"
+        },
+        {
+          "key": "C",
+          "text": "Giày ESD hoạt động hiệu qua tren mọi loại san."
+        },
+        {
+          "key": "D",
+          "text": "Khi đã mang giày ESD thì không cần kiếm tra hằng ngày."
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "esd-014",
+      "type": "multiple-choice",
+      "question": "Chức năng của bao bì bảo vệ ESD phù hợp là gì? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo vệ sản phẩm chứa bên trong khỏi hư hỏng."
+        },
+        {
+          "key": "B",
+          "text": "Làm giảm đi khả năng kêt dính của chất hàn."
+        },
+        {
+          "key": "C",
+          "text": "Bảo vệ linh kiện nhạy cảm với ESD khỏi các rủi ro ESD trong bảo quản và vận chuyển."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả câu trả lời trên đều đúng."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 2,
+      "needsReview": false
+    },
+    {
+      "id": "esd-015",
+      "type": "multiple-choice",
+      "question": "Vật liệu tiêu tán tĩnh điện có đặc điểm nào sau đây? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng điện tích trên bề mặt vật liệu."
+        },
+        {
+          "key": "B",
+          "text": "Cho phép điện tích tiêu tán có kiểm soát, chậm hơn vật dẫn điện."
+        },
+        {
+          "key": "C",
+          "text": "Ngăn cản hoàn toàn sự di chuyển của điện tích."
+        },
+        {
+          "key": "D",
+          "text": "Không cần nỗi đất khi sử dụng trong EPA."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "esd-016",
+      "type": "multiple-choice",
+      "question": "Vật liệu cách điện là gì? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vật liệu cho phép điện tích di chuyển dễ dàng"
+        },
+        {
+          "key": "B",
+          "text": "Vật liệu cản trở sự di chuyển của điện tích và khó loại bỏ điện tích bằng cách nối đất trực tiếp."
+        },
+        {
+          "key": "C",
+          "text": "Vật liệu luôn an toàn để đặt gần linh kiện ESDS."
+        },
+        {
+          "key": "D",
+          "text": "Vật liệu có thể thay thể bao bì ESD."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "esd-017",
+      "type": "multiple-choice",
+      "question": "Phát biểu nào đúng về điện tích tĩnh điện sinh ra khi đi bộ trên thảm? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện áp phát sinh luôn bằng 220 V."
+        },
+        {
+          "key": "B",
+          "text": "Điện áp phát sinh luôn bằng 30.000 V."
+        },
+        {
+          "key": "C",
+          "text": "Mức điện áp có thể thay đổi tùy loại thảm, giày và điều kiện môi trường"
+        },
+        {
+          "key": "D",
+          "text": "Đi bộ trên thảm không thể tạo ra điện tích tĩnh điện."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "esd-018",
+      "type": "multiple-choice",
+      "question": "Khi kiếm tra giày ESD tại thiết bị kiểm tra, yêu cầu nào đúng? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mang giày và trang phục theo quy định, bảo đảm đế giày sạch và thực hiện đúng hướng dẫn của máy."
+        },
+        {
+          "key": "B",
+          "text": "Có thể bỏ qua một chiếc giày nếu chiếc còn lại đạt."
+        },
+        {
+          "key": "C",
+          "text": "Có thể tiếp tục vào EPA khi máy báo không đạt nếu đơn hàng gấp."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ cần kiểm tra khi giày có dầu hiệu hư hỏng."
         }
       ],
       "correctKey": "A",
@@ -313,269 +509,17 @@
       "needsReview": false
     },
     {
-      "id": "esd-012",
-      "type": "multiple-choice",
-      "question": "Giày ESD giúp phòng chống sự phóng tĩnh điện cho: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Người thao tác hàn linh kiện bằng tay."
-        },
-        {
-          "key": "B",
-          "text": "Người vận hành đứng và di chuyển."
-        },
-        {
-          "key": "C",
-          "text": "Người vận hành ngồi."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các câu trả lời trên đều đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 3,
-      "needsReview": false
-    },
-    {
-      "id": "esd-013",
-      "type": "multiple-choice",
-      "question": "Nếu như không kiểm soát được ESD trong sản xuất, kết quả thường là: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tồn nhiều tiền hơn cho công ty."
-        },
-        {
-          "key": "B",
-          "text": "Làm cho chất lượng sản phẩm không tốt."
-        },
-        {
-          "key": "C",
-          "text": "Khách hàng không hài lòng."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các câu trả lời trên đều đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 3,
-      "needsReview": false
-    },
-    {
-      "id": "esd-014",
-      "type": "multiple-choice",
-      "question": "Các bao bì chống dụng cụ hay sản phẩm có độ nhạy tĩnh điện sẽ: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Bảo vệ các các sản phẩm chứa bên trong khỏi hư hỏng."
-        },
-        {
-          "key": "B",
-          "text": "Làm giảm đi khả năng kết dính của chất hàn."
-        },
-        {
-          "key": "C",
-          "text": "Bảo vệ những dụng cụ, sản phẩm không bị hư hại do tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các câu trả lời trên đều đúng."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 3,
-      "needsReview": false
-    },
-    {
-      "id": "esd-015",
-      "type": "multiple-choice",
-      "question": "Những vật liệu không tích điện thì: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Làm giảm độ bám ở nơi làm việc."
-        },
-        {
-          "key": "B",
-          "text": "Dẫn điện chậm, do đó làm hư hỏng những vật liệu nhạy cảm với ESD."
-        },
-        {
-          "key": "C",
-          "text": "Chống lại sự dẫn truyền của dòng điện."
-        },
-        {
-          "key": "D",
-          "text": "Khi nối đất sẽ làm giảm sự thiệt hại."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 3,
-      "needsReview": false
-    },
-    {
-      "id": "esd-016",
-      "type": "multiple-choice",
-      "question": "Vật dẫn điện là: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Vật bảo vệ dây dẫn điện để tránh sự va chạm vào nhau"
-        },
-        {
-          "key": "B",
-          "text": "Vật liệu cản trở sự di chuyển của điện áp"
-        },
-        {
-          "key": "C",
-          "text": "Vật liệu cho phép điện áp đi qua."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều sai."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 4,
-      "needsReview": false
-    },
-    {
-      "id": "esd-017",
-      "type": "multiple-choice",
-      "question": "Vật cách điện là: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Vật có khả năng cản trở sự di chuyển của điện áp."
-        },
-        {
-          "key": "B",
-          "text": "Vật có khả năng cản trở sự di chuyển của dòng điện."
-        },
-        {
-          "key": "C",
-          "text": "Là những vật liệu làm suy giảm sự tích điện."
-        },
-        {
-          "key": "D",
-          "text": "Những thiết bị có yêu cầu nối đất."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [],
-      "page": 4,
-      "needsReview": false
-    },
-    {
-      "id": "esd-018",
-      "type": "multiple-choice",
-      "question": "Khi đi bộ trên thảm sàn nhà có thể gây nên điện áp tĩnh điện là: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Khoảng 220 Volt."
-        },
-        {
-          "key": "B",
-          "text": "Khoảng 30.000 Volt."
-        },
-        {
-          "key": "C",
-          "text": "Khoảng 500 Volt."
-        },
-        {
-          "key": "D",
-          "text": "Không đáng kể chừng 24 Volt."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 4,
-      "needsReview": false
-    },
-    {
       "id": "esd-019",
       "type": "multiple-choice",
-      "question": "Với điện áp tĩnh điện bao nhiêu Volt thì con người có thể cảm nhận được? (1đ)",
+      "question": "Giải thích nào cho ký hiệu dưới đây là đúng nhất? (1 điểm) EPA \"CÓ ẢNH\"",
       "options": [
         {
           "key": "A",
-          "text": "Khoảng 220 Volt."
+          "text": "Khu vực được bảo vệ chống tĩnh điện"
         },
         {
           "key": "B",
-          "text": "Khoảng 3.000 Volt."
-        },
-        {
-          "key": "C",
-          "text": "Khoảng 110 Volt."
-        },
-        {
-          "key": "D",
-          "text": "Khoảng 24 Volt."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [],
-      "page": 4,
-      "needsReview": false
-    },
-    {
-      "id": "esd-020",
-      "type": "multiple-choice",
-      "question": "Khi kiểm tra ESD tại máy test thì: (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Không được mang vớ làm từ chất liệu cách điện."
-        },
-        {
-          "key": "B",
-          "text": "Không được mang giày quá rộng so với chân."
-        },
-        {
-          "key": "C",
-          "text": "Giày phải sạch sẽ, không đóng bụi nhiều lớp dưới đế giày."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các câu trên đều đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 4,
-      "needsReview": false
-    },
-    {
-      "id": "esd-021",
-      "type": "multiple-choice",
-      "question": "Giải thích nào cho ký hiệu dưới đây là đúng nhất? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Khu vực phòng chống tĩnh điện"
-        },
-        {
-          "key": "B",
-          "text": "Không dựng vào sản phẩm"
+          "text": "Không đụng vào sản phẩm"
         },
         {
           "key": "C",
@@ -591,17 +535,17 @@
       "images": [
         "images/esd-021-fig1.png"
       ],
-      "page": 5,
+      "page": 3,
       "needsReview": false
     },
     {
-      "id": "esd-022",
+      "id": "esd-020",
       "type": "multiple-choice",
-      "question": "Nguyên nhân phát sinh ra ESD là: (1đ)",
+      "question": "Nguyên nhân phát sinh ra ESD là: (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Do chuyển động, ma sát giữa các vật liệu có khả năng tích điện"
+          "text": "Do chuyễn động, ma sát giữa các vật liệu có khả năng tích điện"
         },
         {
           "key": "B",
@@ -609,7 +553,7 @@
         },
         {
           "key": "C",
-          "text": "Do thiết bị không được nối đất"
+          "text": "Do thiết bị không được nỗi đất"
         },
         {
           "key": "D",
@@ -619,193 +563,165 @@
       "correctKey": "A",
       "explanation": "",
       "images": [],
-      "page": 5,
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "esd-021",
+      "type": "multiple-choice",
+      "question": "Biện pháp nào giúp duy trì hiệu quả của thảm ESD trên bàn làm việc? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiểm tra sự phù hợp ESD theo kế hoạch bằng thiết bị và phương pháp được phê duyệt."
+        },
+        {
+          "key": "B",
+          "text": "Bảo đảm thảm được nôi đất đúng quy định."
+        },
+        {
+          "key": "C",
+          "text": "Vệ sinh thảm bằng phương pháp không làm suy giảm đặc tính ESD."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 3,
+      "needsReview": false
+    },
+    {
+      "id": "esd-022",
+      "type": "multiple-choice",
+      "question": "Khi phát hiện sự cố hoặc thiết bị bảo vệ ESD không đạt, người vận hành phải làm gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiếp tục làm việc và bảo cáo cuối ca"
+        },
+        {
+          "key": "B",
+          "text": "Tự ý sửa chữa hệ thống nổi đất hoặc thay đổi giới hạn thiết bị kiểm tra"
+        },
+        {
+          "key": "C",
+          "text": "Ngừng thao tắc với thiết bị bảo vệ ESDS có liên quan, bảo vệ hoặc cách ly vật tư theo hướng dẫn và bảo cáo ngay cho cấp trên hoặc bộ phận phụ trách."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ ghi chú lại, không cần báo cáo nếu chưa thấy sản phẩm hư hỏng"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 4,
       "needsReview": false
     },
     {
       "id": "esd-023",
       "type": "multiple-choice",
-      "question": "EPA là: (1đ)",
+      "question": "Trong khi làm việc, người vận hành làm hỏng hộp ESD dùng để chứa linh kiện ESDS. Do đơn hàng gấp, người vận hành dự định dùng hộp carton thay thế và báo cáo sau khi kết thúc ca Cách xử lý nào đúng? (1 điêm)",
       "options": [
         {
           "key": "A",
-          "text": "Khu vực nhạy cảm với tĩnh điện"
+          "text": "Dùng hộp carton vì carton được sử dụng phổ biến để chứa hàng hóa."
         },
         {
           "key": "B",
-          "text": "Khu vực có yêu cầu bảo vệ tĩnh điện"
+          "text": "Dùng tạm hộp carton trong thời gian ngắn để không ảnh hưởng kế hoạch sản xuất."
         },
         {
           "key": "C",
-          "text": "Khu vực phòng chống tĩnh điện"
+          "text": "Chuyển linh kiện sang bất kỳ hộp nhựa sạch nào có sẵn"
         },
         {
           "key": "D",
-          "text": "Khu vực có yêu cầu xử lý tĩnh điện"
+          "text": "Ngừng sử dụng hộp hư hỏng, bảo vệ linh kiện bằng bao bì hoặc hộp ESD đã được phê duyệt và bảo cáo ngay."
         }
       ],
-      "correctKey": "C",
+      "correctKey": "D",
       "explanation": "",
       "images": [],
-      "page": 5,
+      "page": 4,
       "needsReview": false
     },
     {
       "id": "esd-024",
       "type": "multiple-choice",
-      "question": "Làm thế nào để giúp thảm ESD trên bàn làm việc hoạt động tốt: (1đ)",
+      "question": "Khi ngồi thao tác với linh kiện ESDS, biện pháp kiểm soát ESD nào là đúng? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Dùng thiết bị đo tĩnh điện để xác định điện trở bề mặt trên của thảm"
+          "text": "Chỉ cần ngồi trên ghế có chân băng vật liệu cách điện."
         },
         {
           "key": "B",
-          "text": "Đảm bảo thảm được nối đất hiệu quả"
+          "text": "Chỉ cần mang giày ESD, kể cả khi chân không tiếp xúc với sàn hoặc bệ gác chân ESD."
         },
         {
           "key": "C",
-          "text": "Bề mặt thảm phải được vệ sinh hàng ngày"
+          "text": "Sử dụng dây đeo tay ESD được đeo đúng cách và kết nối với điểm tiếp đất hoặc thiết bị giám sát theo quy định."
         },
         {
           "key": "D",
-          "text": "Các câu trên đều đúng"
+          "text": "Chạm tay vào bàn trước khi bắt đầu công việc là đủ."
         }
       ],
-      "correctKey": "D",
+      "correctKey": "C",
       "explanation": "",
       "images": [],
-      "page": 5,
+      "page": 4,
       "needsReview": false
     },
     {
       "id": "esd-025",
       "type": "multiple-choice",
-      "question": "Khi có sự cố về phòng chống ESD, việc phải làm là: (1đ)",
+      "question": "Bạn A làm công việc hỗ trợ sản xuất, có trách nhiệm đi cung cấp vật tư cho các vị trí làm việc trên dây chuyền sản xuất. Hằng ngày bạn A phải đẩy xe vận chuyển hàng có bánh xe bằng nhựa cách điện để đi đến các vị trí cần cung cấp vật tư. Trên xe vận chuyển hàng thường có các dây kim loại thả chạm đất. Cách xử lý nào đúng đối với dây tiếp đất của xe đầy? (1 điêm)",
       "options": [
         {
           "key": "A",
-          "text": "Tự kiểm tra dây đeo tay, áo và giày ESD"
+          "text": "Buộc dây lên để tránh tiếp xúc với sàn."
         },
         {
           "key": "B",
-          "text": "Tự kiểm tra nối đất của thảm ESD trên bàn làm việc"
+          "text": "Có thể thay đổi vị trí dây nếu xe vẫn di chuyển bình thường"
         },
         {
           "key": "C",
-          "text": "Báo cáo cấp trên trực tiếp"
+          "text": "Không tự ý thay đổi cơ cấu tiếp đất; khôi phục đúng trạng thái và báo cáo nếu dây hoặc xe có bất thường."
         },
         {
           "key": "D",
-          "text": "Tất cả đều đúng"
+          "text": "Dây tiếp đất không cần thiết nếu bánh xe vẫn tiếp xúc với sàn."
         }
       ],
       "correctKey": "C",
       "explanation": "",
       "images": [],
-      "page": 5,
+      "page": 4,
       "needsReview": false
     },
     {
       "id": "esd-026",
       "type": "multiple-choice",
-      "question": "Do sơ ý trong thao tác khi đang làm việc, vị trí EC007 làm rơi hộp đựng linh kiện xuống đất. Kết quả hộp đựng linh kiện bị hư hỏng và không sử dụng được nữa. Vì không thể dừng sản xuất do đơn hàng đang cần làm gấp nên nhân viên này dùng hộp giấy carton để đựng linh kiện và dự định sau giờ làm việc sẽ báo cáo việc này cho cấp trên để xin đổi hộp đựng linh kiện mới. Vậy ý kiến của bạn về việc này là như thế nào? (1đ)",
+      "question": "Tại sao trong hồ sơ thực hiện bảo trì tự quản thiết bị hằng ngày của bộ báo ESD (hộp ESD gắn ở mỗi bàn làm việc) có yêu cầu kiểm tra đầu ngày với nội dung: \"Đeo dây ESD vào tay, tay không chạm vào bàn. Lần lượt cho từng chân tiếp đất và kiểm tra xem có đèn đỏ và tiếng hú khôngiẠồạ (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Đồng ý với bạn EC009 vì hộp làm bằng carton không sinh ra tĩnh điện nên có thể sử dụng được. (Do thấy thùng làm bằng carton được sử dụng nhiều để chứa hàng hóa)"
+          "text": "Để kiểm tra dây đeo tay ESD còn hoạt động tôt hay không."
         },
         {
           "key": "B",
-          "text": "Không đồng ý với cách giải quyết của bạn EC009, nhưng vì hàng đang gấp nên chấp nhận vì ưu tiên sản xuất cho kịp kế hoạch giao hàng."
+          "text": "Để kiểm tra giày ESD còn hoạt động tốt hay không"
         },
         {
           "key": "C",
-          "text": "Có thể chấp nhận cách làm của EC009 vì trong khoảng thời gian ngắn, tĩnh điện không thể sinh ra khi sử dụng hộp đựng linh kiện bằng bìa carton được."
-        },
-        {
-          "key": "D",
-          "text": "Hoàn toàn không đồng ý vì có thể gây hư hỏng linh kiện chứa bên trong hộp."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 6,
-      "needsReview": false
-    },
-    {
-      "id": "esd-027",
-      "type": "multiple-choice",
-      "question": "Trong khi làm việc, vì mỏi chân nên một bạn nhân viên gác 2 chân của mình lên chân ghế (làm bằng nhựa cách điện) và chân không chạm đất hay bệ gác chân của bàn làm việc. Khi thao tác, tay của nhân viên này chỉ chạm vào sản phẩm và người cũng không chạm bàn làm việc. Theo ý kiến của bạn thì như thế nào? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Không vấn đề gì vì vẫn đang ngồi trên ghế có chân làm bằng vật liệu cách điện."
-        },
-        {
-          "key": "B",
-          "text": "Vì vẫn mang giày ESD nên vẫn không ảnh hưởng đến các vấn đề về tĩnh điện."
-        },
-        {
-          "key": "C",
-          "text": "Chỉ gác chân một thời gian ngắn nên chưa thể sinh ra tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả 3 câu trên đều chưa chính xác."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 6,
-      "needsReview": false
-    },
-    {
-      "id": "esd-028",
-      "type": "multiple-choice",
-      "question": "Bạn A làm công việc hỗ trợ sản xuất, A có trách nhiệm đi cung cấp vật tư cho các vị trí làm việc trên dây chuyền sản xuất. Hằng ngày bạn A phải đẩy xe vận chuyển hàng có bánh xe bằng nhựa cách điện để đi đến các vị trí cần cung cấp vật tư. Trên xe vận chuyển hàng thường có các dây kim loại thả chạm đất. Bạn B là nhân viên mới vào làm việc, thấy sợi dây rơi chạm đất nên nghĩ rằng sợi dây sẽ làm dơ và trầy nền nhà nên buộc sợi dây kim loại lại, không cho chạm mặt đất nữa. Theo ý kiến của bạn thì nhân viên B đã vừa làm một việc như thế nào? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Rất đúng đắn, rất đáng hoan nghênh."
-        },
-        {
-          "key": "B",
-          "text": "Cũng bình thường, ai làm cũng được."
-        },
-        {
-          "key": "C",
-          "text": "Bạn nhân viên này chưa nắm vững kiến thức về ESD, cần được huấn luyện lại."
-        },
-        {
-          "key": "D",
-          "text": "Không ảnh hưởng đến vấn đề ESD vì 4 bánh xe vẫn tiếp xúc với mặt đất."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 6,
-      "needsReview": false
-    },
-    {
-      "id": "esd-029",
-      "type": "multiple-choice",
-      "question": "Tại sao trong hồ sơ thực hiện bảo trì tự quản thiết bị hằng ngày của bộ báo ESD (hộp ESD gắn ở mỗi bàn làm việc) có yêu cầu kiểm tra đầu ngày với nội dung: \"Đeo dây ESD vào tay, tay không chạm vào bàn. Lần lượt cho từng chân tiếp đất & kiểm tra xem có đèn đỏ & tiếng hú không.\"? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Để kiểm tra dây đeo tay khử tĩnh điện còn hoạt động tốt hay không."
-        },
-        {
-          "key": "B",
-          "text": "Để kiểm tra giấy ESD còn hoạt động tốt hay không."
-        },
-        {
-          "key": "C",
-          "text": "Để kiểm tra bàn ESD có hoạt động tốt không."
+          "text": "Để kiếm tra bàn ESD có hoạt động tôt không."
         },
         {
           "key": "D",
@@ -815,125 +731,69 @@
       "correctKey": "A",
       "explanation": "",
       "images": [],
-      "page": 7,
+      "page": 4,
       "needsReview": false
     },
     {
-      "id": "esd-030",
+      "id": "esd-027",
       "type": "multiple-choice",
-      "question": "Trong cùng một hiện tượng tĩnh điện của cùng một vật thể dưới tác động tạo ra tĩnh điện giống nhau thì thông lượng tĩnh điện phát sinh ở mùa đông (có không khí khô và độ ẩm thấp) sẽ: (1đ)",
+      "question": "Khi thao tác với ESDS, tóc dài và trang phục cá nhân phải được kiểm soát như thế nào? (1 điềm)",
       "options": [
         {
           "key": "A",
-          "text": "Lớn hơn so với mùa hè."
+          "text": "Không cần kiểm soát nếu người vận hành đã mang giày ESD"
         },
         {
           "key": "B",
-          "text": "Nhỏ hơn so với mùa hè."
+          "text": "Buộc tóc gọn và sử dụng trang phục hoặc nón được phê duyệt theo hướng dẫn khu vực, không để vật liệu không kiểm soát tiếp xúc hoặc đến gần ESDS."
         },
         {
           "key": "C",
-          "text": "Không ảnh hưởng."
+          "text": "Chỉ cần kiểm soát khi có khách hàng đánh giá"
         },
         {
           "key": "D",
-          "text": "Giống như mùa hè."
+          "text": "Có thể dùng bất kỳ loại nón hoặc vật liệu che phủ nào."
         }
       ],
-      "correctKey": "A",
+      "correctKey": "B",
       "explanation": "",
       "images": [],
-      "page": 7,
+      "page": 4,
       "needsReview": false
     },
     {
-      "id": "esd-031",
+      "id": "esd-028",
       "type": "multiple-choice",
-      "question": "Điện áp tĩnh phát điện khi đi bộ trên nền gạch nhựa ở độ ẩm 65% - 90% là khoảng bao nhiêu?",
+      "question": "Vì sao không nên lê chân khi di chuyển trong khu vực EPA? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "12,000 Volt"
+          "text": "Để làm tăng ma sát giữa giày và sản."
         },
         {
           "key": "B",
-          "text": "3,000 Volt"
+          "text": "Để tránh phát sinh điện tích do ma sát và hạn chế bụi bám làm giảm tiếp xúc của hệ thống giày ESD và sàn ESD"
         },
         {
           "key": "C",
-          "text": "30,000 Volt"
+          "text": "Vì giày ESD không cần tiếp xúc với sàn"
         },
         {
           "key": "D",
-          "text": "250 Volt"
+          "text": "Không có liên quan đến kiểm soát ESD"
         }
       ],
-      "correctKey": "D",
+      "correctKey": "B",
       "explanation": "",
       "images": [],
-      "page": 7,
+      "page": 4,
       "needsReview": false
     },
     {
-      "id": "esd-032",
+      "id": "esd-029",
       "type": "multiple-choice",
-      "question": "Ở một số nhà máy sản xuất cảm linh kiện vào bo mạch điện tử bằng tay, nhân viên nói được yêu cầu phải buộc tóc gọn gàng và sử dụng nón vải (áo công ty cấp) trong khi lắp ráp các mạch điện tử, theo ý kiến của bạn thì nguyên nhân chính của việc này là gì? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Để bảo vệ tóc của nhân viên không bị bám bụi, tránh làm hư tóc của nhân viên."
-        },
-        {
-          "key": "B",
-          "text": "Để phân biệt các công đoạn làm việc khác nhau."
-        },
-        {
-          "key": "C",
-          "text": "Để tránh quá trình rạp, phóng tĩnh điện do tóc ma sát sinh ra tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Nguyên nhân khác."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 7,
-      "needsReview": false
-    },
-    {
-      "id": "esd-033",
-      "type": "multiple-choice",
-      "question": "Để kiểm soát hiệu quả phòng chống tĩnh điện nơi làm việc, chúng ta nên không tiếp xúc bàn chân của mình với mặt đất khi di chuyển, nguyên nhân của việc này là gì?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tránh làm mòn hoặc gây hư hỏng giày tĩnh điện."
-        },
-        {
-          "key": "B",
-          "text": "Tránh bụi bám nhiều vào đế giày làm giày không tiếp xúc xả sốt với sàn ESD được."
-        },
-        {
-          "key": "C",
-          "text": "Tránh sinh ra tĩnh điện do ma sát của giày với nền nhà."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các trên đều đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 8,
-      "needsReview": false
-    },
-    {
-      "id": "esd-034",
-      "type": "multiple-choice",
-      "question": "Các linh kiện dùng để phân tích hư hỏng có cần phải đóng gói ESD không? (1đ)",
+      "question": "Các linh kiện dùng để phân tích hư hỏng có cần phải đóng gói ESD không? (1 điêm)",
       "options": [
         {
           "key": "A",
@@ -941,11 +801,11 @@
         },
         {
           "key": "B",
-          "text": "Đóng hay không đóng gói ESD cũng được vì không ảnh hưởng đến linh kiện hư hỏng."
+          "text": "Đóng hay không đóng gói ESD cũng được vì không ảnh hưởng đến linh kiện hư hỏng"
         },
         {
           "key": "C",
-          "text": "Cần đóng gói ESD để giúp phân tích đúng nguyên nhân gây hư hỏng."
+          "text": "Cần đóng gói ESD để giúp phân tích đúng nguyên nhân gây hư hỏng"
         },
         {
           "key": "D",
@@ -955,609 +815,457 @@
       "correctKey": "C",
       "explanation": "",
       "images": [],
-      "page": 8,
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "esd-030",
+      "type": "multiple-choice",
+      "question": "Chức năng chính của dây đeo tay ESD là gì? (1 điêm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo đường dẫn có kiểm soát để điện tích trên cơ thể truyền xuống đất."
+        },
+        {
+          "key": "B",
+          "text": "Tạo ra các ion trung hòa tĩnh điện."
+        },
+        {
+          "key": "C",
+          "text": "Làm mất tính dẫn điện của thiết bị."
+        },
+        {
+          "key": "D",
+          "text": "Thay thể mọi biện pháp bảo vệ ESD khác."
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "esd-031",
+      "type": "multiple-choice",
+      "question": "Khi nhấc hoặc tách bao nylon thông thường trong điều kiện độ ẩm thấp, điều gì có thê xảy ra? (1 điềm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể phát sinh điện tích tĩnh điện cao do tiếp xúc và tách vật liệu."
+        },
+        {
+          "key": "B",
+          "text": "Không thể phát sinh tĩnh điện vì nylon là vật liệu đóng gói."
+        },
+        {
+          "key": "C",
+          "text": "Điện áp phát sinh luôn bằng một giá trị cô định."
+        },
+        {
+          "key": "D",
+          "text": "Bao nylon thông thường có thể thay thế bao bì bảo vệ ESD"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "esd-032",
+      "type": "multiple-choice",
+      "question": "Khay, hộp hoặc bao bì bảo vệ ESD phải được nhận diện như thế nào? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ dựa vào màu sắc của vật liệu."
+        },
+        {
+          "key": "B",
+          "text": "Băng ký hiệu ESD chính thức và thông tin nhận diện hoặc truy xuất phù hợp"
+        },
+        {
+          "key": "C",
+          "text": "Không cần nhận diện nếu được sử dụng trong EPA."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ cần người vận hành biết băng kinh nghiệm."
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "esd-033",
+      "type": "multiple-choice",
+      "question": "Bụi bẩn có thể ảnh hưởng đến hệ thống kiểm soát ESD như thế nào? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bụi có thế làm giảm hiệu quả tiếp xúc của giày ESD, sàn ESD, điểm tiếp đất hoặc bề mặt ESD."
+        },
+        {
+          "key": "B",
+          "text": "Bụi luôn cải thiện khả năng dẫn điện."
+        },
+        {
+          "key": "C",
+          "text": "Bụi có thể thay thế vật liệu tiêu tán tĩnh điện."
+        },
+        {
+          "key": "D",
+          "text": "Bụi không ảnh hưởng đến việc kiểm soát ESD"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 5,
+      "needsReview": false
+    },
+    {
+      "id": "esd-034",
+      "type": "multiple-choice",
+      "question": "Khi vận chuyển linh kiện hoặc cụm lắp ráp ESDS giữa các EPA trong nhà máy, yêu câu nào đúng? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đặt ESDS trực tiếp trên xe đấy thông thường"
+        },
+        {
+          "key": "B",
+          "text": "Đựng ESDS trong hộp carton và giữ trên sản ESD."
+        },
+        {
+          "key": "C",
+          "text": "Cầm trực tiếp ESDS nếu người vận chuyến mang giày ESD"
+        },
+        {
+          "key": "D",
+          "text": "Vận chuyển trong bao bì bảo vệ ESD đã đóng kín và tuân thù biện pháp bảo vệ cá nhân áp dụng trong EPA"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 5,
       "needsReview": false
     },
     {
       "id": "esd-035",
       "type": "multiple-choice",
-      "question": "Chức năng của việc sử dụng dây khử tĩnh điện tại nơi làm việc là gì? (1đ)",
+      "question": "Tại sao không được đặt giấy thông thường trực tiếp lên linh kiện nhạy cảm với ESD? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Để dẫn dòng tĩnh điện phát sinh xuống đất."
+          "text": "Giây thông thường có thể là vật liệu cách điện không được kiểm soát, có thể tích điện và tạo ra rủi ro"
         },
         {
           "key": "B",
-          "text": "Dùng để tạo ra các ion trung hòa tĩnh điện."
+          "text": "Giấy làm tăng nhiệt độ của linh kiện."
         },
         {
           "key": "C",
-          "text": "Để làm mát tính dẫn điện của tất cả các thiết bị."
+          "text": "Giấy làm thay đổi màu sắc của sản phẩm."
         },
         {
           "key": "D",
-          "text": "Tất cả các trên đều đúng"
+          "text": "Giấy luôn làm hỏng linh kiện ngay lập tức."
         }
       ],
       "correctKey": "A",
       "explanation": "",
-      "images": [],
-      "page": 8,
+      "images": [
+        "images/esd-043-fig1.png"
+      ],
+      "page": 5,
       "needsReview": false
     },
     {
       "id": "esd-036",
       "type": "multiple-choice",
-      "question": "Điện áp gây ra ESD khi nhấc bao nylon đựng vật tư (làm từ vật liệu không có tính khử tĩnh điện) trong điều kiện độ ẩm là 10% – 25% là bao nhiêu? (1đ)",
+      "question": "Nhân viên thao tác với ESDS phải được đào tạo ESD khi nào? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "20,000 Volt."
+          "text": "Sau 6 tháng kể từ khi bắt đầu thao tác."
         },
         {
           "key": "B",
-          "text": "1,200 Volt."
+          "text": "Trước khi thao tác với ESDS và đào tạo nhắc lại mỗi hai năm."
         },
         {
           "key": "C",
-          "text": "3,000 Volt."
+          "text": "Chỉ sau khi xảy ra sự cố ESD."
         },
         {
           "key": "D",
-          "text": "250 Volt."
+          "text": "Đào tạo hàng năm."
         }
       ],
-      "correctKey": "A",
+      "correctKey": "B",
       "explanation": "",
       "images": [],
-      "page": 8,
+      "page": 6,
       "needsReview": false
     },
     {
       "id": "esd-037",
       "type": "multiple-choice",
-      "question": "Khi trên vật tư đóng gói có ký hiệu [hình ký hiệu ESD] thì vật tư này được gọi là? (1đ)",
+      "question": "Bao lâu phải kiểm tra dây đeo cổ tay cá nhân để bảo đảm sự phù hợp ESD? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Vật liệu không cần bảo vệ ESD."
+          "text": "Hàng ngày"
         },
         {
           "key": "B",
-          "text": "Nhạy tĩnh điện và phải áp dụng các biện pháp như trong khu vực phòng chống tĩnh điện."
+          "text": "Hàng tuần"
         },
         {
           "key": "C",
-          "text": "Vật liệu phòng điện."
+          "text": "Hàng tháng"
         },
         {
           "key": "D",
-          "text": "Tất cả đều đúng."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [
-        "images/esd-037-fig1.png"
-      ],
-      "page": 8,
-      "needsReview": false
-    },
-    {
-      "id": "esd-038",
-      "type": "multiple-choice",
-      "question": "Bụi trong không khí nhiều có làm ảnh hưởng đến việc kiểm soát ESD trong khu vực sản xuất hay không? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Chỉ ảnh hưởng trong một số thời điểm trong năm (mùa đông,…)"
-        },
-        {
-          "key": "B",
-          "text": "Không ảnh hưởng."
-        },
-        {
-          "key": "C",
-          "text": "Có ảnh hưởng vì bụi di chuyển trong không khí dễ sinh tĩnh điện do ma sát lẫn nhau."
-        },
-        {
-          "key": "D",
-          "text": "Không liên quan đến ESD."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 9,
-      "needsReview": false
-    },
-    {
-      "id": "esd-039",
-      "type": "multiple-choice",
-      "question": "ESD là gì? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Environmental System Design (Thiết kế hệ thống môi trường)."
-        },
-        {
-          "key": "B",
-          "text": "Electrostatic Discharging Equipment (Thiết bị phóng tĩnh điện)."
-        },
-        {
-          "key": "C",
-          "text": "Electronic Safety Device (Thiết bị an toàn điện tử)."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều sai."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 9,
-      "needsReview": false
-    },
-    {
-      "id": "esd-040",
-      "type": "multiple-choice",
-      "question": "EPA là gì? (1đ)",
-      "options": [
-        {
-          "key": "A",
-          "text": "Earthing Protection Advice (Hướng dẫn về bảo vệ nối đất)."
-        },
-        {
-          "key": "B",
-          "text": "Environmental Protection Agency (Cơ quan bảo vệ môi trường)."
-        },
-        {
-          "key": "C",
-          "text": "ESD Protected Area (Khu vực bảo vệ ESD)."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả các trả lời đều đúng"
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 9,
-      "needsReview": false
-    },
-    {
-      "id": "esd-041",
-      "type": "multiple-choice",
-      "question": "Chọn câu trả lời đúng nhất. Khi vận chuyển các linh kiện điện tử nhạy cảm với tĩnh điện, chúng ta phải:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Luôn giữ các thùng caton chứa linh kiện trên nền nhà hoặc sàn ESD."
-        },
-        {
-          "key": "B",
-          "text": "Phải luôn giữ độ ẩm trên 10%."
-        },
-        {
-          "key": "C",
-          "text": "Luôn mang vòng xả tĩnh điện khi vận chuyển các linh kiện."
-        },
-        {
-          "key": "D",
-          "text": "Luôn sử dụng các dụng cụ chứa được thiết kế có chức năng bảo vệ các linh kiện trước tác động của tĩnh điện."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 9,
-      "needsReview": false
-    },
-    {
-      "id": "esd-042",
-      "type": "multiple-choice",
-      "question": "Khi để các linh kiện nhạy cảm với tĩnh điện trong các hộp đựng linh kiện như hình bên dưới (các hộp đựng linh kiện màu xanh làm bằng vật liệu cách điện) thì:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Các linh kiện này sẽ được bảo vệ hoàn toàn khỏi các tác nhân do tĩnh điện gây ra."
-        },
-        {
-          "key": "B",
-          "text": "Hộp chỉ có chức năng chứa và phân loại linh kiện, không liên quan đến việc phòng chống tĩnh điện."
-        },
-        {
-          "key": "C",
-          "text": "Hộp làm bằng vật liệu cách điện nên chỉ giúp quá trình xả tĩnh điện nhanh chứ không giúp hạn chế quá trình nạp tĩnh điện."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều sai."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [
-        "images/esd-042-fig1.png"
-      ],
-      "page": 9,
-      "needsReview": false
-    },
-    {
-      "id": "esd-043",
-      "type": "multiple-choice",
-      "question": "Theo bạn thì trong trường hợp hình như bên dưới thì câu trả lời nào đúng nhất:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Sản phẩm nhạy với tĩnh điện vẫn được bảo quản tốt vì vẫn được đặt trên thảm ESD có nối đất."
-        },
-        {
-          "key": "B",
-          "text": "Sản phẩm nhạy tĩnh điện vẫn tốt vì có tờ giấy PO cách ly với khay ESD và mặt bàn nên không bị ảnh hưởng."
-        },
-        {
-          "key": "C",
-          "text": "Sản phẩm nhạy tĩnh điện sẽ có khả năng bị hư hỏng do tĩnh điện vì có tờ giấy PO (vật liệu cách điện) cách ly với khay ESD."
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều sai."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [
-        "images/esd-043-fig1.png"
-      ],
-      "page": 10,
-      "needsReview": false
-    },
-    {
-      "id": "esd-044",
-      "type": "multiple-choice",
-      "question": "Hiện tượng ESD có thể xảy ra từ các nguyên nhân:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Từ ma sát giữa cơ thể người, quần áo và giày dép, kể cả với sàn nhà."
-        },
-        {
-          "key": "B",
-          "text": "Bị nhiễm các điện tích từ các nguyên vật liệu đóng gói và các phương tiện vận chuyển"
-        },
-        {
-          "key": "C",
-          "text": "Bị nhiễm các điện tích từ các máy móc thiết bị và các dụng cụ làm việc"
-        },
-        {
-          "key": "D",
-          "text": "Tất cả đều đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 11,
-      "needsReview": false
-    },
-    {
-      "id": "esd-045",
-      "type": "multiple-choice",
-      "question": "Bạn đang làm việc tại khu vực lắp ráp sản phẩm A. Theo phân công của cấp trên, bạn được chuyển đến khu vực lắp ráp sản phẩm B (trước đây bạn đã từng lắp ráp sản phẩm B và biết sản phẩm B được lắp ráp tương tự như sản phẩm A). Vậy bạn nên thực hiện như thế nào?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Theo thói quen lắp ráp sản phẩm B giống như sản phẩm A."
-        },
-        {
-          "key": "B",
-          "text": "Đọc kỹ hướng dẫn công việc cách lắp ráp sản phẩm B trước khi tiến hành thực hiện."
-        },
-        {
-          "key": "C",
-          "text": "Từ chối việc chuyển đến làm việc ở khu vực lắp ráp của sản phẩm B"
-        },
-        {
-          "key": "D",
-          "text": "Các ý trên đều sai."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [],
-      "page": 11,
-      "needsReview": false
-    },
-    {
-      "id": "esd-046",
-      "type": "multiple-choice",
-      "question": "Khi bạn đang thực hiện lắp ráp PO của sản phẩm thì phát hiện ra đã lắp ráp nhầm vật tư của PO này với 1 PO trước đó đã được chuyển đến công đoạn khác. Cách giải quyết cho trường hợp này là:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tiến hành lắp ráp PO hiện tại với loại vật tư còn lại như bình thường."
-        },
-        {
-          "key": "B",
-          "text": "Nhờ bạn sub hỗ trợ thu hồi PO đã lắp ráp sai vật tư, thay thế đúng vật tư rồi trả về vị trí cũ"
-        },
-        {
-          "key": "C",
-          "text": "Báo cáo sự việc lên tổ trưởng để tìm cách giải quyết."
-        },
-        {
-          "key": "D",
-          "text": "Ý kiến khác."
-        }
-      ],
-      "correctKey": "C",
-      "explanation": "",
-      "images": [],
-      "page": 11,
-      "needsReview": false
-    },
-    {
-      "id": "esd-047",
-      "type": "multiple-choice",
-      "question": "Trong quá trình lắp ráp sản phẩm, bạn tìm ra cách lắp ráp hiệu quả hơn và nhanh hơn so với hướng dẫn công việc đang có. Trong trường hợp này, cách làm nào là phù hợp?",
-      "options": [
-        {
-          "key": "A",
-          "text": "Lắp ráp sản phẩm theo cách bạn thấy tự nghĩ ra."
-        },
-        {
-          "key": "B",
-          "text": "Vẫn làm đúng như hướng dẫn công việc."
-        },
-        {
-          "key": "C",
-          "text": "Báo cáo và trưởng/bộ phận kỹ thuật để xem xét cách làm mới của bạn."
-        },
-        {
-          "key": "D",
-          "text": "Cả b và c đúng."
-        }
-      ],
-      "correctKey": "D",
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-048",
-      "type": "multiple-choice",
-      "question": "Vật tư nhỏ được chứa trong khay theo từng ô nhỏ gây khó khăn cho việc lấy ra thao tác và lắp ráp. Giải pháp cho tình huống này là:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Đổ hết vật tư ra bàn để lấy thuận tiện hơn"
-        },
-        {
-          "key": "B",
-          "text": "Dùng nhíp để gắp cẩn thận vật tư được chứa trong khay theo hướng dẫn công việc."
-        },
-        {
-          "key": "C",
-          "text": "Từ chối nhận vật tư từ kho khi vật tư được chứa trong khay nhỏ như trên."
-        },
-        {
-          "key": "D",
-          "text": "Ý kiến khác."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-049",
-      "type": "multiple-choice",
-      "question": "Trong quá trình lắp ráp sản phẩm, bạn vô tình làm hư 1 loại vật tư quan trọng và có giá trị lớn. Theo ý kiến của bạn, giải pháp cho tình huống này là:",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tự sửa chữa vật tư bị hư và lắp ráp lại bình thường."
-        },
-        {
-          "key": "B",
-          "text": "Báo cáo tổ trưởng để giải quyết."
-        },
-        {
-          "key": "C",
-          "text": "Đổi vật tư tương tự từ 1 bạn khác."
-        },
-        {
-          "key": "D",
-          "text": "Ý kiến khác."
-        }
-      ],
-      "correctKey": "B",
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-050",
-      "type": "multiple-answer",
-      "question": "Mục đích của chương trình kiểm soát ESD là gì? Chọn tất cả các câu trả lời phù hợp",
-      "options": [
-        {
-          "key": "A",
-          "text": "Tăng tốc độ của quy trình sản xuất bằng cách giảm bớt thời gian kiểm tra"
-        },
-        {
-          "key": "B",
-          "text": "Để bảo thủ các tiêu chuẩn của ngành và yêu cầu của khách hàng liên quan đến ESD"
-        },
-        {
-          "key": "C",
-          "text": "Ngăn ngừa hư hỏng các linh kiện điện tử nhạy cảm do phóng tĩnh điện"
-        },
-        {
-          "key": "D",
-          "text": "Giảm chi phí liên quan đến hồng bóc linh kiện và yêu cầu bảo hành do hư hỏng ESD"
-        },
-        {
-          "key": "E",
-          "text": "Để đảm bảo chất lượng và độ tin cậy của sản phẩm điện tử"
-        }
-      ],
-      "correctKeys": [
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-051",
-      "type": "multiple-answer",
-      "question": "Các nguồn phổ biến của ESD là gì? Chọn tất cả các câu trả lời phù hợp",
-      "options": [
-        {
-          "key": "A",
-          "text": "Bề mặt bàn làm việc"
-        },
-        {
-          "key": "B",
-          "text": "Vật liệu đóng gói"
-        },
-        {
-          "key": "C",
-          "text": "Cơ thể con người"
-        },
-        {
-          "key": "D",
-          "text": "Nguồn điện"
-        }
-      ],
-      "correctKeys": [
-        "A",
-        "B",
-        "C"
-      ],
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-052",
-      "type": "multiple-answer",
-      "question": "Nhân viên xử lý ESD (Thiết bị nhạy cảm với tĩnh điện) phải được đào tạo về ESD. Chọn tất cả các câu trả lời phù hợp",
-      "options": [
-        {
-          "key": "A",
-          "text": "Mỗi sau 6 tháng"
-        },
-        {
-          "key": "B",
-          "text": "Trước khi xử lý ESD"
-        },
-        {
-          "key": "C",
-          "text": "Mỗi 2 năm một lần"
-        }
-      ],
-      "correctKeys": [
-        "B",
-        "C"
-      ],
-      "explanation": "",
-      "images": [],
-      "page": 12,
-      "needsReview": false
-    },
-    {
-      "id": "esd-053",
-      "type": "multiple-choice",
-      "question": "Bao lâu thì nên kiểm tra dây đeo cổ tay để đảm bảo chức năng bình thường",
-      "options": [
-        {
-          "key": "A",
-          "text": "Hằng ngày"
-        },
-        {
-          "key": "B",
-          "text": "Hằng tuần"
-        },
-        {
-          "key": "C",
-          "text": "Hằng tháng"
-        },
-        {
-          "key": "D",
-          "text": "Hằng năm"
+          "text": "Hàng năm"
         }
       ],
       "correctKey": "A",
       "explanation": "",
       "images": [],
-      "page": 13,
+      "page": 6,
       "needsReview": false
     },
     {
-      "id": "esd-054",
+      "id": "esd-038",
       "type": "multiple-choice",
-      "question": "Nên bảo quản các linh kiện điện tử nhạy cảm với tĩnh điện như thế nào để tránh hư hỏng do tĩnh điện ESD?",
+      "question": "Sàn bảo vệ ESD được đo điện trở theo tần suất nào? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "Trong túi nhựa tiêu chuẩn"
+          "text": "Mỗi hai năm."
         },
         {
           "key": "B",
-          "text": "Trong túi chống tĩnh điện"
+          "text": "Mỗi 5 năm và sau khi sửa chữa."
         },
         {
           "key": "C",
-          "text": "Trên kệ kim loại"
+          "text": "Chỉ khi xảy ra lỗi sản phẩm."
         },
         {
           "key": "D",
-          "text": "Trong môi trường ẩm ướt"
+          "text": "Mỗi ba năm."
         }
       ],
       "correctKey": "B",
       "explanation": "",
       "images": [],
-      "page": 13,
+      "page": 6,
       "needsReview": false
     },
     {
-      "id": "esd-055",
+      "id": "esd-039",
       "type": "multiple-choice",
-      "question": "Sàn bảo vệ ESD được đo điện trở:",
+      "question": "Khi làm việc ở tư thế ngồi trong EPA, dây đeo cổ tay là gi? (1 điểm)",
       "options": [
         {
           "key": "A",
-          "text": "lần mỗi 2 năm"
+          "text": "Luôn bắt buộc"
         },
         {
           "key": "B",
-          "text": "1lần mỗi 5 năm (& sau khi sửa chữa)"
+          "text": "Không cần thiết"
         },
         {
           "key": "C",
-          "text": "4 lần mỗi năm"
+          "text": "Chỉ dùng khi có khách"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ dùng khi mất điện"
         }
       ],
-      "correctKey": "B",
+      "correctKey": "A",
       "explanation": "",
       "images": [],
-      "page": 13,
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "esd-040",
+      "type": "multiple-choice",
+      "question": "Khi đứng và phải di chuyển trong EPA, có thể không dùng dây đeo cổ tay nếu có biện pháp nào? (1 điềm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giày ESD và sàn ESD phù hợp"
+        },
+        {
+          "key": "B",
+          "text": "Găng tay cotton"
+        },
+        {
+          "key": "C",
+          "text": "Kính bảo hộ"
+        },
+        {
+          "key": "D",
+          "text": "Áo khoác thông thường"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "esd-041",
+      "type": "multiple-choice",
+      "question": "Một người vận hành mang giày ESD đạt yêu cầu nhưng đứng trên một tấm carton đặt trên sàn ESD trong khi thao tác với ESDS. Rủi ro chính là gì? (1 điêm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không có rủi ro vì giày đã đạt."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ ảnh hưởng đên độ sạch khu vực"
+        },
+        {
+          "key": "C",
+          "text": "Carton có thể làm gián đoạn đường truyền điện tích giữa giày ESD và sàn ESD, làm giảm hiệu quả nối đất người vận hành."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ ảnh hưởng tới tôc độ làm việc."
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "esd-042",
+      "type": "multiple-choice",
+      "question": "Khi đang đeo dây đeo tay ESD đúng cách nhưng đầu dây chưa cắm hoặc cắm chưa sát vào điểm nối đất. Nhận định nào đúng nhất? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không có vân đề vì người vận hành đã đeo dây."
+        },
+        {
+          "key": "B",
+          "text": "Không có vấn đề nếu đã test đầu ca."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ cần kết nối khi thao tác trực tiếp với sản phẩm."
+        },
+        {
+          "key": "D",
+          "text": "Hệ thống nối đất cá nhân chưa hoàn chỉnh và chưa cung cấp khả năng kiểm soát ESD theo yêu cầu"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 6,
+      "needsReview": false
+    },
+    {
+      "id": "esd-043",
+      "type": "multiple-choice",
+      "question": "Hệ thống bộ giám sát dây đeo tay ESD chuyển sang báo lỗi (đèn báo đỏ, phát âm thanh) liên tục trong quá trình thao tác. Hành động nào đúng nhất? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiếp tục thao tác nếu linh kiện đang gấp"
+        },
+        {
+          "key": "B",
+          "text": "Rút dây bộ giám sát để tránh tiếng báo."
+        },
+        {
+          "key": "C",
+          "text": "Tiếp tục làm việc và báo cáo cuối ngày."
+        },
+        {
+          "key": "D",
+          "text": "Ngừng thao tác, thông báo với trưởng nhóm hoặc bộ phận bảo trì để xác minh nguyên nhân."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 7,
+      "needsReview": false
+    },
+    {
+      "id": "esd-044",
+      "type": "multiple-choice",
+      "question": "Điều nào đúng về linh kiện nhạy với ESD? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ cần bảo vệ khi linh kiện mới."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ cân bảo vệ trong quá trình vận chuyển."
+        },
+        {
+          "key": "C",
+          "text": "Khi vào EPA thì không còn cần kiểm soát ESD nữa."
+        },
+        {
+          "key": "D",
+          "text": "Cần được bảo vệ ESD trong suốt quá trình lưu trữ, vận chuyển, sản xuất, kiểm tra và phân tích."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 7,
+      "needsReview": false
+    },
+    {
+      "id": "esd-045",
+      "type": "multiple-choice",
+      "question": "Trong quá trình kiểm tra ESD hằng ngày tại bàn làm việc, điều nào dưới đây cần được phát hiện và báo cáo? (1 điểm)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thảm ESD bị bong hoặc hư hỏng"
+        },
+        {
+          "key": "B",
+          "text": "Dây nôi đât bị lỏng hoặc đứt."
+        },
+        {
+          "key": "C",
+          "text": "Bộ giám sát ESD báo lỗi bất thường"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các đáp án trên."
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "images": [],
+      "page": 7,
       "needsReview": false
     }
   ]
