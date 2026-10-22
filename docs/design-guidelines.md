@@ -1,469 +1,103 @@
 # Hướng dẫn thiết kế
 
-## Hệ thống thiết kế (Design System)
-
-Ứng dụng sử dụng hệ thống thiết kế **token-based**, tối ưu cho mobile-first + dark mode. Không có external libraries; CSS3 + design tokens.
-
-## Ngôn ngữ thiết kế
-
-### Thẩm mỹ
-- **Premium, modern**: Aurora glass effect (home screen), smooth animations
-- **Minimalist**: Không decoration không cần thiết, white space rõ ràng
-- **Accessible**: Contrast tối thiểu WCAG AA (4.5:1), keyboard navigation
-- **Mobile-first**: Bắt đầu từ 1 cột, mở rộng sang 2 cột trên desktop
-
-### Tính chất
-- **Điểm nhấn theo chủ đề**: Mỗi chủ đề có màu riêng (5S=xanh lá, ESD=cam, Quy tắc=tím)
-- **Dark mode**: Hỗ trợ đầy đủ, không phải patch (token colors tính toán lại)
-- **Gesture-friendly**: Nút ≥44x44px, spacing ≥8px
-- **Reduced motion**: Tôn trọng `prefers-reduced-motion`, thời gian animation tắt
-
-## Bảng màu (Color Palette)
-
-### Light Mode (Mặc định)
-
-| Tên | Hex | Dùng cho |
-|-----|-----|----------|
-| `--bg` | #f4f6fb | Nền trang |
-| `--surface` | #ffffff | Card, input, popup |
-| `--surface-2` | #f7f8fc | Sublayer, alt background |
-| `--text` | #0e1726 | Body text |
-| `--text-2` | #475067 | Secondary text, description |
-| `--muted` | #8a93a6 | Disabled, hint, placeholder |
-| `--line` | #e8ebf3 | Border, divider |
-| `--brand` | #6366f1 | Logo (linear gradient) |
-| `--brand-2` | #8b5cf6 | Secondary gradient stop |
-| `--accent` | #6366f1 | Buttons, focus (default: indigo) |
-| `--accent-2` | #8b5cf6 | Gradient alt |
-| `--accent-bg` | #6366f114 | Light accent background |
-| `--ok` | #15a34a | Correct, success (xanh đậm) |
-| `--ok-bg` | #e7f8ee | Success background |
-| `--ok-line` | #b6ecca | Success border |
-| `--no` | #e11d48 | Wrong, error (đỏ) |
-| `--no-bg` | #ffe9ee | Error background |
-| `--no-line` | #ffc7d3 | Error border |
-
-### Dark Mode (`[data-theme="dark"]`)
-
-| Tên | Hex (Dark) |
-|-----|-----------|
-| `--bg` | #080b16 |
-| `--surface` | #121829 |
-| `--surface-2` | #171e30 |
-| `--text` | #eaeefb |
-| `--text-2` | #aeb6cc |
-| `--muted` | #6f7894 |
-| `--line` | #232c45 |
-
-**Lưu ý**: Accent colors (indigo, green, orange, purple, cyan) **giữ nguyên** giữa light/dark.
-
-### Per-Topic Accent Colors
-
-Khi `[data-topic="X"]`, accent được ghi đè:
-
-| Chủ đề | Key | Accent | Màu sắc |
-|-------|-----|--------|---------|
-| **5S** | `5s` | #0ea371 | Xanh lá |
-| **ESD** | `esd` | #e08507 | Cam |
-| **Quy tắc ứng xử** | `phan-i` | #7c3aed | Tím |
-| **Tất cả 120** | `all` | #0d9aae | Xanh dương |
-
-```css
-[data-topic="5s"]     { --accent: #0ea371; --accent-2: #22c98a; }
-[data-topic="esd"]    { --accent: #e08507; --accent-2: #f6ab2f; }
-[data-topic="phan-i"] { --accent: #7c3aed; --accent-2: #a368fa; }
-[data-topic="all"]    { --accent: #0d9aae; --accent-2: #3b82f6; }
-```
-
-### Cách sử dụng
-
-```css
-/* Nút primary (inherit accent từ [data-topic] hoặc :root) */
-.btn-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: var(--on-accent);  /* #ffffff */
-}
-
-/* Card background (surface, không phụ thuộc accent) */
-.card { background: var(--surface); }
-
-/* Correct answer (lúc nào cũng xanh) */
-.correct { color: var(--ok); background: var(--ok-bg); }
-```
-
-## Các thành phần chính
-
-### Nút bấm
-
-#### `.btn-primary` (call-to-action)
-```css
-.btn-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: #ffffff;
-  padding: 0 1.4rem;
-  min-height: 52px;
-  border-radius: 16px;
-  font-weight: 700;
-  box-shadow: 0 8px 20px -6px var(--accent);
-  transition: 0.18s cubic-bezier(.22,.61,.36,1);
-}
-.btn-primary:active { transform: translateY(1px) scale(.99); }
-.btn-primary:disabled { opacity: 0.5; }
-```
-
-**Dùng cho**: "Bắt đầu", "Nộp bài", "Tiếp tục"
-
-#### `.btn-ghost` (secondary)
-```css
-.btn-ghost {
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  padding: 0 1.2rem;
-  min-height: 52px;
-  border-radius: 16px;
-}
-```
-
-**Dùng cho**: "Quay lại", "Hủy", "Ôn sai"
-
-#### `.icon-btn` (minimal)
-```css
-.icon-btn {
-  width: 44px; height: 44px;
-  border-radius: 14px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  display: grid; place-items: center;
-  transition: 0.18s;
-}
-.icon-btn:hover { color: var(--accent); border-color: var(--accent); }
-```
-
-**Dùng cho**: Theme toggle (☀️/🌙), navigator
-
-### Home Screen (Aurora Glass)
-
-Thẻ chủ đề (`tcard2`) có **aurora glass effect**:
-
-```css
-.glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 20px;
-  box-shadow: 0 8px 32px rgba(16, 24, 40, 0.08);
-}
-
-/* Hero section chứa gradient aurora */
-.hero { position: relative; overflow: hidden; }
-.aurora {
-  position: absolute;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(120% 60% at 50% -8%, var(--accent-bg), transparent 60%);
-  pointer-events: none;
-}
-
-/* Ring (vòng tiến độ) */
-.ring2 {
-  width: 120px; height: 120px;
-  border-radius: 50%;
-  background: conic-gradient(
-    var(--accent) 0%,
-    var(--accent) calc(var(--p) * 1%),
-    var(--line) calc(var(--p) * 1%),
-    var(--line) 100%
-  );
-  display: grid; place-items: center;
-  font-size: 2rem; font-weight: 700;
-}
-
-.miniring {  /* nhỏ hơn, cho card */
-  width: 56px; height: 56px;
-  conic-gradient: ...
-}
-```
-
-**Biến CSS**: `--p` = phần trăm (0-100)
-```css
-style="--p:75"  <!-- 75% complete -->
-```
-
-### Sheets (Bottom Sheet, Modal)
-
-```css
-.overlay {
-  position: fixed; inset: 0;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex; align-items: flex-end;
-  z-index: 1000;
-}
-
-.sheet {
-  background: var(--surface);
-  border-radius: 20px 20px 0 0;
-  padding: 1.5rem;
-  max-height: 90vh;
-  overflow-y: auto;
-  animation: slideUp 0.3s cubic-bezier(.22,.61,.36,1);
-}
-
-@keyframes slideUp {
-  from { transform: translateY(100%); }
-  to { transform: translateY(0); }
-}
-```
-
-### Quiz Card
-
-```css
-.quiz-card {
-  background: var(--surface);
-  border-radius: 16px;
-  padding: 1.5rem;
-  margin: 1rem;
-  box-shadow: var(--sh-md);
-}
-
-.stem {
-  font-size: 1.1rem;
-  font-weight: 600;
-  line-height: 1.6;
-  margin-bottom: 1.5rem;
-  color: var(--text);
-}
-
-.options {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.opt {
-  padding: 1rem;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--surface-2);
-  cursor: pointer;
-  transition: 0.18s;
-}
-
-.opt:hover { border-color: var(--accent); background: var(--accent-bg); }
-.opt.selected { background: var(--accent-bg); border-color: var(--accent); }
-.opt.correct { background: var(--ok-bg); border-color: var(--ok); }
-.opt.wrong { background: var(--no-bg); border-color: var(--no); }
-```
-
-## Responsive Design
-
-### Breakpoints
-
-```css
-/* Mobile-first (default): < 640px */
-body { font-size: 16px; }
-.grid { grid-template-columns: 1fr; }
-
-/* Tablet+: >= 640px */
-@media (width >= 640px) {
-  .grid { grid-template-columns: repeat(2, 1fr); }
-  .wrap { padding: 0 1.5rem; }
-}
-
-/* Desktop+: >= 1024px */
-@media (width >= 1024px) {
-  .grid { grid-template-columns: repeat(3, 1fr); }
-}
-```
-
-### Safe Area Insets (Notch/Island)
-
-```css
-.topbar {
-  padding-top: max(0.9rem, env(safe-area-inset-top));
-  padding-left: max(1rem, env(safe-area-inset-left));
-  padding-right: max(1rem, env(safe-area-inset-right));
-}
-
-.sheet {
-  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
-}
-```
-
-### Flexbox & Grid chung
-
-```css
-/* Wrapper */
-.wrap { max-width: 680px; margin: 0 auto; padding: 1rem; }
-
-/* Stack (cột) */
-.stack { display: flex; flex-direction: column; gap: 1rem; }
-
-/* Row (hàng) */
-.row { display: flex; gap: 1rem; }
-
-/* Grid (2D) */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; }
-```
-
-## Tính chất chuyển động (Motion)
-
-### Timing & Easing
-
-```css
-:root {
-  --ease: cubic-bezier(.22,.61,.36,1);  /* Smooth, natural */
-  --fast: 0.18s;    /* Quick feedback */
-  --med: 0.32s;     /* Standard */
-}
-
-button { transition: var(--fast); }
-.sheet { animation: slideUp var(--med) var(--ease); }
-```
-
-### Reduced Motion
-
-```css
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-```
-
-## Typography
-
-```css
-:root {
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "SF Mono", "Monaco", "Inconsolata", monospace;
-}
-
-body {
-  font-family: var(--font-sans);
-  font-size: 16px;
-  line-height: 1.55;
-  letter-spacing: -0.005em;
-  color: var(--text);
-}
-
-h1 { font-size: 1.875rem; font-weight: 800; line-height: 1.2; }
-h2 { font-size: 1.5rem; font-weight: 700; }
-h3 { font-size: 1.25rem; font-weight: 600; }
-
-button { font-weight: 600; }
-small, .muted { color: var(--text-2); font-size: 0.9375rem; }
-```
-
-## Accessibility (Tiếp cận được)
-
-### Contrast
-
-- **Text normal**: ≥4.5:1 (WCAG AA)
-- **Text large** (≥18px): ≥3:1
-- **UI components**: ≥3:1 (border, focus ring)
-
-Kiểm tra: [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-
-### Keyboard Navigation
-
-```css
-:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
-  border-radius: 6px;
-}
-
-/* Không bao giờ: outline: none; */
-```
-
-### ARIA
-
-```html
-<!-- Theme button -->
-<button aria-label="Chế độ sáng/tối">🌙</button>
-
-<!-- Icons decorative (không read bởi screen reader) -->
-<svg aria-hidden="true" focusable="false">...</svg>
-
-<!-- Important status -->
-<div aria-live="polite" aria-atomic="true">
-  Bạn trả lời đúng!
-</div>
-```
-
-### Keyboard Shortcuts
-
-```javascript
-document.addEventListener("keydown", (e) => {
-  if (e.key === "A" || e.key === "a") Q.pick("A");
-  if (e.key === "B" || e.key === "b") Q.pick("B");
-  if (e.key === "C" || e.key === "c") Q.pick("C");
-  if (e.key === "D" || e.key === "d") Q.pick("D");
-  if (e.key === "Enter") Q.submit();
-  if (e.key === "n") Q.next();
-});
-```
-
-## Icons
-
-Tất cả icon được nhúng như SVG inline (không external file):
-
-```javascript
-const svg = (name, size = 22) => 
-  `<svg width="${size}" height="${size}" viewBox="0 0 24 24" 
-     fill="none" stroke="currentColor" stroke-width="2"
-     aria-hidden="true" focusable="false">
-    ${SVG_P[name]}
-  </svg>`;
-
-const SVG_P = {
-  layers: '<path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
-  bolt: '<path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/>',
-  /* ... */
-};
-
-// Sử dụng:
-html += svg("bolt", 24);  // 24px bolt icon, colorized by CSS (currentColor)
-```
-
-**Icon có sẵn**:
-- `layers` — 5S
-- `bolt` — ESD
-- `shield` — Quy tắc ứng xử
-- `target` — Tất cả
-- `arrow` — Navigation
-- `spark` — Gợi ý / Nhấn mạnh
-- `moon`, `sun` — Theme toggle
-
-## Best Practices
-
-| ✓ Làm | ✗ Không làm |
-|------|-----------|
-| Sử dụng CSS variables | Hard-code màu |
-| Mobile-first → expand | Desktop-first → shrink |
-| Semantic HTML | Divs everywhere |
-| Flexbox/Grid | Floats |
-| Relative units (rem, %) | Pixels (except border, shadow) |
-| System fonts | Imported web fonts |
-| Inline SVG icons | PNG/JPG icons |
-| Dark mode token override | Dark mode patch CSS |
-| Token-driven colors | Per-component colors |
-| Accessibility from start | A11y audit after |
-
-## Testing Design
-
-```bash
-# Local server
-python -m http.server 8000
-
-# Test in browser:
-# - Light & dark mode (toggle)
-# - Each topic (color changes)
-# - Mobile (360px), tablet (640px), desktop (1024px)
-# - Keyboard: Tab, Enter, A/B/C/D
-# - Screen reader (VoiceOver, NVDA)
-# - Reduced motion (DevTools → Rendering → Emulate CSS media)
-```
+Giao diện theo phong cách **"Bộ thẻ học"**: nền xám lạnh sáng, chữ xanh đen đậm, mỗi chủ đề có một màu nhấn rõ ràng. Điểm nhận diện là **xấp thẻ**: mỗi chủ đề là một xấp thẻ xếp chồng, và câu hỏi đang làm là thẻ trên cùng của xấp.
+
+- Thiết kế gốc (canvas): [Ôn tập trắc nghiệm · Redesign](https://claude.ai/artifact/4cobsoyeqSmWYU3h82JQiP)
+- Code: [`assets/quiz-styles.css`](../assets/quiz-styles.css) (token và thành phần), [`assets/quiz-render.js`](../assets/quiz-render.js) (markup)
+- Phong cách trước đó ("Ấm áp, minh hoạ nhẹ") đã được thay thế; spec cũ để tham khảo: [specs/2026-10-22-giao-dien-am-ap-design.md](specs/2026-10-22-giao-dien-am-ap-design.md)
+
+## Nguyên tắc
+
+- **Token trước:** mọi màu lấy từ biến CSS. Không ghi cứng mã màu trong thành phần.
+- **Hai trục ghi đè:** `[data-theme="dark"]` đổi bảng màu trung tính; `[data-topic="…"]` đổi `--accent`, `--tint`, `--tint2`, `--soft`, `--pk`. `html` mang `data-topic` khi đang làm bài, còn từng thẻ hoặc chip có thể tự mang `data-topic` riêng.
+- **Gọn, không trang trí:** không minh hoạ, không gradient. Hiệu ứng lớn chỉ dành cho khoảnh khắc hoàn thành bài xuất sắc (xem "Ăn mừng khi hoàn thành"). Đúng/sai luôn có cả màu, dấu ✓/✗ và chữ, để người khó phân biệt màu vẫn nhận ra.
+- **Mobile trước:** một cột rộng tối đa 680px; thanh hành động và khung phản hồi nằm ở vùng ngón cái. Từ 1000px chuyển sang bố cục 2 cột, trang chủ xếp 3 xấp thẻ một hàng.
+- **Tương phản WCAG AA:** chữ thường đạt ít nhất 4.5:1. Vùng bấm tối thiểu 44px.
+- **Tôn trọng `prefers-reduced-motion`:** tắt toàn bộ hiệu ứng.
+
+## Font
+
+**Lexend** (400, 500, 600, 700) cho toàn bộ giao diện: thiết kế để dễ đọc, hỗ trợ tiếng Việt tốt. Tải từ Google Fonts; khi không có mạng thì dùng `system-ui`.
+
+## Màu
+
+### Trung tính
+
+| Token | Sáng | Tối |
+|---|---|---|
+| `--bg` | `#f2f4f7` | `#0b1220` |
+| `--surface` | `#ffffff` | `#111a2e` |
+| `--ink` | `#0f172a` | `#e6eaf2` |
+| `--t2` (chữ phụ) | `#475467` | `#a6b0c3` |
+| `--line` / `--line-2` | `#e4e7ec` / `#d0d5dd` | `#24304a` / `#33405c` |
+| `--btn` / `--on-btn` | `#0f172a` / `#ffffff` | `#e6eaf2` / `#0b1220` |
+| `--ok` / `--ok-bg` | `#067647` / `#dcfae6` | `#4ade80` / `#0f2e1f` |
+| `--no` / `--no-bg` | `#b42318` / `#fee4e2` | `#f97066` / `#3b1414` |
+| `--warn` / `--warn-bg` | `#93370d` / `#fef0c7` | `#fdb022` / `#3a2a0a` |
+
+`--ok-mark` `#12b76a` và `--no-mark` `#f04438` chỉ dùng cho các vạch/đoạn tiến độ, không dùng cho chữ.
+
+### Theo chủ đề (chế độ sáng)
+
+| Chủ đề | `data-topic` | `--accent` | `--tint` | `--tint2` |
+|---|---|---|---|---|
+| ESD | `esd` | `#1d4ed8` xanh dương | `#dce6fd` | `#bfd0fb` |
+| 5S | `5s` | `#0f766e` xanh ngọc | `#d2f1ec` | `#a9e3da` |
+| Quy tắc ứng xử | `phan-i` | `#6d28d9` tím | `#ebe3fd` | `#d6c6fa` |
+| Tất cả | `all` | `#0f172a` mực | `#e7eaf0` | `#cbd2dc` |
+
+Giá trị cho chế độ tối xem ở đầu file `quiz-styles.css`.
+
+## Thành phần chính
+
+| Class | Mô tả |
+|---|---|
+| `.deck` | Xấp thẻ: hai mép thẻ (`::before`, `::after`, màu `--tint2` / `--tint`) ló ra phía trên phần tử bên trong. `.deck.feat` dùng màu xám đá cho "Thi tổng hợp" |
+| `.dcard` | Thẻ chủ đề ở trang chủ: ô icon, tên, % cao nhất (hoặc chip "Mới"), mô tả, thanh tiến độ. `.dcard.feat` là thẻ mực cho "Thi tổng hợp" |
+| `.btn` | Nút. Biến thể: `.btn-ink` (chính, màu mực), `.btn-accent` (màu chủ đề), `.btn-ghost` (phụ), `.btn-lg`, `.btn-block` |
+| `.ibtn` | Nút icon vuông bo góc 44px |
+| `.chip` | Nhãn nhỏ. `.chip.acc` có nền `--tint`, chữ `--accent` |
+| `.sheet` | Sheet trượt từ dưới lên (thiết lập, bảng câu hỏi, lỗi), mở đầu bằng `.s-head` |
+| `.opt` | Đáp án. Trạng thái: `.sel`, `.correct`, `.wrong`, `.dim` |
+| `.fbs` | Khung phản hồi: trượt lên ở mobile, nằm dưới thẻ câu hỏi ở desktop. Biến thể `.ok`, `.no`, `.info` |
+| `.fb-inline` | Phản hồi tĩnh trong thẻ câu hỏi, dùng ở chế độ xem lại |
+| `.segs` | Thanh tiến độ chia đoạn, mỗi câu một đoạn (bài trên 40 câu dùng `.qprog` liền) |
+| `.navgrid` | Lưới số câu. Trạng thái `.ok`, `.no`, `.pk`, `.cur` |
+
+## Ăn mừng khi hoàn thành
+
+Làm xong một lượt (Luyện tập hoặc nộp bài Thi thử), app hiện màn ăn mừng (`celebrate()` trong `quiz-render.js`) trước. Nút "Xem kết quả chi tiết" dẫn sang màn kết quả (`resultsDetail()`). Khi quay lại từ chế độ xem lại bài, app vào thẳng màn chi tiết. Mức ăn mừng tuỳ theo điểm:
+
+| Điểm | Mức | Nội dung |
+|---|---|---|
+| Từ 90% | Đầy đủ | Xấp thẻ xoè quạt (`.fan`), thẻ điểm bật lên, "pháo giấy" là thẻ nhỏ màu chủ đề rơi xuống (`.confetti`). Chip "Điểm cao nhất mới" khi lập kỷ lục; 3 số liệu: câu đúng, chuỗi dài nhất (Thi thử: số câu chưa đúng), mức tăng so với kỷ lục cũ |
+| 70–89% | Nhẹ | Thẻ điểm trượt lên khỏi xấp kèm dấu ✓ (`.liftcard`); thanh "Mốc xuất sắc 90%: còn N câu đúng" (`.goal`) |
+| Dưới 70% | Động viên | Không hiệu ứng ăn mừng; câu sai gom thành một xấp màu hổ phách (`.deck.warn`), kèm gợi ý và nút "Ôn lại N câu sai ngay" |
+
+"Kỷ lục mới" so với điểm cao nhất **trước** lượt này. `quiz-app.js` ghi đè điểm cao nhất ngay khi chấm xong, nên `R.quiz` lưu giá trị cũ vào `R._prevBest` lúc bắt đầu mỗi lượt.
+
+## Chuyển động
+
+| Hiệu ứng | Khi nào |
+|---|---|
+| `up`: khung phản hồi trượt lên (.3s) | Ngay sau khi chấm một câu ở chế độ Luyện tập; chỉ một lần mỗi câu (`R._fx`) |
+| `cardOut` + `deckRise`: thẻ cũ nghiêng và trượt khỏi xấp, thẻ mới nhô lên (.4s) | Đi tới câu kế tiếp (nút, phím → / Enter), mọi chế độ. Quay lại hoặc nhảy câu dùng `slideIn`. Thẻ cũ là phần tử `.qcard.out` được giữ lại tạm thời rồi tự xoá |
+| `ringPulse` + `keyPop` + `drawTick`: viền xanh lan một nhịp, ô chữ cái bật, ✓ tự vẽ nét | Vừa chấm đúng (`.opt.fx.pulse`); khi sai, đáp án đúng vẫn bật ✓ nhưng không lan viền |
+| `shakeX`: rung 2 nhịp | Đáp án sai vừa chọn (`.opt.shake`) |
+| `segFill`: đoạn tiến độ của câu tô màu từ trái sang | Vừa chấm xong câu hiện tại (`.segs i.fill`) |
+| `bump`: chip "Chuỗi" nảy | Mỗi câu đúng; từ 3 câu chip chuyển màu hổ phách (`.chip.streak.hot`) |
+| `toastInOut` + `flameWiggle`: thông báo trượt xuống rồi tự ẩn (2.6s) | Chuỗi đạt 3, 5, 10 và mỗi 5 câu sau đó (`R.toast()`, gắn vào `#toast-root` ngoài `#app` để không bị cắt khi chuyển câu) |
+| `barGrow` + `deckRing` + `chipPop` + `numOut`/`numIn` | Về trang chủ sau lượt vừa nâng điểm cao nhất: thanh tiến độ chạy từ điểm cũ lên điểm mới, xấp thẻ sáng viền 2 nhịp, chip "+N%", số điểm trung bình đổi chỗ. Chỉ một lần (`R._homeFx`, đặt trong `R.results`) |
+| `nudge` | Sheet "Nộp bài?" (`R.confirmSubmit`): ô câu chưa làm nảy 2 nhịp. Sheet này thay cho `window.confirm`; `Q.submitExam(true)` mới chấm bài |
+| `flipIn` | Sau khi nộp: các ô lật lần lượt thành đúng/sai (`gradeSheet`, tổng thời gian khoảng 1 giây kể cả bài dài), rồi nút "Xem kết quả" hiện ra và dẫn sang màn ăn mừng |
+| `html.theming` + `spinIn` | Đổi sáng/tối: màu chuyển dần 0,35 giây, biểu tượng xoay vào (`R.refreshTheme`) |
+| `fanOut`, `popIn`, `cardFall`, `riseIn` | Màn ăn mừng mức từ 90% |
+| `liftUp`, `checkIn` | Màn ăn mừng mức 70–89% |
+| `slideIn`: thẻ câu hỏi xuất hiện | Chuyển sang câu mới |
+| `sheetUp`: sheet trượt lên | Mở sheet thiết lập, bảng câu hỏi, lỗi |
+
+## Khi sửa giao diện
+
+1. Đổi token hoặc thành phần trong `quiz-styles.css`, markup trong `quiz-render.js`. Không đổi logic trong `quiz-app.js`.
+2. Tăng `?v=` trong `index.html` để trình duyệt tải file mới.
+3. Kiểm tra ở 375 / 768 / 1280px, chế độ sáng và tối, cả 4 chủ đề, các chế độ luyện tập / thi thử / xem lại, và phím tắt.

@@ -3,15 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#6366f1" />
+<meta name="theme-color" content="#f2f4f7" />
 <meta name="description" content="Ôn tập trắc nghiệm 5S, ESD và Quy tắc ứng xử — học để nhớ lâu." />
 <title>Ôn tập trắc nghiệm</title>
-<link rel="stylesheet" href="assets/quiz-styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="assets/quiz-styles.css?v=9" />
 </head>
 <body>
 <div id="app"></div>
 <div id="sheet-root"></div>
-<script src="assets/quiz-app.js"></script>
-<script src="assets/quiz-render.js"></script>
+<!-- bump ?v= whenever assets change so browsers never mix cached old and new files -->
+<script src="assets/quiz-app.js?v=9"></script>
+<script src="assets/quiz-render.js?v=9"></script>
 </body>
 </html>

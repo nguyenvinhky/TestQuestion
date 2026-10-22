@@ -33,9 +33,25 @@ const S = (Q.state = { screen: "home", topic: null, qs: [], i: 0, answered: {},
 Q.cur = () => S.qs[S.i];
 
 const cache = {};
+// Opened straight from disk (file://) the browser blocks fetch(), so load the
+// script bundle built by scripts/build-data-bundle.py instead (once, memoised).
+let bundleP = null;
+const loadBundle = () => bundleP || (bundleP = new Promise((ok, fail) => {
+  const s = document.createElement("script");
+  s.src = "data/questions-bundle.js";
+  s.onload = ok;
+  s.onerror = () => { bundleP = null; s.remove(); fail(new Error("bundle missing")); };
+  document.head.appendChild(s);
+}));
 async function fetchTopic(key) {
   if (key === "all") return (await Promise.all(TOPICS.map((t) => fetchTopic(t.key)))).flat();
-  if (!cache[key]) cache[key] = (await (await fetch(TOPICS.find((t) => t.key === key).file)).json()).questions;
+  if (!cache[key]) {
+    if (location.protocol === "file:") {
+      await loadBundle();
+      if (!window.QUIZ_DATA[key]) throw new Error(`no bundled data for ${key}`);
+      cache[key] = window.QUIZ_DATA[key];
+    } else cache[key] = (await (await fetch(TOPICS.find((t) => t.key === key).file)).json()).questions;
+  }
   return cache[key];
 }
 function shuffle(a) {
@@ -61,8 +77,11 @@ Q.openSetup = (key) => {
   R.setup(t, t.count, wrong);
 };
 Q.start = async (key, opts) => {
+  let all;
+  // Fails when index.html is opened straight from disk (file://) or the network drops;
+  // surface it instead of silently closing the sheet.
+  try { all = await fetchTopic(key); } catch (e) { return R.loadError(); }
   R.closeSheet();
-  const all = await fetchTopic(key);
   let qs = all;
   if (opts.reviewOnly) { const w = key === "all" ? unionWrong() : new Set(P.wrong[key] || []); qs = all.filter((q) => w.has(q.id)); }
   if (opts.shuffle) qs = shuffle(qs);
@@ -119,9 +138,10 @@ Q.jump = (i) => { R.closeSheet(); S.i = i; S.pending = []; S.openShown = false; 
 Q.navOpen = () => R.navigator();
 
 /* ---------- mock-exam flow (grade at the end) ---------- */
-Q.submitExam = () => {
+// Every submit asks first in a sheet (R.confirmSubmit), which calls back with confirmed = true.
+Q.submitExam = (confirmed) => {
   const left = S.qs.filter((q) => !(S.answered[q.id] && S.answered[q.id].picked.length)).length;
-  if (left && !window.confirm(`Còn ${left} câu chưa làm. Nộp bài luôn? (các câu chưa làm sẽ tính là sai)`)) return;
+  if (confirmed !== true) return R.confirmSubmit(left);
   R.closeSheet();
   for (const q of S.qs) {
     const keys = Q.cKeys(q);
