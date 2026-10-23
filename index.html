@@ -6,16 +6,26 @@
 <meta name="theme-color" content="#f2f4f7" />
 <meta name="description" content="Ôn tập trắc nghiệm 5S, ESD và Quy tắc ứng xử — học để nhớ lâu." />
 <title>Ôn tập trắc nghiệm</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Ôn tập" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" />
-<link rel="stylesheet" href="assets/quiz-styles.css?v=9" />
+<link rel="stylesheet" href="assets/quiz-styles.css?v=14" />
 </head>
 <body>
 <div id="app"></div>
 <div id="sheet-root"></div>
-<!-- bump ?v= whenever assets change so browsers never mix cached old and new files -->
-<script src="assets/quiz-app.js?v=9"></script>
-<script src="assets/quiz-render.js?v=9"></script>
+<!-- bump ?v= whenever assets change so browsers never mix cached old and new files
+     (and the same number in sw.js, so the offline cache is rebuilt) -->
+<script src="assets/quiz-app.js?v=14"></script>
+<script src="assets/quiz-render.js?v=14"></script>
+<script>
+  // Offline support (sw.js). Browsers only allow service workers over http(s), not file://.
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js");
+</script>
 </body>
 </html>

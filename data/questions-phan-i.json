@@ -27,10 +27,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Theo quy định của công ty, phép năm chỉ áp dụng khi người lao động đã ký hợp đồng lao động chính thức.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-002",
@@ -55,10 +57,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Theo quy định, làm thêm giờ chỉ áp dụng cho nhân viên sản xuất trực tiếp và cần sự đồng ý của Tổng Giám đốc.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Thêm giờ: sản xuất trực tiếp + Tổng Giám đốc.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-003",
@@ -83,10 +87,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Làm thêm giờ, làm ngày nghỉ, ngày lễ mà không được công ty phê duyệt và người lao động không xác nhận trên eWork thì không được hưởng lương làm thêm giờ.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-004",
@@ -111,10 +117,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Theo quy định, lương khuyến khích trả thêm 100% áp dụng cho số giờ trên 40 đến 48 giờ trong tuần, tính từ thứ Hai đến thứ Bảy.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-005",
@@ -139,10 +147,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Theo quy định, phải đăng ký phép trên eWork ít nhất 1 ngày trước ngày nghỉ, chậm nhất 23 giờ 59 phút ngày D cho ngày nghỉ D+2.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Nghỉ ngày D+2 thì đăng ký trước 23:59 ngày D.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-006",
@@ -167,10 +177,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Nghỉ không hưởng lương chỉ áp dụng khi người lao động có lý do chính đáng và cấp thiết.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-007",
@@ -195,10 +207,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Phép đăng ký trễ (do leader đăng ký giúp) chỉ được tính là có xin phép trước khi thỏa cả ba điều kiện: xin trước giờ làm, có lý do chính đáng cấp thiết và bổ sung chứng từ hợp lệ nếu có.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-008",
@@ -223,10 +237,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Theo đáp án, nghỉ ốm hợp lệ có giấy của cơ sở y tế được Bảo hiểm Xã hội trả trợ cấp bằng 75% mức lương làm căn cứ đóng BHXH.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-009",
@@ -251,10 +267,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Thưởng thâm niên cần đủ: hợp đồng chính thức, làm liên tục từ 5 năm trở lên kể từ khi gia nhập, và khi nghỉ việc phải tuân thủ đúng Luật Lao động và yêu cầu công việc của công ty.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-010",
@@ -279,10 +297,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Hỗ trợ nhà trẻ áp dụng cho nhân viên sản xuất trực tiếp W1, W2 (không chỉ nhân viên nữ), có con từ 5 đến 72 tháng tuổi học ở nhà trẻ mẫu giáo được cấp phép quanh nhà máy.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Từ 5 tháng, không phải 6.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-011",
@@ -307,10 +327,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Ứng xử trên mạng cần tôn trọng người khác (A) và chỉ người được phép mới phát ngôn thay công ty (B). Ý C không đúng, nên đáp án là cả A và B.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-012",
@@ -335,10 +357,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Đáp án D đầy đủ nhất: phòng y tế tư vấn bệnh, cung cấp kiến thức y khoa thường thức, sơ cứu tai nạn lao động và xử lý cấp cứu bệnh đột xuất.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-013",
@@ -363,10 +387,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Vì mục đích an ninh và an toàn, công ty có thể kiểm tra tài sản cá nhân, kể cả kiểm tra người tại lối ra vào của nhân viên.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-014",
@@ -391,10 +417,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Theo nội quy, phát ngôn về công việc nội bộ với bên ngoài hoặc đưa lên mạng xã hội khi chưa được ban lãnh đạo cho phép bị khiển trách bằng văn bản, hiệu lực 3 tháng.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-015",
@@ -419,10 +447,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Theo nội quy, quấy rối tình dục tại nơi làm việc là hành vi bị sa thải.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-016",
@@ -447,10 +477,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Theo nội quy, uống rượu, dùng chất kích thích khi làm việc hoặc đến làm trong trạng thái say bị khiển trách bằng văn bản, hiệu lực 3 tháng.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-017",
@@ -475,10 +507,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Theo nội quy, đánh nhau trong công ty thì cả người gây sự và người bị đánh đều chịu kỷ luật sa thải.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Đánh nhau: cả hai bên đều bị sa thải.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-018",
@@ -503,10 +537,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Cả ba hành vi đều thuộc vi phạm cấp độ 2: tuyên bố sai lệch hoặc ác ý về công ty, lăng mạ đe dọa đồng nghiệp, và không báo cáo hoặc khai sai về mất mát, hư hỏng.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-019",
@@ -531,10 +567,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Theo nội quy, trộm cắp tài sản của công ty hoặc của đồng nghiệp bị kỷ luật sa thải.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-020",
@@ -559,10 +597,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Cả ba ý đều đúng: dùng email, internet, mạng xã hội có thể có hệ quả pháp lý; không dùng để công kích, gây rối; và mọi thứ đăng lên mạng nên coi là công khai.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-021",
@@ -587,10 +627,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Anh A làm theo kinh nghiệm cũ thay vì đọc hướng dẫn mới nên sản phẩm lỗi. Bài học gồm cả ba ý: hỏi kỹ trước khi làm, làm đúng ngay từ đầu để tránh tốn kém, và giữ uy tín chất lượng cho công ty.",
       "images": [],
       "page": 7,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Làm đúng ngay từ đầu.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-022",
@@ -615,10 +657,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Vệ sinh mảnh vụn chỉ xử lý phần ngọn. Cần tìm ra nguyên nhân thật sự khiến mảnh vụn cản trở máy để giải quyết tận gốc.",
       "images": [],
       "page": 7,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Tìm gốc, đừng chỉ dọn ngọn.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-023",
@@ -643,10 +687,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Chị H thất bại vì vội kết luận. Cần hỏi kỹ công việc sẽ được dùng khi nào và dùng thế nào, vì tài liệu chính thức (SOP, WI, TI…) hay tư liệu hỗ trợ sẽ cần cách làm khác nhau.",
       "images": [],
       "page": 8,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-024",
@@ -671,10 +717,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Làm tốt Chất lượng, Chi phí và Thời hạn giao hàng (QCD) là để đạt mục tiêu chung: thỏa mãn khách hàng.",
       "images": [],
       "page": 8,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "QCD hướng về khách hàng.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-025",
@@ -699,10 +747,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Câu chuyện cho thấy không nên dựa hoàn toàn vào trí nhớ, nên dùng công cụ ghi chép, nhắc việc, và để trí óc tập trung vào công việc. Cả ba ý đều đúng.",
       "images": [],
       "page": 8,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Ghi lại thay vì nhớ.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-026",
@@ -727,10 +777,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Chị T làm tuần tự nên quá tải. Cần liệt kê việc, xét vai trò và các khâu trước sau, rồi xếp ưu tiên theo mức quan trọng và khẩn cấp. Cả ba ý đều đúng.",
       "images": [],
       "page": 9,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-027",
@@ -755,10 +807,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Đặt mình vào vị trí người giao việc: họ lo về tình hình và kết quả. Mình không báo cáo thì cấp trên không thể biết.",
       "images": [],
       "page": 9,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Giao việc xong là phải báo cáo.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-028",
@@ -783,10 +837,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Lỗi càng xấu càng phải báo cáo gấp. Biết sớm thì có nhiều cách xử lý và hậu quả nhỏ hơn; anh K giấu lỗi nên chậm thêm 2 ngày giao hàng.",
       "images": [],
       "page": 10,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Tin xấu báo trước.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-029",
@@ -811,10 +867,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Anh W cần nắm rõ việc mình phụ trách và khả năng xử lý của mình, quyết định sớm có kịp hay không, và báo ngay khi thấy có thể trễ. Cả ba ý đều đúng.",
       "images": [],
       "page": 10,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-030",
@@ -839,10 +897,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Muốn nâng cao nghiệp vụ thì phải luôn chủ động tìm hiểu kiến thức và thông tin liên quan đến ngành nghề, không chỉ làm theo chỉ thị.",
       "images": [],
       "page": 11,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-031",
@@ -867,10 +927,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Khi cấp trên có sai sót, hãy lắng nghe kỹ trước, rồi bình tĩnh và khéo léo trình bày ý kiến của mình. Không phục tùng mù quáng mà cũng không chống đối.",
       "images": [],
       "page": 11,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Nghe kỹ, nói khéo.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-032",
@@ -895,10 +957,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Anh G được giúp mà chỉ gật đầu rồi đi. Hãy coi mọi người xung quanh như khách hàng: cảm ơn và cư xử lịch sự, lễ độ.",
       "images": [],
       "page": 12,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Đồng nghiệp cũng là khách hàng.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-033",
@@ -923,10 +987,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Ba yếu tố theo đáp án: hiểu rõ vì sao mình làm việc, tự nâng cao hứng thú làm việc, và nâng cao khả năng gồm kiến thức, kỹ năng, thái độ.",
       "images": [],
       "page": 12,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Hiểu – Hứng thú – Khả năng.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-034",
@@ -951,10 +1017,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Việc mới khó hơn là thử thách nhưng cũng là cơ hội phát triển. Dù vất vả, ta học được thêm kinh nghiệm và kiến thức mới.",
       "images": [],
       "page": 12,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-035",
@@ -979,10 +1047,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Chị M cần làm đúng yêu cầu và hỏi rõ thời hạn, làm báo cáo trung gian, và hỏi xem dữ liệu sẽ được dùng khi nào và thế nào. Cả ba ý đều đúng.",
       "images": [],
       "page": 13,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-036",
@@ -1007,10 +1077,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Chị A bế tắc vì cứ theo một hướng. Cải tiến có nhiều cách; cần suy nghĩ theo nhiều hướng khác nhau, không đi theo lối mòn.",
       "images": [],
       "page": 13,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-037",
@@ -1035,10 +1107,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Trả lời theo suy đoán dễ dẫn đến quyết định sai; các câu “tôi nghĩ rằng…”, “tôi nghe nói…” có thể gây hậu quả. Hãy kiểm chứng theo nguyên tắc 3 hiện. Cả ba ý đều đúng.",
       "images": [],
       "page": 14,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "3 hiện: hiện trường, hiện vật, hiện thực.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-038",
@@ -1063,10 +1137,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Giấy nghiệm thu nhỏ nhưng có giá trị chứng từ. Giấy tờ dù lớn hay nhỏ đều phải xử lý cẩn thận và hiểu nội dung trước khi bỏ.",
       "images": [],
       "page": 14,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Giấy nhỏ, giá trị lớn.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-039",
@@ -1091,10 +1167,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Trưởng phòng điều phối cần nắm tiến độ mỗi ngày. Việc của chị B tưởng nhỏ, nhưng về mà không báo cáo tiến độ thì cả nhóm bị ảnh hưởng.",
       "images": [],
       "page": 14,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-040",
@@ -1119,10 +1197,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Màn hình đã hỏng từ lần trước mà không ai kiểm tra lại. Cần lường trước sự cố, chuẩn bị phương án dự phòng và kiểm tra hết thiết bị trước buổi trình diễn. Cả ba ý đều đúng.",
       "images": [],
       "page": 15,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-041",
@@ -1147,10 +1227,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Anh T giỏi nhưng chỉ chạy theo bóng có lợi cho mình nên không được quý mến. Ở nơi làm việc, nỗ lực hỗ trợ tập thể được đánh giá cao, còn hành động vị kỷ bị phê phán.",
       "images": [],
       "page": 15,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-042",
@@ -1175,10 +1257,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Anh E ngại hỏi nên chỉ lấy được một món, người quản lý phải tự đi lấy. Không biết, không hiểu thì phải hỏi để xác định rõ nội dung.",
       "images": [],
       "page": 16,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Không biết thì hỏi.",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-043",
@@ -1203,10 +1287,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Anh C loay hoay một mình rồi chọn bừa. Cần hiểu mỗi cách giải quyết có ưu, khuyết điểm, sớm bàn với người khác và nắm các bước giải quyết vấn đề. Cả ba ý đều đúng.",
       "images": [],
       "page": 16,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-044",
@@ -1231,10 +1317,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Ai cũng có lúc gặp trở ngại. Thay vì giữ kín và mất tự tin, hãy coi đó là cơ hội trưởng thành và tìm hiểu nguyên nhân để làm tốt hơn lần sau.",
       "images": [],
       "page": 17,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "phan-i-045",
@@ -1259,10 +1347,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Thông tin cô R biết qua công việc là chuyện riêng của anh A, không phải chuyện để kể lại. Khi nói với người khác phải phân biệt rõ mình đang ở vai trò công việc hay cá nhân.",
       "images": [],
       "page": 17,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     }
   ]
 }

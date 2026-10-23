@@ -27,10 +27,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "ESD là sự phóng tĩnh điện đột ngột giữa hai vật có điện thế khác nhau, không phải dòng điện chạy liên tục.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "ESD = phóng tĩnh điện, xảy ra trong tích tắc.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-002",
@@ -55,10 +57,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "EPA là viết tắt của ESD Protected Area: khu vực được bảo vệ chống tĩnh điện.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Chữ P trong EPA là Protected: được bảo vệ.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-003",
@@ -83,10 +87,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "ESDS là linh kiện hoặc sản phẩm nhạy cảm với phóng tĩnh điện, tức là thứ cần được bảo vệ.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Chữ S cuối là Sensitive: nhạy cảm.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-004",
@@ -111,10 +117,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Bao bì ESD che chắn ESDS khỏi rủi ro tĩnh điện khi vận chuyển và lưu trữ; chống ẩm hay chống bụi không phải mục đích chính.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-005",
@@ -139,10 +147,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Chương trình kiểm soát ESD nhằm tránh hư hỏng thiết bị điện tử ở mọi khâu: giao nhận, sản xuất, kiểm tra, vận chuyển, dịch vụ và sửa chữa.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-006",
@@ -167,10 +177,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Phóng tĩnh điện gây hại cho các linh kiện điện tử bên trong sản phẩm, không làm hỏng phần vỏ hay làm đứt dây.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-007",
@@ -195,10 +207,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Phòng ngừa ESD gồm cả ba việc: kiểm tra dây đeo tay, kiểm tra nối đất và sàn ESD, dùng bao bì ESD phù hợp.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-008",
@@ -223,10 +237,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Trước khi chạm vào ESDS, mỗi ngày phải kiểm tra hệ thống nối đất cá nhân của mình, như giày ESD và/hoặc dây đeo tay, theo hướng dẫn.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Kiểm tra mỗi ngày, không dựa vào hôm qua.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-009",
@@ -251,10 +267,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Dây đeo tay chỉ có tác dụng khi đeo vừa khít, phần dẫn điện chạm da và đầu dây nối đúng điểm tiếp đất hoặc thiết bị giám sát.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Khít da, cắm đất.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-010",
@@ -279,10 +297,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Dây nối đất ở bàn là đường dẫn điện tích từ bàn và thiết bị ESD xuống đất. Kiểm tra để chắc đường dẫn này còn hoạt động đúng.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-011",
@@ -307,10 +327,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Thử từng chiếc giày thì biết chính xác chiếc nào hỏng. Thử cả đôi một lúc, chiếc tốt có thể che mất chiếc hỏng.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-012",
@@ -335,10 +357,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Không chắc vật có nhạy cảm ESD hay không thì cứ xử lý như vật nhạy cảm ESD để an toàn.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Nghi ngờ thì coi là ESDS.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-013",
@@ -363,10 +387,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Giày ESD dẫn điện tích từ cơ thể xuống sàn ESD khi đứng hoặc đi trong EPA. Giày không thay được dây đeo tay mọi lúc, không chạy trên mọi loại sàn và vẫn phải kiểm tra hằng ngày.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Giày ESD cần sàn ESD.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-014",
@@ -391,10 +417,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Bao bì ESD phù hợp bảo vệ linh kiện nhạy cảm ESD khỏi rủi ro ESD khi bảo quản và vận chuyển.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-015",
@@ -419,10 +447,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Vật liệu tiêu tán cho điện tích thoát đi có kiểm soát, chậm hơn vật dẫn điện, nên không gây phóng điện đột ngột.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Tiêu tán = thoát điện từ từ.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-016",
@@ -447,10 +477,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Vật liệu cách điện giữ điện tích lại và khó xả bằng cách nối đất trực tiếp, nên không được coi là an toàn khi để gần ESDS.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Cách điện giữ điện, nối đất cũng khó xả.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-017",
@@ -475,10 +507,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Điện áp sinh ra khi đi trên thảm không cố định: nó thay đổi theo loại thảm, loại giày và điều kiện môi trường.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-018",
@@ -503,10 +537,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Thử giày phải đúng quy trình: mang đúng giày và trang phục, đế giày sạch, làm theo hướng dẫn của máy. Không được bỏ qua chiếc nào hay vào EPA khi máy báo không đạt.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-019",
@@ -531,12 +567,14 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Ký hiệu trong câu là ký hiệu EPA, nghĩa là khu vực được bảo vệ chống tĩnh điện.",
       "images": [
         "images/esd-021-fig1.png"
       ],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-020",
@@ -561,10 +599,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Tĩnh điện sinh ra do chuyển động và ma sát giữa các vật liệu có khả năng tích điện, không phải do điện bị rò rỉ.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Cọ xát sinh tĩnh điện.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-021",
@@ -589,10 +629,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Thảm ESD chỉ hiệu quả khi được kiểm tra theo kế hoạch, nối đất đúng và vệ sinh bằng cách không làm hỏng đặc tính ESD. Cần cả ba.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-022",
@@ -617,10 +659,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Thấy thiết bị ESD không đạt thì dừng thao tác liên quan, bảo vệ hoặc cách ly vật tư theo hướng dẫn và báo ngay. Không tự sửa, không đợi cuối ca.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Dừng – bảo vệ – báo ngay.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-023",
@@ -645,10 +689,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Hộp carton không bảo vệ được ESDS. Phải ngừng dùng hộp hỏng, chuyển linh kiện vào bao bì hoặc hộp ESD đã được phê duyệt và báo cáo ngay, không đợi hết ca.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Gấp cũng không thay bằng carton.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-024",
@@ -673,10 +719,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Khi ngồi, chân có thể không chạm sàn ESD nên giày không đủ. Phải đeo dây đeo tay đúng cách và nối với điểm tiếp đất hoặc thiết bị giám sát.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Ngồi là phải đeo dây tay.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-025",
@@ -701,10 +749,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Dây kim loại chạm đất là cơ cấu tiếp đất của xe có bánh cách điện. Không được tự ý buộc lên hay đổi chỗ; khôi phục đúng trạng thái và báo nếu có bất thường.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-026",
@@ -729,10 +779,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Bước kiểm tra này đeo dây vào tay, tay không chạm bàn, rồi lần lượt thử từng chân tiếp đất để xem bộ báo có báo lỗi không. Mục đích là kiểm tra dây đeo tay ESD còn tốt hay không.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-027",
@@ -757,10 +809,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Tóc dài và trang phục có thể mang vật liệu không kiểm soát lại gần ESDS. Phải buộc tóc gọn và dùng trang phục, nón được phê duyệt theo hướng dẫn khu vực.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-028",
@@ -785,10 +839,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Lê chân sinh điện tích do ma sát và làm bụi bám, khiến giày ESD và sàn ESD tiếp xúc kém đi.",
       "images": [],
       "page": 4,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-029",
@@ -813,10 +869,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Linh kiện hỏng vẫn phải đóng gói ESD, để tĩnh điện không gây thêm hư hỏng mới làm sai kết quả phân tích nguyên nhân.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-030",
@@ -841,10 +899,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Dây đeo tay tạo đường dẫn có kiểm soát để điện tích trên cơ thể xuống đất. Nó không tạo ion và không thay thế các biện pháp khác.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-031",
@@ -869,10 +929,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Khi độ ẩm thấp, việc tiếp xúc rồi tách các lớp nylon thông thường có thể sinh tĩnh điện cao. Bao nylon thường không thay được bao bì ESD.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-032",
@@ -897,10 +959,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Bao bì ESD phải được nhận diện bằng ký hiệu ESD chính thức cùng thông tin nhận diện, truy xuất. Màu sắc hay kinh nghiệm không đủ để nhận biết.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Nhìn ký hiệu, không nhìn màu.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-033",
@@ -925,10 +989,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Bụi bẩn làm giảm tiếp xúc giữa giày, sàn, điểm tiếp đất và bề mặt ESD, nên làm hệ thống kiểm soát ESD kém hiệu quả.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-034",
@@ -953,10 +1019,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Đi giữa các EPA thì ESDS phải nằm trong bao bì bảo vệ ESD đóng kín, và người vận chuyển vẫn tuân thủ biện pháp bảo vệ cá nhân của EPA.",
       "images": [],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Ra khỏi EPA là phải đóng kín.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-035",
@@ -981,12 +1049,14 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Giấy thường là vật liệu cách điện không được kiểm soát, có thể tích điện và gây rủi ro cho linh kiện nhạy cảm ESD.",
       "images": [
         "images/esd-043-fig1.png"
       ],
       "page": 5,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-036",
@@ -1011,10 +1081,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Theo đáp án, người thao tác với ESDS phải được đào tạo ESD trước khi bắt đầu, và đào tạo nhắc lại mỗi hai năm.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Học trước khi làm, nhắc lại mỗi 2 năm.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-037",
@@ -1039,10 +1111,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Dây đeo tay cá nhân phải được kiểm tra hằng ngày, vì dây có thể hỏng bất cứ lúc nào.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-038",
@@ -1067,10 +1141,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Theo đáp án, sàn bảo vệ ESD được đo điện trở mỗi 5 năm và sau mỗi lần sửa chữa.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Sàn: 5 năm hoặc sau khi sửa.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-039",
@@ -1095,10 +1171,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Khi ngồi làm việc trong EPA, dây đeo cổ tay luôn bắt buộc.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Ngồi là phải đeo dây tay.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-040",
@@ -1123,10 +1201,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Khi đứng và di chuyển, giày ESD kết hợp sàn ESD phù hợp sẽ dẫn điện tích xuống đất thay cho dây đeo tay.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Đứng, đi: giày ESD + sàn ESD.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-041",
@@ -1151,10 +1231,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Tấm carton chen giữa đế giày và sàn ESD làm đứt đường thoát điện tích, nên dù giày đạt thì người vận hành vẫn không được nối đất tốt.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-042",
@@ -1179,10 +1261,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Đeo dây mà đầu dây chưa cắm chắc vào điểm nối đất thì điện tích không có đường thoát. Hệ thống nối đất cá nhân lúc này chưa hoàn chỉnh.",
       "images": [],
       "page": 6,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Đeo mà chưa cắm = chưa bảo vệ.",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-043",
@@ -1207,10 +1291,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Bộ giám sát báo lỗi liên tục là dấu hiệu mất bảo vệ ESD. Phải ngừng thao tác và báo trưởng nhóm hoặc bảo trì để tìm nguyên nhân, không rút dây cho hết kêu.",
       "images": [],
       "page": 7,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-044",
@@ -1235,10 +1321,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Linh kiện nhạy ESD cần được bảo vệ trong suốt vòng đời: lưu trữ, vận chuyển, sản xuất, kiểm tra và phân tích.",
       "images": [],
       "page": 7,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "esd-045",
@@ -1263,10 +1351,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Thảm bong hỏng, dây nối đất lỏng đứt và bộ giám sát báo lỗi đều làm mất khả năng bảo vệ ESD, nên đều phải phát hiện và báo cáo.",
       "images": [],
       "page": 7,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     }
   ]
 }

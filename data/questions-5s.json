@@ -27,10 +27,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "5S trước hết là cách quản lý và tổ chức nơi làm việc. Năm chữ S chỉ là tên các bước, không phải định nghĩa.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-002",
@@ -55,10 +57,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "5S xuất phát từ ý: nơi làm việc ngăn nắp, gọn gàng, sạch sẽ thì người làm việc thấy thoải mái. Các đáp án khác nói về trang thiết bị, không phải về môi trường làm việc.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-003",
@@ -83,10 +87,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "5S ra đời và được áp dụng đầu tiên ở Nhật Bản; tên 5 bước gốc đều là từ tiếng Nhật bắt đầu bằng chữ S.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-004",
@@ -111,10 +117,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Phải sàng lọc bỏ đồ thừa trước, rồi mới sắp xếp, làm sạch, duy trì bằng săn sóc và cuối cùng thành thói quen sẵn sàng.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Sàng → Sắp → Sạch → Săn → Sẵn: bỏ bớt, xếp gọn, lau sạch, giữ gìn, thành nếp.",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-005",
@@ -139,10 +147,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Sàng lọc không chỉ là vứt bỏ: phải phân loại cần và không cần, loại bỏ đồ không cần, và giữ lại đúng số lượng đồ cần thiết.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-006",
@@ -167,10 +177,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Đồ cần thiết là đồ dùng thường xuyên cho công việc, như mũi hàn, nhíp, dây chì dùng hằng ngày. Đồ trang trí, tài liệu lỗi thời hay dụng cụ lâu không dùng đều là đối tượng sàng lọc.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-007",
@@ -195,10 +207,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Sắp xếp chỉ áp dụng cho vật cần dùng, đặt sao cho dễ thấy, dễ lấy, dễ tìm và dễ cất lại đúng chỗ.",
       "images": [],
       "page": 1,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "4 chữ “dễ”: thấy, lấy, tìm, cất.",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-008",
@@ -223,10 +237,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Vật càng ít dùng càng để xa chỗ làm. Đồ chỉ dùng mỗi tháng một lần hoặc ít hơn nên lưu ở khu vực chỉ định bên ngoài bàn làm việc.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Dùng càng ít, để càng xa.",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-009",
@@ -251,10 +267,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Không sắp xếp đúng vị trí thì không biết đồ ở đâu, mất thời gian tìm và phải đi hỏi người khác. Cả ba hậu quả đều đúng.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-010",
@@ -279,10 +297,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Vệ sinh cũng là kiểm tra: khi lau chùi máy móc sẽ thấy sớm điểm bất thường để khắc phục kịp thời, giúp thiết bị bền và chạy tốt hơn.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "Lau là soi.",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-011",
@@ -307,10 +327,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Săn sóc là bước duy trì kết quả của cả ba bước đầu: sàng lọc, sắp xếp và sạch sẽ.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-012",
@@ -335,10 +357,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "Cả nhà máy dùng chung một bộ tiêu chuẩn 5S về nhãn, định danh, kẻ vạch, để ai đi đến khu vực nào cũng hiểu ngay.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-013",
@@ -363,10 +387,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Theo đáp án, vật tư đang làm và đã làm xong để chung một khay nhưng phân biệt bằng màu sắc, giúp nhận diện trực quan ngay khi nhìn.",
       "images": [],
       "page": 2,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-014",
@@ -391,10 +417,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Sẵn sàng nghĩa là 4S trở thành việc tự giác, thành thói quen và thành văn hóa của công ty. Cả ba ý đều đúng.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-015",
@@ -419,10 +447,12 @@
         }
       ],
       "correctKey": "B",
-      "explanation": "",
+      "explanation": "Mỗi lần rời chỗ làm, dù là giải lao, ăn trưa hay hết ca, đều phải trả mọi thứ về đúng tiêu chuẩn 5S, không đợi cuối tuần hay đợi nhắc.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-016",
@@ -447,10 +477,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Duy trì sạch sẽ cần đủ ba việc: có tiêu chuẩn, làm theo tiêu chuẩn và kiểm tra, cập nhật thường xuyên.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-017",
@@ -475,10 +507,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "Cách làm hằng ngày phổ biến là dành khoảng 5–10 phút đầu giờ và cuối giờ cho 5S.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "5S: 5–10 phút đầu và cuối ca.",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-018",
@@ -503,10 +537,12 @@
         }
       ],
       "correctKey": "D",
-      "explanation": "",
+      "explanation": "5S thành công khi có đủ: lãnh đạo cam kết, đào tạo hiệu quả và mọi người tự giác coi 5S là trách nhiệm của mình.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-019",
@@ -531,10 +567,12 @@
         }
       ],
       "correctKey": "C",
-      "explanation": "",
+      "explanation": "Quản lý trực quan dùng hình ảnh, vạch giới hạn, tên định danh, mũi tên định hướng để nhìn là hiểu, không cần hỏi.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     },
     {
       "id": "5s-020",
@@ -559,10 +597,12 @@
         }
       ],
       "correctKey": "A",
-      "explanation": "",
+      "explanation": "5S mang lại lợi ích tổng thể: năng suất, chất lượng, tinh thần làm việc, chi phí, an toàn và giao hàng đúng hạn. Các đáp án khác chỉ nêu một phần nhỏ.",
       "images": [],
       "page": 3,
-      "needsReview": false
+      "needsReview": false,
+      "tip": "",
+      "explanationSource": "ai"
     }
   ]
 }

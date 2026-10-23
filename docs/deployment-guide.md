@@ -63,7 +63,7 @@ on:
 - name: Stage site (only the app — exclude scripts/ and dev mockup)
   run: |
     mkdir _site
-    cp index.html .nojekyll _site/
+    cp index.html .nojekyll manifest.webmanifest sw.js _site/
     cp -r assets data _site/
 ```
 
@@ -88,7 +88,7 @@ Nếu bạn thay đổi `deploy.yml`, hãy test locally trước:
 ```bash
 # Giả lập workflow:
 mkdir _site
-cp index.html .nojekyll _site/
+cp index.html .nojekyll manifest.webmanifest sw.js _site/
 cp -r assets data _site/
 
 # Phục vụ:
@@ -201,12 +201,27 @@ nano data/questions-5s.json
 # 2. Xác thực:
 python scripts/validate-questions-json.py
 
-# 3. Commit & push:
+# 3. Tạo lại bản gộp cho trường hợp bấm đúp index.html:
+python scripts/build-data-bundle.py
+
+# 4. Commit & push:
 git add data/
 git commit -m "fix: correct 5s-001 answer key"
 git push
 # (Workflow tự động chạy, app cập nhật trong ~1 phút)
 ```
+
+### Sửa giải thích câu hỏi
+
+Giải thích ("Vì sao đúng") và mẹo nhớ của từng câu nằm trong `data/explanations.json`, dạng `"<id>": ["<giải thích>", "<mẹo, có thể rỗng>"]`. Sau khi sửa:
+
+```bash
+python scripts/apply-explanations.py      # chép vào data/questions-*.json
+python scripts/validate-questions-json.py
+python scripts/build-data-bundle.py
+```
+
+Các giải thích hiện có do Claude soạn (`explanationSource: "ai"`), chỉ dựa trên câu hỏi và đáp án đúng. Nên nhờ người phụ trách đào tạo rà lại, nhất là phần Quy tắc ứng xử.
 
 ## Triển khai cục bộ (Dev)
 
@@ -227,7 +242,7 @@ Mở `http://localhost:8000/index.html` trong trình duyệt.
 | **App hiện toàn trắng** | Kiểm tra Network tab (DevTools): có fetch error cho `assets/` hay `data/`? Nếu có, đường dẫn tệp sai (phân biệt chữ hoa/thường, `/` vs `\`) |
 | **GitHub Actions fail** | Vào Actions → xem log. Lỗi phổ biến: `cp: assets: No such file or directory` → check repo structure |
 | **Pages URL sai** | Xác minh branch name (`main` vs `master`) và Settings→Pages→Source |
-| **Tệp cũ được cache** | Bỏ cache trình duyệt (Ctrl+Shift+Delete), hoặc Ctrl+Shift+R (hard refresh) |
+| **Tệp cũ được cache** | Mỗi lần sửa asset: tăng `?v=` trong `index.html` **và** `V` trong `sw.js` (bộ nhớ đệm ngoại tuyến được làm mới theo số này). Khi thử: Ctrl+Shift+R, hoặc DevTools → Application → Service Workers → Unregister |
 | **Safe area inset không hoạt động** | Chỉ hoạt động trên thiết bị có notch; để ngỏ (không lỗi) |
 
 ## Quyền riêng tư & Nội dung Sonova
