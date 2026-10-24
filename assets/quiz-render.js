@@ -24,7 +24,6 @@ const SVG_P = {
   up: '<path d="m6 15 6-6 6 6"/>',
   bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.3-1.7 1-2.5A6 6 0 0 0 12 3Z"/>',
   flag: '<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>',
-  flip: '<path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/>',
   trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
   gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/>',
   back: '<path d="m15 6-6 6 6 6"/>',
@@ -117,14 +116,12 @@ function screenTitle(title, focusSel) {
   const el = focusSel && app().querySelector(focusSel);
   if (el) { if (!el.matches(FOCUSABLE)) el.setAttribute("tabindex", "-1"); el.focus({ preventScroll: true }); }
 }
-// A polite live region for things that change without a new screen (exam clock marks).
+// A polite live region for things that change without a new screen.
 R.announce = (text) => {
   let el = document.getElementById("live");
   if (!el) { el = document.createElement("div"); el.id = "live"; el.className = "sr"; el.setAttribute("aria-live", "polite"); document.body.appendChild(el); }
   el.textContent = ""; setTimeout(() => (el.textContent = text), 60);
 };
-const clockText = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
-const clockSpoken = (s) => `${Math.floor(s / 60)} phút ${s % 60} giây`;
 // Called right after the theme flips: colours cross-fade while "theming" is on, the icon spins in.
 // noFade: the circular reveal (R.themeSwap) is already animating the change.
 R.refreshTheme = (noFade) => {
@@ -177,7 +174,7 @@ R.themeSwap = (origin, apply) => {
   t.finished.finally(() => root.classList.remove("vt-theme"));
 };
 const isDark = () => document.documentElement.dataset.theme === "dark"; // resolved, so "auto" works too
-const MODE_NAME = { test: "Luyện tập", exam: "Thi thử", cards: "Lật thẻ" };
+const MODE_NAME = { test: "Luyện tập", exam: "Thi thử" };
 // "Hôm nay, 21:40" / "Hôm qua, 21:40" / "20/10"
 function whenLabel(ts) {
   const d = new Date(ts), now = new Date(), hm = d.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
@@ -212,7 +209,7 @@ function highlight(text, needle) {
   return out + esc(chars.slice(i).join(""));
 }
 // "Vì sao đúng" + optional "Mẹo nhớ". Questions without an explanation keep the old "Ghi nhớ" line.
-// tag: "div" normally, "span" inside the flip card (a button). needle: search term to highlight.
+// needle: search term to highlight.
 function whyHTML(q, tag = "div", needle = "") {
   if (!q.explanation) return `<${tag} class="note"><b>Ghi nhớ:</b> ${esc(Q.memory(q))}</${tag}>`;
   const tip = q.tip ? `<span class="tipline">${svg("bulb", 16)}<span><b>Mẹo nhớ:</b> ${highlight(q.tip, needle)}</span></span>` : "";
@@ -227,8 +224,7 @@ function resumeCard(r) {
   const segs = r.ids.length <= 40
     ? `<div class="segs" aria-hidden="true">${states.map((s, i) => `<i class="${i === r.i ? "cur" : s}"></i>`).join("")}</div>`
     : `<div class="qprog" aria-hidden="true"><i style="width:${((r.i + 1) / r.ids.length) * 100}%"></i></div>`;
-  const stats = r.mode === "exam" ? `<span>Đã trả lời ${done}/${r.ids.length} câu</span>${r.timeTotal ? `<span class="warnc">Còn ${clockText(r.timeLeft || 0)}</span>` : ""}`
-    : r.mode === "cards" ? `<span>Thẻ ${r.i + 1}/${r.ids.length}</span><span class="okc">Đã nhớ ${ok}</span><span class="warnc">Chưa nhớ ${no}</span>`
+  const stats = r.mode === "exam" ? `<span>Đã trả lời ${done}/${r.ids.length} câu</span>`
     : `<span>Đã làm ${done}/${r.ids.length} câu</span><span class="okc">Đúng ${ok}</span><span class="noc">Sai ${no}</span>`;
   return `<div class="deck resume" data-topic="${r.topic}"><section class="card">
     <div class="rhead"><span class="tile">${svg(HICON[r.topic], 22)}</span>
@@ -237,7 +233,7 @@ function resumeCard(r) {
     ${segs}
     <div class="rstats">${stats}</div>
     <div class="row-btns">
-      <button class="btn btn-accent" onclick="Q.resume()">Tiếp tục ${r.mode === "cards" ? "thẻ" : "câu"} ${r.i + 1} ${svg("arrow", 18)}</button>
+      <button class="btn btn-accent" onclick="Q.resume()">Tiếp tục câu ${r.i + 1} ${svg("arrow", 18)}</button>
       <button class="ibtn" onclick="R.confirmDiscard()" aria-label="Bỏ bài đang làm">${svg("trash", 18)}</button>
     </div></section></div>`;
 }
@@ -341,18 +337,7 @@ R.home = () => {
 
 /* ---------------- SETUP SHEET ---------------- */
 R._setup = {};
-const startLabel = () => {
-  const st = R._setup;
-  if (st.mode === "exam") return `${svg("clock", 18)} Bắt đầu thi · ${Q.examSpec(st.topic, st.total).minutes} phút`;
-  return `Bắt đầu · ${st.count} câu ${svg("arrow", 18)}`;
-};
-// The mock exam replaces the count picker with the fixed exam spec and locks shuffling on.
-const examInfo = (key, total) => {
-  const sp = Q.examSpec(key, total);
-  return `<div class="exam-info"><div class="ei-lbl">ĐỀ NHƯ THI THẬT</div>
-    <div class="ei-nums"><div><b>${sp.count}</b><span>câu</span></div><div><b>${sp.minutes}</b><span>phút</span></div><div><b>${Q.EXAM.pass}%</b><span>để đạt</span></div></div>
-    <p>Hết giờ bài tự nộp. Câu chưa làm tính là sai. Rời màn làm bài thì đồng hồ tạm dừng.</p></div>`;
-};
+const startLabel = () => `${R._setup.mode === "exam" ? "Bắt đầu thi" : "Bắt đầu"} · ${R._setup.count} câu ${svg("arrow", 18)}`;
 R.setup = (t, total, wrongCount) => {
   if (t.aggregate) total = Math.min(total, totalCount());
   R._setup = { topic: t.key, total, count: Math.min(20, total), shuffle: true, mode: "test" };
@@ -370,37 +355,24 @@ R.setup = (t, total, wrongCount) => {
       ${iconBtn("x", "R.closeSheet()", "Đóng")}
     </div>
     ${review}
-    <div class="field count-field"><span class="lbl" id="count-lbl">Số câu</span><div class="counts" role="group" aria-labelledby="count-lbl">${countBtns}</div></div>
+    <div class="field"><span class="lbl" id="count-lbl">Số câu</span><div class="counts" role="group" aria-labelledby="count-lbl">${countBtns}</div></div>
     <div class="field"><span class="lbl" id="mode-lbl">Chế độ</span>
       <div class="modes" role="group" aria-labelledby="mode-lbl">
         <button class="mode on" aria-pressed="true" onclick="R.setPick('mode','test',this)"><b>${svg("check", 16)}Luyện tập</b><span>Chấm ngay từng câu</span></button>
-        <button class="mode" aria-pressed="false" onclick="R.setPick('mode','exam',this)"><b>${svg("clock", 16)}Thi thử</b><span>Đề như thi thật, có giờ</span></button>
-        <button class="mode" aria-pressed="false" onclick="R.setPick('mode','cards',this)"><b>${svg("flip", 16)}Lật thẻ</b><span>Tự nhớ rồi lật xem đáp án</span></button>
+        <button class="mode" aria-pressed="false" onclick="R.setPick('mode','exam',this)"><b>${svg("clock", 16)}Thi thử</b><span>Chấm khi nộp bài, đúng hết mới đạt</span></button>
       </div></div>
-    <div id="exam-slot"></div>
     <div class="sw-row">
-      <div><label for="shuffle-sw">Trộn thứ tự câu hỏi</label><p class="sw-sub" id="shuffle-sub" hidden>Luôn bật khi thi thử</p></div>
-      <button class="switch on" id="shuffle-sw" role="switch" aria-checked="true" aria-describedby="shuffle-sub" onclick="R.toggleSwitch(this)"></button>
+      <label for="shuffle-sw">Trộn thứ tự câu hỏi</label>
+      <button class="switch on" id="shuffle-sw" role="switch" aria-checked="true" onclick="R.toggleSwitch(this)"></button>
     </div>
     <button class="btn btn-accent btn-lg btn-block start" id="start-btn" onclick="Q.start(R._setup.topic,R._setup)">${startLabel()}</button>`);
 };
 R.setPick = (f, v, btn) => {
   R._setup[f] = v;
   [...btn.parentElement.children].forEach((b) => { b.classList.toggle("on", b === btn); b.setAttribute("aria-pressed", b === btn); });
-  if (f === "mode") {
-    const exam = v === "exam", st = R._setup, sw = document.getElementById("shuffle-sw");
-    document.querySelector(".count-field").hidden = exam;
-    document.getElementById("exam-slot").innerHTML = exam ? examInfo(st.topic, st.total) : "";
-    document.getElementById("shuffle-sub").hidden = !exam;
-    sw.classList.toggle("locked", exam);
-    sw.classList.toggle("on", exam || st.shuffle);
-    sw.setAttribute("aria-checked", exam || st.shuffle);
-    sw.setAttribute("aria-disabled", exam);
-  }
   document.getElementById("start-btn").innerHTML = startLabel();
 };
 R.toggleSwitch = (sw) => {
-  if (R._setup.mode === "exam") return; // locked on while the mock exam is picked
   R._setup.shuffle = sw.classList.toggle("on"); sw.setAttribute("aria-checked", R._setup.shuffle);
 };
 
@@ -420,7 +392,6 @@ R.quiz = () => {
   }
   // Re-rendering replaces every node, so remember what had focus and put it back afterwards.
   const focusKey = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.focus : null;
-  if (S.mode === "cards") return cardsScreen(q, focusKey);
   const t = Q.topicMeta(S.topic);
   const done = Object.keys(S.answered).length;
   const correct = Object.values(S.answered).filter((a) => a.correct).length;
@@ -450,12 +421,10 @@ R.quiz = () => {
   // Streak chip: bumps on a right answer, pops a level at 3 / 5 / 10, puffs out when a streak breaks.
   const streakFx = !answerFx ? "" : a.correct ? (streakLevel(S.streak) > streakLevel(S.streak - 1) ? "level" : "up") : S.lost > 0 ? "out" : "";
   const mode = S.reviewing ? "Xem lại" : S.mode === "exam" ? "Thi thử" : "Luyện tập";
-  const timed = examOpen() && S.timeTotal;
-  app().innerHTML = `<div class="quiz-screen ${panel ? "has-fb" : ""} ${timed ? "timed" : ""}">
+  app().innerHTML = `<div class="quiz-screen ${panel ? "has-fb" : ""}">
     <header class="qtop">
       ${iconBtn("x", "Q.home()", "Về trang chủ")}
       <div class="qtitle"><small>${topicName(t)} · ${mode}</small><b>Câu ${S.i + 1} / ${S.qs.length}</b></div>
-      ${timed ? clockChip() : ""}
       ${iconBtn("grid", "Q.navOpen()", "Danh sách câu", "nav-btn")}
     </header>
     ${progressHTML(answerFx)}
@@ -535,40 +504,6 @@ R.notice = (icon, title, sub, tone = "") => {
 };
 const isTouch = () => (window.matchMedia && matchMedia("(pointer: coarse)").matches) || navigator.maxTouchPoints > 0;
 
-/* ---------------- EXAM CLOCK ---------------- */
-// Amber from 5 minutes left, red and pulsing in the last minute. role="timer" is silent by design;
-// only the 5- and 1-minute marks are announced (R.timeMark), never every second.
-// A ring around the chip drains with the time left; in the last 10 seconds each changing digit flips in;
-// at zero the chip shakes before the exam is handed in.
-const clockState = (s) => (s <= 0 ? "low up" : s <= 60 ? "low" : s <= 300 ? "warn" : "");
-const RING = 56.55; // circumference of r = 9
-const ringOff = (s) => (RING * (1 - s / (Q.state.timeTotal || 1))).toFixed(2);
-const clockDigits = (s, flip) => {
-  const now = clockText(s), was = flip ? clockText(s + 1) : now;
-  return [...now].map((c, i) => `<i class="${c !== was[i] ? "flip" : ""}">${c}</i>`).join("");
-};
-const clockChip = () => {
-  const s = Q.state.timeLeft;
-  return `<span class="chip clock ${clockState(s)}" id="exam-clock" role="timer" aria-label="Thời gian còn lại ${clockSpoken(s)}">` +
-    `<svg class="ring" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/>` +
-    `<circle class="run" cx="12" cy="12" r="9" stroke-dasharray="${RING}" stroke-dashoffset="${ringOff(s)}"/></svg><b>${clockDigits(s, false)}</b></span>`;
-};
-R.clock = () => {
-  const s = Q.state.timeLeft;
-  const c = document.getElementById("exam-clock");
-  if (c) {
-    c.className = `chip clock ${clockState(s)}`;
-    c.querySelector("b").innerHTML = clockDigits(s, s < 10);
-    c.querySelector(".run").setAttribute("stroke-dashoffset", ringOff(s));
-    c.setAttribute("aria-label", `Thời gian còn lại ${clockSpoken(s)}`);
-  }
-  const side = document.getElementById("side-clock");
-  if (side) { side.textContent = clockText(s); side.className = clockState(s).split(" ")[0]; }
-};
-R.timeMark = (min) => {
-  R.notice("clock", `Còn ${min} phút`, min === 1 ? "Hết giờ bài sẽ tự nộp" : "Kiểm tra lại các câu chưa làm", min === 1 ? "low" : "warn");
-  R.announce(`Còn ${min} phút`);
-};
 // ok / no once graded, pk once picked (exam, not graded yet), "" otherwise.
 function cellState(q) {
   const a = Q.state.answered[q.id];
@@ -674,93 +609,6 @@ function actionInner(q) {
   return prev + main;
 }
 
-/* ---------------- FLASHCARDS (mode "cards") ---------------- */
-// Front: the question. Back: the correct answer. The learner rates themselves after flipping.
-function cardsScreen(q, focusKey) {
-  const S = Q.state, t = Q.topicMeta(S.topic);
-  const known = Object.values(S.answered).filter((a) => a.correct).length;
-  const again = Object.values(S.answered).filter((a) => a.correct === false).length;
-  const fresh = R._shown !== q.id, hadPrev = R._shown != null; R._shown = q.id;
-  const swiped = R._swiped; R._swiped = false; // a swiped card already flew off: skip the rise-in
-  const back = fresh && hadPrev && S.i < R._lastI; R._lastI = S.i; // going back: slide in from the left
-  const keys = Q.cKeys(q), byKey = Object.fromEntries((q.options || []).map((o) => [o.key, o.text]));
-  const answer = q.type === "open" ? esc(q.answer || "") : keys.map((k) => esc(byKey[k] || "")).join("<br>");
-  const flipped = S.flipped || S.reviewing; // review shows the answer side straight away
-  // The deck behind the card thins out as it runs low; rated cards land on two piles below.
-  const behind = S.qs.length - S.i - 1, thin = behind >= 2 ? "" : behind === 1 ? "thin1" : "thin0";
-  const bump = R._pileBump; R._pileBump = null;
-  const pile = (kind, n, label) => `<div class="pile ${kind} ${bump === kind ? "bump" : ""}">
-      <span class="stack" aria-hidden="true">${n ? Array.from({ length: Math.min(n, 4) }, (_, i) => `<i style="--i:${i}"></i>`).join("") : '<i class="empty"></i>'}</span>
-      <b>${label} <span class="pnum"><i class="${bump === kind ? "flipnum" : ""}">${n}</i></span></b></div>`;
-  app().innerHTML = `<div class="quiz-screen cards-screen">
-    <header class="qtop">
-      ${iconBtn("x", "Q.home()", "Về trang chủ")}
-      <div class="qtitle"><small>${topicName(t)} · ${S.reviewing ? "Xem lại" : "Lật thẻ"}</small><b>Thẻ ${S.i + 1} / ${S.qs.length}</b></div>
-      ${iconBtn("grid", "Q.navOpen()", "Danh sách thẻ", "nav-btn")}
-    </header>
-    ${progressHTML(false)}
-    <div class="qlayout">
-      <main class="qmain">
-        <div class="qstats"><span class="chip">${svg("deck", 14)}Còn ${S.qs.length - S.i} thẻ</span></div>
-        <div class="deck ${thin}"><div class="flipwrap ${fresh && !swiped ? (back ? "from-l" : "in") : ""}">
-          <span class="stamp known" aria-hidden="true">Đã nhớ</span><span class="stamp again" aria-hidden="true">Chưa nhớ</span>
-          <button class="flip ${flipped ? "flipped" : ""}" data-focus="flip" onclick="${S.reviewing ? "" : "Q.flip()"}" aria-describedby="flip-how"><span class="sr" id="flip-how">${S.reviewing ? "" : "Bấm để lật thẻ"}</span>
-            <span class="face front" aria-hidden="${flipped}">
-              <span class="qnum">CÂU HỎI ${S.i + 1}</span>
-              <span class="stem">${esc(q.question)}</span>
-              ${(q.images || []).map((src) => `<img class="figure" src="data/${src}" alt="hình minh hoạ">`).join("")}
-              <span class="hint">${svg("flip", 16)}Tự nhớ đáp án, rồi chạm để lật thẻ</span>
-            </span>
-            <span class="face back" aria-hidden="${!flipped}">
-              <span class="ans-h">${keys.map((k) => `<span class="ans-k">${k}</span>`).join("")}<span class="lbl">ĐÁP ÁN ĐÚNG</span></span>
-              <span class="ans">${answer}</span>
-              ${q.explanation ? whyHTML(q, "span") : ""}
-              <span class="qsmall">${esc(q.question)}</span>
-            </span>
-          </button></div></div>
-        <div class="piles">${pile("again", again, "Chưa nhớ")}${pile("known", known, "Đã nhớ")}</div>
-        <footer class="abar">${cardsActions()}</footer>
-      </main>
-      <aside class="side">${sideInner(known + again, known)}</aside>
-    </div>
-  </div>`;
-  if (fresh) window.scrollTo(0, 0);
-  restoreFocus(fresh, focusKey, ".flip", `Thẻ ${S.i + 1}/${S.qs.length} · ${SHORT[S.topic] || topicName(t)}`);
-  attachSwipe(document.querySelector(".flipwrap"));
-}
-function cardsActions() {
-  const S = Q.state;
-  const prev = `<button class="ibtn" onclick="Q.prev()" ${S.i === 0 ? "disabled" : ""} aria-label="Thẻ trước">${svg("left")}</button>`;
-  if (S.reviewing) return prev + `<button class="btn btn-ink" onclick="${S.i === S.qs.length - 1 ? "Q.toResults()" : "Q.next()"}">${S.i === S.qs.length - 1 ? "Về kết quả" : "Thẻ tiếp"} ${svg("arrow", 18)}</button>`;
-  if (!S.flipped) return prev + `<button class="btn btn-ink" onclick="Q.flip()">${svg("flip", 18)} Lật thẻ</button>`;
-  return `<button class="btn btn-again" onclick="R.rateFly(false)">Chưa nhớ</button><button class="btn btn-known" onclick="R.rateFly(true)">Đã nhớ</button>`;
-}
-// Rated with a button or key: the card shrinks onto its pile, then the next card comes up.
-R.rateFly = (known) => {
-  if (R._flying) return;
-  const kind = known ? "known" : "again";
-  const card = document.querySelector(".flipwrap"), pile = document.querySelector(`.pile.${kind} .stack`);
-  R._pileBump = kind;
-  if (!card || !pile || reduceMotion()) return Q.rate(known);
-  const a = card.getBoundingClientRect(), b = pile.getBoundingClientRect();
-  const dx = b.left + b.width / 2 - (a.left + a.width / 2), dy = b.top + b.height / 2 - (a.top + a.height / 2);
-  R._flying = true;
-  card.style.transition = "transform .38s cubic-bezier(.5,0,.6,1), opacity .38s";
-  card.style.transform = `translate(${dx}px, ${dy}px) scale(.2) rotate(${known ? 8 : -8}deg)`;
-  card.style.opacity = ".2";
-  setTimeout(() => { R._flying = false; R._swiped = true; Q.rate(known); }, 360);
-};
-// Flip in place so the 3D transition runs (a full re-render would just swap the faces).
-R.flipCard = () => {
-  const f = document.querySelector(".flip");
-  if (!f) return R.quiz();
-  const on = Q.state.flipped;
-  f.classList.toggle("flipped", on);
-  f.querySelector(".front").setAttribute("aria-hidden", on);
-  f.querySelector(".back").setAttribute("aria-hidden", !on);
-  document.querySelector(".cards-screen .abar").innerHTML = cardsActions();
-};
-
 /* ---------------- SWIPE (finger or pen only; desktop keeps the keyboard shortcuts) ---------------- */
 // A horizontal drag past 25% of the card width is a swipe. A gesture whose first move is vertical
 // is a scroll and never a swipe. The card follows the finger (tilting up to 8°) unless motion is reduced;
@@ -770,8 +618,6 @@ const reduceMotion = () => document.documentElement.dataset.motion === "reduce" 
 // dir: -1 left, 1 right. Returns the action, null when there is nowhere to go, or why it is blocked.
 function swipeAction(dir) {
   const S = Q.state, q = Q.cur();
-  if (S.mode === "cards" && !S.reviewing) // right = đã nhớ
-    return S.flipped ? () => { R._pileBump = dir > 0 ? "known" : "again"; Q.rate(dir > 0); } : "flip";
   if (dir > 0) return S.i > 0 ? () => Q.prev() : null;
   if (S.i === S.qs.length - 1) return null; // finishing or submitting stays a deliberate tap
   if (S.mode === "test" && !S.reviewing) {
@@ -783,14 +629,9 @@ function swipeAction(dir) {
 function attachSwipe(card) {
   if (!card) return;
   let g = null;
-  const stamps = card.querySelectorAll(".stamp");
   const follow = (dx, spring) => {
     card.style.transition = spring ? "" : "none";
     card.style.transform = dx ? `translateX(${dx}px) rotate(${Math.max(-8, Math.min(8, dx / 14))}deg)` : "";
-    if (stamps.length === 2) {
-      const p = Q.state.flipped ? Math.min(1, Math.abs(dx) / (card.offsetWidth * 0.25)) : 0;
-      stamps[0].style.opacity = dx > 0 ? p : 0; stamps[1].style.opacity = dx < 0 ? p : 0;
-    }
   };
   card.addEventListener("pointerdown", (e) => {
     if (e.pointerType === "mouse" || !e.isPrimary) return;
@@ -821,7 +662,6 @@ function attachSwipe(card) {
     if (typeof act !== "function") {
       follow(0, true); // not far enough, or not allowed: spring back
       if (act === "answer") R.notice("check", "Trả lời câu này trước đã", "rồi vuốt để sang câu tiếp");
-      if (act === "flip") R.notice("flip", "Lật thẻ trước đã", "rồi vuốt phải nếu đã nhớ, trái nếu chưa");
       return;
     }
     if (reduceMotion()) { R._swiped = true; return act(); }
@@ -897,7 +737,7 @@ R.settings = () => {
 
 /* ---------------- WRONG-ANSWER BOOK ---------------- */
 // Every question currently in P.wrong, filterable by topic. "Đã hiểu" takes one out;
-// the footer reviews the filtered set in practice or flashcard mode.
+// the footer reviews the filtered set in practice mode.
 R._wb = { tab: "all", open: null };
 const TOPIC_TABS = [["all", "Tất cả"], ["esd", "ESD"], ["5s", "5S"], ["phan-i", "Quy tắc"]];
 R.wrongBook = (all) => {
@@ -943,7 +783,6 @@ R.wrongBook = (all) => {
     <div class="book-list">${cards}</div>
     <footer class="abar">
       <button class="btn btn-ink" onclick="Q.start('${wb.tab}',{reviewOnly:true,mode:'test'})">${svg("redo", 18)} Luyện tập ${shown.length} câu</button>
-      <button class="btn btn-ghost" onclick="Q.start('${wb.tab}',{reviewOnly:true,mode:'cards'})">${svg("flip", 18)} Lật thẻ</button>
     </footer></div>`;
   const back = focusKey && app().querySelector(`[data-focus="${focusKey}"]`);
   if (back) back.focus({ preventScroll: true }); else screenTitle("Sổ câu sai", ".book h1");
@@ -1069,10 +908,8 @@ const legend = () => examOpen()
 const submitBtn = () => `<button class="btn btn-accent btn-block" onclick="Q.submitExam()">Nộp bài ${svg("check", 18)}</button>`;
 function sideInner(done, correct) {
   const n = Q.state.qs.length, exam = examOpen();
-  const clock = exam && Q.state.timeTotal
-    ? `<div class="side-row"><span>Thời gian còn lại</span><b id="side-clock" class="${clockState(Q.state.timeLeft)}">${clockText(Q.state.timeLeft)}</b></div>` : "";
   const summary = exam
-    ? `${clock}<div class="side-row"><span>Đã trả lời</span><b>${done}/${n}</b></div><span class="bar"><i style="width:${(done / n) * 100}%"></i></span>`
+    ? `<div class="side-row"><span>Đã trả lời</span><b>${done}/${n}</b></div><span class="bar"><i style="width:${(done / n) * 100}%"></i></span>`
     : `<div class="side-row"><span>Đúng / Sai</span><b><span class="okc">${correct}</span> / <span class="noc">${done - correct}</span></b></div>`;
   const pickKeys = Q.state.reviewing ? "" : `<div><kbd>A</kbd>–<kbd>D</kbd> hoặc <kbd>1</kbd>–<kbd>4</kbd><span>chọn đáp án</span></div>`;
   return `<h3>Bảng câu hỏi</h3>${navGrid()}${legend()}${summary}${exam ? submitBtn() : ""}
@@ -1113,9 +950,7 @@ function gradeSheet({ correct, total }) {
     return `<span class="${ok ? "ok" : "no"}" style="--d:${stagger(i, total)}ms" role="img" aria-label="Câu ${i + 1}: ${ok ? "đúng" : "sai"}">${i + 1}</span>`;
   }).join("");
   // swaps in for the confirm sheet without sliding, and cannot be dismissed half-way
-  const head = S.timeUp
-    ? `<span class="tile up-ico">${svg("clock", 22)}</span><div><h2>Hết giờ!</h2><p>Bài đã được nộp tự động · Đúng ${correct}/${total} câu · ${pct}%</p></div>`
-    : `<div><h2>Đã chấm xong</h2><p>Đúng ${correct}/${total} câu · ${pct}%</p></div>`;
+  const head = `<div><h2>Đã chấm xong</h2><p>Đúng ${correct}/${total} câu · ${pct}%</p></div>`;
   mountSheet(`<div class="grab"></div>
     <div class="s-head">${head}</div>
     <div class="subgrid">${cells}</div>
@@ -1152,25 +987,25 @@ R.loadError = () => {
 };
 
 /* ---------------- RESULTS ---------------- */
-// Timed mock exam: ĐẠT / CHƯA ĐẠT against Q.EXAM.pass, plus the time it took.
-// live (first view): the score counts up, the bar runs past the pass mark, then the seal stamps down.
+// Mock exam: ĐẠT only when every question is right (Q.examPassed), otherwise CHƯA ĐẠT.
+// live (first view): the score counts up, the bar fills, then the seal stamps down.
 // The detail screen shows the same card at rest, without its own score (the screen already has it).
 function examVerdict(pct, live) {
   const S = Q.state;
-  if (S.mode !== "exam" || !S.timeTotal) return "";
-  const pass = pct >= Q.EXAM.pass, total = S.qs.length;
+  if (S.mode !== "exam") return "";
+  const total = S.qs.length;
   const correct = S.qs.filter((q) => S.answered[q.id] && S.answered[q.id].correct).length;
-  const need = Math.max(0, Math.ceil((total * Q.EXAM.pass) / 100) - correct);
-  const time = S.timeUp ? `Hết giờ · đã dùng đủ ${clockText(S.timeTotal)}` : `Hoàn thành trong ${clockText(S.timeUsed)}`;
+  const pass = Q.examPassed(correct, total), wrong = total - correct;
+  const sub = `Đúng ${correct}/${total} câu`;
   return `<section class="verdict ${pass ? "pass" : "fail"} ${live ? "live" : "rest"}" aria-label="Kết quả thi thử: ${pass ? "đạt" : "chưa đạt"}, ${pct} phần trăm">
     <div class="v-top">
-      ${live ? `<div><div class="lbl">Điểm bài thi</div><b class="v-pct" data-to="${pct}">${pct}<span>%</span></b></div>` : `<div class="v-time">${time}</div>`}
+      ${live ? `<div><div class="lbl">Điểm bài thi</div><b class="v-pct" data-to="${pct}">${pct}<span>%</span></b></div>` : `<div class="v-time">${sub}</div>`}
       <span class="seal">${pass ? "ĐẠT" : "CHƯA ĐẠT"}</span>
     </div>
-    <div class="v-bar" style="--w:${pct}%;--pass:${Q.EXAM.pass}%" aria-hidden="true"><i></i><em></em></div>
-    <div class="v-legend" style="--pass:${Q.EXAM.pass}%" aria-hidden="true"><span>Mốc đạt ${Q.EXAM.pass}%</span></div>
-    ${live ? `<p class="v-time">${time}</p>` : ""}
-    ${!pass && need ? `<p class="v-need">${svg("redo", 16)}Chỉ cần thêm ${need} câu đúng nữa là đạt</p>` : ""}
+    <div class="v-bar" style="--w:${pct}%" aria-hidden="true"><i></i></div>
+    <div class="v-legend">Đạt khi đúng hết ${total} câu</div>
+    ${live ? `<p class="v-time">${sub}</p>` : ""}
+    ${!pass ? `<p class="v-need">${svg("redo", 16)}Còn ${wrong} câu sai hoặc chưa làm, ôn lại rồi thi tiếp nhé</p>` : ""}
   </section>`;
 }
 function countUp(el) {
@@ -1184,7 +1019,7 @@ function countUp(el) {
   num.nodeValue = "0"; requestAnimationFrame(step);
 }
 // A new best: beats the best score saved before this run started (or the first ever run).
-const isRecord = (pct) => Q.state.mode !== "cards" && pct > 0 && (R._prevBest == null || pct > R._prevBest);
+const isRecord = (pct) => pct > 0 && (R._prevBest == null || pct > R._prevBest);
 R.results = (r) => {
   const S = Q.state;
   S.screen = "results";
@@ -1269,7 +1104,7 @@ function confettiCards() {
 function celebrate({ correct, total, best }) {
   const S = Q.state, pct = total ? Math.round((correct / total) * 100) : 0;
   const t = Q.topicMeta(S.topic), name = topicName(t), prev = R._prevBest;
-  const unit = S.mode === "cards" ? "thẻ đã nhớ" : "câu đúng"; // flashcards are remembered, not "correct"
+  const unit = "câu đúng";
   const miss = S.qs.filter((q) => S.answered[q.id] && !S.answered[q.id].correct).length;
   const reviewBtn = (label) => `<button class="btn btn-accent btn-lg" onclick="Q.start('${S.topic}',{reviewOnly:true,mode:'test'})">${svg("redo", 18)} ${label}</button>`;
   const detailBtn = (primary) => primary
@@ -1277,12 +1112,12 @@ function celebrate({ correct, total, best }) {
     : `<button class="btn btn-ghost" onclick="R.showDetail()">Xem kết quả chi tiết</button>`;
   const home = `<button class="linkbtn" onclick="Q.home()">Về trang chủ</button>`;
   // A failed mock exam never gets the "Làm tốt lắm!" tier under its CHƯA ĐẠT seal.
-  const examFail = S.mode === "exam" && S.timeTotal && pct < Q.EXAM.pass;
+  const examFail = S.mode === "exam" && !Q.examPassed(correct, total);
   let body;
-  if (pct >= 90) {
+  if (pct >= 90 && !examFail) {
     // full celebration: the deck fans out, card confetti falls
-    const second = S.mode === "test" ? [`${svg("flame", 16)}${best}`, "chuỗi dài nhất"] : [`${total - correct}`, S.mode === "cards" ? "chưa nhớ" : "chưa đúng"];
-    const third = S.mode === "cards" ? [`${pct}%`, "thẻ đã nhớ"] : prev == null ? ["Lần đầu", "hoàn thành"] : pct > prev ? [`+${pct - prev}%`, "so với kỷ lục cũ"] : [`${prev}%`, "điểm cao nhất"];
+    const second = S.mode === "test" ? [`${svg("flame", 16)}${best}`, "chuỗi dài nhất"] : [`${total - correct}`, "chưa đúng"];
+    const third = prev == null ? ["Lần đầu", "hoàn thành"] : pct > prev ? [`+${pct - prev}%`, "so với kỷ lục cũ"] : [`${prev}%`, "điểm cao nhất"];
     const fan = [[-30, "t1", 150], [-15, "t2", 190], [15, "t2", 230], [30, "t1", 270]]
       .map(([r, c, d]) => `<i class="${c}" style="--r:${r}deg;--d:${d}ms"></i>`).join("");
     body = `<div class="fan" role="img" aria-label="Điểm ${pct}%">${fan}
@@ -1316,7 +1151,7 @@ function celebrate({ correct, total, best }) {
     const pr = Q.P().progress[S.topic];
     body = `<section class="card settle-card">
         <div class="row"><div><div class="lbl">Điểm lượt này</div><div class="big">${pct}<span>%</span></div></div>
-          <div class="side-note">${S.mode === "cards" ? "Đã nhớ" : "Đúng"} ${correct} / ${total} ${S.mode === "cards" ? "thẻ" : "câu"}<br>Cao nhất ${pr ? pr.best : pct}%</div></div>
+          <div class="side-note">Đúng ${correct} / ${total} câu<br>Cao nhất ${pr ? pr.best : pct}%</div></div>
         <h1>Cùng ôn thêm một chút nhé</h1>
         <p class="lead">Mỗi lần ôn lại là một bước tiến.${miss ? " Những câu sai đã được gom thành một xấp riêng cho bạn." : ""}</p>
       </section>

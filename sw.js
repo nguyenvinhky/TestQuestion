@@ -3,7 +3,7 @@
    from the cache when offline) and Google Fonts are cache-first.
    When assets change: bump ?v= in index.html AND the version below, so the new
    files get precached and the old cache is dropped. */
-const V = "14";
+const V = "16";
 const CACHE = `ontap-v${V}`;
 const SHELL = [
   "./", "index.html", "manifest.webmanifest",

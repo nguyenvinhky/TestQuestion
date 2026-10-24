@@ -21,10 +21,10 @@ const topicOf = (id) => (id.startsWith("esd-") ? "esd" : id.startsWith("phan-i-"
 Q.topicOf = topicOf;
 Q.topicMeta = (key) => (key === "all" ? ALL : TOPICS.find((t) => t.key === key));
 const unionWrong = () => new Set(TOPICS.flatMap((t) => P.wrong[t.key] || []));
-// Mock exam "like the real thing": fixed size, time limit, pass mark (%). Change here when the official numbers are known.
-const EXAM = { topic: { count: 20, minutes: 20 }, all: { count: 40, minutes: 40 }, pass: 80 };
+// Mock exam: the result shows ĐẠT only when every question is right (no wrong or unanswered one allowed).
+const EXAM = { maxWrong: 0 };
 Q.EXAM = EXAM;
-Q.examSpec = (key, total) => { const c = key === "all" ? EXAM.all : EXAM.topic; return { count: Math.min(c.count, total), minutes: c.minutes }; };
+Q.examPassed = (correct, total) => total > 0 && total - correct <= EXAM.maxWrong;
 
 const LS = "quiz.v2";
 const loadP = () => { try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch { return {}; } };
@@ -35,16 +35,16 @@ let P = Object.assign({ theme: "light", progress: {}, wrong: {} }, loadP());
 P.settings = Object.assign({ size: "m", motion: "auto", haptics: true }, P.settings);
 P.wrongAt = P.wrongAt || {}; // question id -> when it last went into the wrong-answer book
 P.hints = P.hints || {};
+// Flashcards were removed: an unfinished flashcard run cannot be resumed any more.
+if (P.run && P.run.mode === "cards") delete P.run;
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(P)); } catch (e) { /* private mode / full: keep going */ } };
 Q.P = () => P;
 Q.setHint = (k) => { P.hints[k] = true; save(); };
 Q.setPref = (k, v) => { P[k] = v; save(); }; // small UI memories: fbFolded (feedback panel), dealDay (home deal-in)
 
-// mode: "test" (instant grading) | "exam" (graded on submit) | "cards" (flashcards, self-rated)
-// Exams also carry timeTotal / timeLeft (seconds), timeUsed once submitted, timeUp when the clock ran out.
+// mode: "test" (instant grading) | "exam" (graded on submit)
 const S = (Q.state = { screen: "home", topic: null, qs: [], i: 0, answered: {},
-  streak: 0, best: 0, mode: "test", pending: [], openShown: false, reviewing: false, flipped: false,
-  timeTotal: 0, timeLeft: 0, timeUsed: 0, timeUp: false });
+  streak: 0, best: 0, mode: "test", pending: [], openShown: false, reviewing: false });
 Q.cur = () => S.qs[S.i];
 
 // The run in progress is saved after every step so a reload or closed tab can pick it up again.
@@ -52,7 +52,6 @@ function persistRun() {
   if (S.reviewing || !S.qs.length) return;
   P.run = { topic: S.topic, ids: S.qs.map((q) => q.id), i: S.i, answered: S.answered,
     streak: S.streak, best: S.best, mode: S.mode, at: Date.now() };
-  if (S.timeTotal) Object.assign(P.run, { timeTotal: S.timeTotal, timeLeft: S.timeLeft });
   save();
 }
 
@@ -68,31 +67,6 @@ const BUZZ = { ok: 15, no: [30, 40, 30], streak: [15, 30, 15, 30, 15] };
 // Streak milestones: 3, 5, 10 and every 5 after that.
 Q.isMilestone = (k) => k === 3 || k === 5 || (k >= 10 && k % 5 === 0);
 const buzzAnswer = (ok) => Q.buzz(ok ? (Q.isMilestone(S.streak) ? BUZZ.streak : BUZZ.ok) : BUZZ.no);
-
-/* ---------- exam clock: counts down from a deadline, so a throttled background tab stays accurate.
-   It stops whenever the exam screen is left (home, closed app) and restarts from the saved seconds. ---------- */
-let clockT = null;
-function startClock() {
-  stopClock();
-  if (!S.timeTotal || S.reviewing) return;
-  S.deadline = Date.now() + S.timeLeft * 1000;
-  clockT = setInterval(tickClock, 250);
-}
-function stopClock() { clearInterval(clockT); clockT = null; }
-function tickClock() {
-  if (S.screen !== "quiz" || S.mode !== "exam" || S.reviewing) return stopClock();
-  const left = Math.max(0, Math.ceil((S.deadline - Date.now()) / 1000));
-  if (left === S.timeLeft) return;
-  const was = S.timeLeft; S.timeLeft = left;
-  if (was > 300 && left <= 300 && left > 60) R.timeMark(5);
-  else if (was > 60 && left <= 60 && left > 0) R.timeMark(1);
-  if (!left) S.timeUp = true;
-  persistRun(); R.clock();
-  if (!left) { // no confirm: time is up. The chip shakes for a beat, then the exam is submitted.
-    stopClock();
-    setTimeout(() => { if (S.screen === "quiz" && S.mode === "exam" && !S.reviewing) { R._revealing = true; Q.submitExam(true); } }, 500);
-  }
-}
 
 const cache = {};
 // Opened straight from disk (file://) the browser blocks fetch(), so load the
@@ -140,7 +114,6 @@ Q.memory = (q) => {
 
 /* ---------- navigation between screens ---------- */
 Q.home = () => {
-  if (clockT) { stopClock(); persistRun(); } // leaving an exam pauses its clock
   // Leaving a run, the screen shrinks back into its deck (or the resume card when it is unfinished).
   const from = S.screen === "quiz" ? document.querySelector(".quiz-screen") : null;
   const to = P.run ? ".deck.resume" : `[data-deck="${S.topic}"]`;
@@ -160,22 +133,15 @@ Q.start = async (key, opts) => {
   try { all = await loadTopic(key); } catch (e) { return loadFailed(); }
   let qs = all;
   if (opts.reviewOnly) { const w = key === "all" ? unionWrong() : new Set(P.wrong[key] || []); qs = all.filter((q) => w.has(q.id)); }
-  const mode = opts.mode || "test";
-  // A mock exam always has the fixed size and is always shuffled.
-  const spec = mode === "exam" ? Q.examSpec(key, qs.length) : null;
-  const count = spec ? spec.count : opts.count;
-  if (opts.shuffle || spec) qs = shuffle(qs);
-  if (count && count < qs.length) qs = qs.slice(0, count);
-  const secs = spec ? spec.minutes * 60 : 0;
+  if (opts.shuffle) qs = shuffle(qs);
+  if (opts.count && opts.count < qs.length) qs = qs.slice(0, opts.count);
   Object.assign(S, { screen: "quiz", topic: key, qs, i: 0, answered: {}, streak: 0,
-    best: 0, mode, pending: [], openShown: false, reviewing: false, flipped: false,
-    timeTotal: secs, timeLeft: secs, timeUsed: 0, timeUp: false, lost: 0 });
+    best: 0, mode: opts.mode === "exam" ? "exam" : "test", pending: [], openShown: false, reviewing: false, lost: 0 });
   persistRun();
   // Started from a home deck: that deck grows into the quiz screen.
   await R.morph(document.querySelector(`#app [data-deck="${key}"]`), () => {
     R.closeSheet(); document.documentElement.dataset.topic = key; R.quiz();
   }, ".quiz-screen");
-  startClock();
 };
 Q.resume = async () => {
   const r = P.run; if (!r) return;
@@ -185,10 +151,8 @@ Q.resume = async () => {
   const qs = r.ids.map((id) => byId[id]).filter(Boolean);
   if (!qs.length) return Q.discardRun(); // questions changed since it was saved
   Object.assign(S, { screen: "quiz", topic: r.topic, qs, i: Math.min(r.i, qs.length - 1), answered: r.answered || {},
-    streak: r.streak || 0, best: r.best || 0, mode: r.mode || "test", pending: [], openShown: false, reviewing: false, flipped: false,
-    timeTotal: r.timeTotal || 0, timeLeft: r.timeTotal ? Math.max(1, r.timeLeft || 0) : 0, timeUsed: 0, timeUp: false, lost: 0 });
+    streak: r.streak || 0, best: r.best || 0, mode: r.mode === "exam" ? "exam" : "test", pending: [], openShown: false, reviewing: false, lost: 0 });
   await R.morph(document.querySelector("#app .deck.resume"), () => { document.documentElement.dataset.topic = r.topic; R.quiz(); }, ".quiz-screen");
-  startClock();
 };
 Q.discardRun = () => { delete P.run; save(); R.closeSheet(); Q.home(); };
 
@@ -246,21 +210,10 @@ Q.next = () => {
     if (S.mode === "exam") return Q.submitExam();
     return Q.finish();
   }
-  S.i++; S.pending = []; S.openShown = false; S.flipped = false; persistRun(); R.quiz();
+  S.i++; S.pending = []; S.openShown = false; persistRun(); R.quiz();
 };
-Q.prev = () => { if (S.i <= 0) return; S.i--; S.pending = []; S.openShown = false; S.flipped = false; persistRun(); R.quiz(); };
-Q.jump = (i) => { R.closeSheet(); S.i = i; S.pending = []; S.openShown = false; S.flipped = false; persistRun(); R.quiz(); };
-
-/* ---------- flashcards: flip to see the answer, then rate yourself ---------- */
-Q.flip = () => { S.flipped = !S.flipped; R.flipCard(); };
-Q.rate = (known) => {
-  const q = Q.cur();
-  S.answered[q.id] = { picked: [], correct: known, graded: true };
-  S.streak = known ? S.streak + 1 : 0; S.best = Math.max(S.best, S.streak);
-  Q.buzz(known ? BUZZ.ok : BUZZ.no);
-  markWrong(q.id, !known); // "chưa nhớ" joins the wrong-answer review list
-  Q.next();
-};
+Q.prev = () => { if (S.i <= 0) return; S.i--; S.pending = []; S.openShown = false; persistRun(); R.quiz(); };
+Q.jump = (i) => { R.closeSheet(); S.i = i; S.pending = []; S.openShown = false; persistRun(); R.quiz(); };
 Q.navOpen = () => R.navigator();
 
 /* ---------- mock-exam flow (grade at the end) ---------- */
@@ -268,8 +221,6 @@ Q.navOpen = () => R.navigator();
 Q.submitExam = (confirmed) => {
   const left = S.qs.filter((q) => !(S.answered[q.id] && S.answered[q.id].picked.length)).length;
   if (confirmed !== true) return R.confirmSubmit(left);
-  stopClock();
-  S.timeUsed = S.timeTotal - S.timeLeft;
   R.closeSheet();
   for (const q of S.qs) {
     const keys = Q.cKeys(q);
@@ -291,8 +242,7 @@ Q.finish = () => {
   const correct = Object.values(S.answered).filter((a) => a.correct).length;
   const prevBest = (P.progress[S.topic] || {}).best || 0;
   const pct = S.qs.length ? Math.round((correct / S.qs.length) * 100) : 0;
-  // Flashcards are self-rated, so they never count towards the best score.
-  if (S.mode !== "cards") P.progress[S.topic] = { done, correct, total: S.qs.length, best: Math.max(prevBest, pct) };
+  P.progress[S.topic] = { done, correct, total: S.qs.length, best: Math.max(prevBest, pct) };
   delete P.run;
   save();
   R.results({ done, correct, total: S.qs.length, best: S.best });
@@ -329,13 +279,6 @@ Q.init = () => {
     if (e.target.closest && e.target.closest("input, textarea")) return;
     const q = Q.cur(); if (!q) return;
     const k = e.key.toLowerCase();
-    if (S.mode === "cards" && !S.reviewing) { // Space/Enter flips, then 1 = chưa nhớ, 2 = đã nhớ
-      if (k === " " || k === "enter") { e.preventDefault(); if (!S.flipped) Q.flip(); }
-      else if (S.flipped && k === "1") R.rateFly(false);
-      else if (S.flipped && k === "2") R.rateFly(true);
-      else if (k === "arrowleft") Q.prev();
-      return;
-    }
     // Enter on a focused button activates that button instead (e.g. "Câu tiếp" in the feedback panel).
     if (k === "enter" && e.target.closest && e.target.closest("button")) return;
     if (k === "arrowright" || k === "enter") { e.preventDefault(); Q.next(); }

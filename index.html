@@ -14,15 +14,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" />
-<link rel="stylesheet" href="assets/quiz-styles.css?v=14" />
+<link rel="stylesheet" href="assets/quiz-styles.css?v=16" />
 </head>
 <body>
 <div id="app"></div>
 <div id="sheet-root"></div>
 <!-- bump ?v= whenever assets change so browsers never mix cached old and new files
      (and the same number in sw.js, so the offline cache is rebuilt) -->
-<script src="assets/quiz-app.js?v=14"></script>
-<script src="assets/quiz-render.js?v=14"></script>
+<script src="assets/quiz-app.js?v=16"></script>
+<script src="assets/quiz-render.js?v=16"></script>
 <script>
   // Offline support (sw.js). Browsers only allow service workers over http(s), not file://.
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js");
